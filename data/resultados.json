@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "17:57",
+  "actualizado": "18:29",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2674,6 +2674,237 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_anim"
+    },
+    "animalitos__lotto_activo__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "5 Leon",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "5",
+      "imagen": "img/lotto_activo/5.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Leon_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "35 Jirafa",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "35",
+      "imagen": "img/la_granjita/35.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jirafa_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_2_monje_millonario__18:05": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_2_monje_millonario",
+      "titulo": "1 Carnero",
+      "horaNum": 18,
+      "horaTxt": "18:05",
+      "valor": "1",
+      "imagen": "img/lotto_activo_2_monje_millonario/1.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Carnero_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "30 Caiman",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "30",
+      "imagen": "img/guacharo_activo/30.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__18:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "92 Cisne",
+      "horaNum": 18,
+      "horaTxt": "18:15",
+      "valor": "92",
+      "imagen": "img/selva_plus/92.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cisne_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__18:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "50 Canario",
+      "horaNum": 18,
+      "horaTxt": "18:15",
+      "valor": "50",
+      "imagen": "img/centena_plus/50.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Canario_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "00 Ballena",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "00",
+      "imagen": "img/mega_animal_40/00.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ballena_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "00 Ballena",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "00",
+      "imagen": "img/centena_animalitos/00.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ballena_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "7 Loro",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "7",
+      "imagen": "img/chance_con_animalitos/7.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Loro_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "22 Camello",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "22",
+      "imagen": "img/ruleta_activa/22.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Camello_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__granja_millionaria__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "granja_millionaria",
+      "titulo": "16 Oso",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "16",
+      "imagen": "img/granja_millionaria/16.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Oso_34.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__18:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "0 Delfin",
+      "horaNum": 18,
+      "horaTxt": "18:10",
+      "valor": "0",
+      "imagen": "img/la_ricachona/0.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Delfin_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "16 Oso",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "16",
+      "imagen": "img/loto_chaima/16.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Oso_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__zoologico_activo__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "zoologico_activo",
+      "titulo": "02 Toro",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "02",
+      "imagen": "img/zoologico_activo/02.png",
+      "imagenRespaldo": "https://api.1000resultados.com/public/images/animals/zoologicoactivo/02.png",
+      "fuente": "milresultados"
+    },
+    "animalitos__monje_millonario__18:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "1 Carnero",
+      "horaNum": 18,
+      "horaTxt": "18:05",
+      "valor": "1",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__chance_animal__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_animal",
+      "titulo": "7 Perico",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "7",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "triples__chance__18:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "657 | 003 | 710 · Piscis",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "657",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__18:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "119",
+      "horaNum": 18,
+      "horaTxt": "18:05",
+      "valor": "119",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__centena__18:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "646",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "646",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__18:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "874",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "874",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__18:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "134",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "134",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
