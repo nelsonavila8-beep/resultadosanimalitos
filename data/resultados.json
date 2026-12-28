@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "18:29",
+  "actualizado": "19:07",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2902,6 +2902,193 @@
       "horaNum": 18,
       "horaTxt": "18:00",
       "valor": "134",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__la_granjita__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "33 Pescado",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "33",
+      "imagen": "img/la_granjita/33.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pescado_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "6 Rana",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "6",
+      "imagen": "img/guacharo_activo/6.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Rana_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__18:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "49 Pereza",
+      "horaNum": 18,
+      "horaTxt": "18:30",
+      "valor": "49",
+      "imagen": "img/el_guacharito_millonario/49.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pereza_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_int_lotto_internacional__18:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_int_lotto_internacional",
+      "titulo": "23 Cebra",
+      "horaNum": 18,
+      "horaTxt": "18:30",
+      "valor": "23",
+      "imagen": "img/lotto_activo_int_lotto_internacional/23.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cebra_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "14 Paloma",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "14",
+      "imagen": "img/mega_animal_40/14.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Paloma_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "3 Ciempies",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "3",
+      "imagen": "img/centena_animalitos/3.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "22 Camello",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "22",
+      "imagen": "img/chance_con_animalitos/22.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Camello_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__granja_millionaria__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "granja_millionaria",
+      "titulo": "13 Mono",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "13",
+      "imagen": "img/granja_millionaria/13.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Mono_34.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "14 Paloma",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "14",
+      "imagen": "img/loto_chaima/14.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Paloma_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__18:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "23 Cebra",
+      "horaNum": 18,
+      "horaTxt": "18:30",
+      "valor": "23",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__chance_animal__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_animal",
+      "titulo": "22 Camello",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "22",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__lotto_activo__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "5 Leon",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "5",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "triples__triple_zamorano__19:00": {
+      "tipo": "triples",
+      "ruleta": "triple_zamorano",
+      "titulo": "576 | 641 · Piscis",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "576",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__chance__19:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "361 | 429 | 087 · Capricornio",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "361",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__centena__19:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "536",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "536",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__19:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "789",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "789",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__19:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "862",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "862",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
