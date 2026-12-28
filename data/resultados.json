@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "14:06",
+  "actualizado": "14:50",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1725,6 +1725,116 @@
       "horaNum": 14,
       "horaTxt": "14:00",
       "valor": "284",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__lotto_activo_2_monje_millonario__14:05": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_2_monje_millonario",
+      "titulo": "57 Pato",
+      "horaNum": 14,
+      "horaTxt": "14:05",
+      "valor": "57",
+      "imagen": "img/lotto_activo_2_monje_millonario/57.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pato_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__14:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "30 Caiman",
+      "horaNum": 14,
+      "horaTxt": "14:30",
+      "valor": "30",
+      "imagen": "img/el_guacharito_millonario/30.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__14:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "96 Caballito De Mar",
+      "horaNum": 14,
+      "horaTxt": "14:15",
+      "valor": "96",
+      "imagen": "img/selva_plus/96.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caballito_De_Mar_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__14:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "33 Pescado",
+      "horaNum": 14,
+      "horaTxt": "14:15",
+      "valor": "33",
+      "imagen": "img/centena_plus/33.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pescado_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_int_lotto_internacional__14:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_int_lotto_internacional",
+      "titulo": "19 Chivo",
+      "horaNum": 14,
+      "horaTxt": "14:30",
+      "valor": "19",
+      "imagen": "img/lotto_activo_int_lotto_internacional/19.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Chivo_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__14:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "10 Tigre",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "10",
+      "imagen": "img/centena_animalitos/10.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tigre_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__14:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "8 Raton",
+      "horaNum": 14,
+      "horaTxt": "14:10",
+      "valor": "8",
+      "imagen": "img/la_ricachona/8.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Raton_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__14:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "19 Chivo",
+      "horaNum": 14,
+      "horaTxt": "14:30",
+      "valor": "19",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__monje_millonario__14:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "57 Pato",
+      "horaNum": 14,
+      "horaTxt": "14:05",
+      "valor": "57",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "triples__la_ricachona__14:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "650",
+      "horaNum": 14,
+      "horaTxt": "14:05",
+      "valor": "650",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
