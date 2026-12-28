@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "17:22",
+  "actualizado": "17:57",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2641,6 +2641,39 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__el_guacharito_millonario__17:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "41 Canguro",
+      "horaNum": 17,
+      "horaTxt": "17:30",
+      "valor": "41",
+      "imagen": "img/el_guacharito_millonario/41.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Canguro_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_int_lotto_internacional__17:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_int_lotto_internacional",
+      "titulo": "26 Vaca",
+      "horaNum": 17,
+      "horaTxt": "17:30",
+      "valor": "26",
+      "imagen": "img/lotto_activo_int_lotto_internacional/26.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Vaca_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__17:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "26 Vaca",
+      "horaNum": 17,
+      "horaTxt": "17:30",
+      "valor": "26",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
     }
   }
 }
