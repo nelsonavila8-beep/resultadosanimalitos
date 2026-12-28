@@ -500,35 +500,6 @@ async function leerPagina(context, origen) {
           imagenRemota: imgsPorCodigo.get(codigo) || ""
         });
       }
-    
-      const mGuion = ventana.match(/\b(00|\d{1,2})\s*[-–]?\s*([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,20})\b/);
-      const mNombreNum = ventana.match(/\b([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,18})\s+(00|\d{1,2})\b/);
-
-      if (mGuion && !/^(am|pm|del|las|los|por|sorteo)$/i.test(mGuion[2])) {
-        const codigo = mGuion[1];
-        const animal = mGuion[2].trim();
-        hallazgos.push({
-          tipo: "animalitos",
-          ruleta: ruletaSlug,
-          titulo: `${codigo} ${animal}`,
-          horaNum: h.hora,
-          horaTxt: h.texto,
-          codigo,
-          imagenRemota: imgsPorCodigo.get(codigo) || ""
-        });
-      } else if (mNombreNum && !/^(am|pm|del|las|los|por|sorteo)$/i.test(mNombreNum[1])) {
-        const animal = mNombreNum[1].trim();
-        const codigo = mNombreNum[2];
-        hallazgos.push({
-          tipo: "animalitos",
-          ruleta: ruletaSlug,
-          titulo: `${codigo} ${animal}`,
-          horaNum: h.hora,
-          horaTxt: h.texto,
-          codigo,
-          imagenRemota: imgsPorCodigo.get(codigo) || ""
-        });
-      }
     }
 
     const filtrados =
