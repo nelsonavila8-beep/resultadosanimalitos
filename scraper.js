@@ -3,13 +3,17 @@ import path from "node:path";
 import * as cheerio from "cheerio";
 import { chromium } from "playwright";
 
-const ORIGENES = [
-  { id: "loteriadehoy_triples", url: "https://loteriadehoy.com" },
-  { id: "loteriadehoy_animalitos", url: "https://loteriadehoy.com" },
-  { id: "milresultados", url: "https://1000resultados.com" },
-  { id: "elcalamar", url: "https://elcalamardelasuerte.com" },
-  { id: "rodacadiz", url: "https://rodacadiz.com" }
-];
+function crearOrigenes(fecha) {
+  return [
+    { id: "loteriadehoy_anim", url: "https://loteriadehoy.com" },
+    { id: "loteriadehoy_loterias", url: "https://loteriadehoy.com" },
+    { id: "milresultados", url: `https://1000resultados.com{fecha}` },
+    { id: "milresultados", url: `https://1000resultados.com{fecha}` },
+    { id: "milresultados", url: `https://1000resultados.com{fecha}` },
+    { id: "rodacadiz_anim", url: "https://rodacadiz.com/resultados/" },
+    { id: "rodacadiz_triples", url: "https://rodacadiz.com/resultados/?tipo=triples" }
+  ];
+}
 
 const HEADERS = {
   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -159,6 +163,51 @@ async function leerPagina(context, origen) {
     if (origen.id === "milresultados") {
       hallazgos.push(...extraer1000Resultados($, origen.url));
     }
+        if (origen.id === "loteriadehoy_animalitos") {
+      $("img").each((_, el) => {
+        const src = $(el).attr("data-src") || $(el).attr("src") || "";
+        if (!src || /logo|ads|banner|favicon|cookie|icon/i.test(src)) return;
+        const urlAbs = extraerUrlRealImagen(src, origen.url);
+
+        let nodo = $(el).parent();
+        let textoCard = "";
+        for (let nivel = 0; nivel < 4 && nodo.length; nivel++) {
+          const t = nodo.text().replace(/\s+/g, " ").trim();
+          if (extraerHora24(t) && t.length <= 160) {
+            textoCard = t;
+            break;
+          }
+          nodo = nodo.parent();
+        }
+        if (!textoCard) return;
+
+        const h = extraerHora24(textoCard);
+        const mRuleta = textoCard.match(PALABRAS_SORTEO);
+        if (!h || !mRuleta) return;
+
+        const sinHora = textoCard.replace(/\b\d{1,2}:\d{2}\s*(AM|PM)?\b/gi, " ").trim();
+        const mAnim =
+          sinHora.match(/\b(00|\d{1,2})\s*[-–.]?\s*([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,20})\b/) ||
+          sinHora.match(/\b([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,20})\s*[-–.]?\s*(00|\d{1,2})\b/);
+        if (!mAnim) return;
+
+        const esNumPrimero = /^\d+$/.test(mAnim[1]);
+        const codigo = esNumPrimero ? mAnim[1] : mAnim[2];
+        const animal = (esNumPrimero ? mAnim[2] : mAnim[1]).trim();
+        const ruleta = aSlug(mRuleta[0]);
+
+        hallazgos.push({
+          tipo: "animalitos",
+          ruleta,
+          titulo: `${codigo} ${animal}`,
+          horaNum: h.hora,
+          horaTxt: h.texto,
+          codigo,
+          imagenRemota: urlAbs
+        });
+      });
+    }
+
 
     const imgsPorCodigo = new Map();
     $("img").each((_, el) => {
