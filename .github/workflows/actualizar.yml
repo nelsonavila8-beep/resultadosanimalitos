@@ -20,8 +20,10 @@ jobs:
       - run: npm run scrape
       - name: Publicar cambios
         run: |
+          mkdir -p data img
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@https://github.com"
-          git add data img || true
+          git add data img
           git diff --cached --quiet || git commit -m "Resultados actualizados"
           git push
+
