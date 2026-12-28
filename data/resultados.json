@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "16:11",
+  "actualizado": "16:46",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2286,6 +2286,105 @@
       "horaNum": 16,
       "horaTxt": "16:00",
       "valor": "189",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__el_guacharito_millonario__16:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "84 Camaron",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "84",
+      "imagen": "img/el_guacharito_millonario/84.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Camaron_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__16:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "14 Paloma",
+      "horaNum": 16,
+      "horaTxt": "16:15",
+      "valor": "14",
+      "imagen": "img/selva_plus/14.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Paloma_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__16:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "47 Pavo Real",
+      "horaNum": 16,
+      "horaTxt": "16:15",
+      "valor": "47",
+      "imagen": "img/centena_plus/47.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pavo_Real_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_int_lotto_internacional__16:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_int_lotto_internacional",
+      "titulo": "30 Caiman",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "30",
+      "imagen": "img/lotto_activo_int_lotto_internacional/30.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "27 Perro",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "27",
+      "imagen": "img/ruleta_activa/27.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perro_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__16:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "35 Jirafa",
+      "horaNum": 16,
+      "horaTxt": "16:10",
+      "valor": "35",
+      "imagen": "img/la_ricachona/35.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jirafa_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__16:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "30 Caiman",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "30",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "triples__loteria_de_caracas__16:30": {
+      "tipo": "triples",
+      "ruleta": "loteria_de_caracas",
+      "titulo": "905 | 153 | 318 · Piscis",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "905",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_caliente__16:30": {
+      "tipo": "triples",
+      "ruleta": "triple_caliente",
+      "titulo": "860 | 704 | 091 · Escorpio",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "860",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
