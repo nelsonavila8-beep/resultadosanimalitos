@@ -4,7 +4,8 @@ import * as cheerio from "cheerio";
 import { chromium } from "playwright";
 
 const ORIGENES = [
-  { id: "loteriadehoy", url: "https://loteriadehoy.com" },
+  { id: "loteriadehoy_triples", url: "https://loteriadehoy.com" },
+  { id: "loteriadehoy_animalitos", url: "https://loteriadehoy.com" },
   { id: "milresultados", url: "https://1000resultados.com" },
   { id: "elcalamar", url: "https://elcalamardelasuerte.com" },
   { id: "rodacadiz", url: "https://rodacadiz.com" }
