@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "09:21",
+  "actualizado": "09:42",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -408,6 +408,50 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__el_guacharito_millonario__09:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "18 Burro",
+      "horaNum": 9,
+      "horaTxt": "09:30",
+      "valor": "18",
+      "imagen": "img/el_guacharito_millonario/18.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Burro_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__09:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "51 Pelicano",
+      "horaNum": 9,
+      "horaTxt": "09:15",
+      "valor": "51",
+      "imagen": "img/centena_plus/51.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pelicano_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_int_lotto_internacional__09:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_int_lotto_internacional",
+      "titulo": "8 Raton",
+      "horaNum": 9,
+      "horaTxt": "09:30",
+      "valor": "8",
+      "imagen": "img/lotto_activo_int_lotto_internacional/8.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Raton_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__09:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "8 Raton",
+      "horaNum": 9,
+      "horaTxt": "09:30",
+      "valor": "8",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
     }
   }
 }
