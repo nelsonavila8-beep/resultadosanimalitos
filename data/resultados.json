@@ -1,5 +1,215 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "01:36",
-  "registros": {}
+  "actualizado": "08:36",
+  "registros": {
+    "animalitos__lotto_activo__08:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "32 Ardilla",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "32",
+      "imagen": "img/lotto_activo/32.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ardilla_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__08:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "35 Jirafa",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "35",
+      "imagen": "img/la_granjita/35.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jirafa_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_2_monje_millonario__08:05": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_2_monje_millonario",
+      "titulo": "22 Camello",
+      "horaNum": 8,
+      "horaTxt": "08:05",
+      "valor": "22",
+      "imagen": "img/lotto_activo_2_monje_millonario/22.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Camello_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__08:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "00 Ballena",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "00",
+      "imagen": "img/guacharo_activo/00.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ballena_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__08:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "74 Turpial",
+      "horaNum": 8,
+      "horaTxt": "08:30",
+      "valor": "74",
+      "imagen": "img/el_guacharito_millonario/74.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Turpial_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__08:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "43 Mariposa",
+      "horaNum": 8,
+      "horaTxt": "08:15",
+      "valor": "43",
+      "imagen": "img/selva_plus/43.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Mariposa_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__08:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "44 Chiguire",
+      "horaNum": 8,
+      "horaTxt": "08:15",
+      "valor": "44",
+      "imagen": "img/centena_plus/44.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Chiguire_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_int_lotto_internacional__08:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_int_lotto_internacional",
+      "titulo": "21 Gallo",
+      "horaNum": 8,
+      "horaTxt": "08:30",
+      "valor": "21",
+      "imagen": "img/lotto_activo_int_lotto_internacional/21.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallo_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__08:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "29 Elefante",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "29",
+      "imagen": "img/centena_animalitos/29.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Elefante_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__08:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "20 Cochino",
+      "horaNum": 8,
+      "horaTxt": "08:10",
+      "valor": "20",
+      "imagen": "img/la_ricachona/20.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cochino_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__08:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "37 Tortuga",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "37",
+      "imagen": "img/loto_chaima/37.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tortuga_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__08:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "21 Gallo",
+      "horaNum": 8,
+      "horaTxt": "08:30",
+      "valor": "21",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__monje_millonario__08:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "22 Camello",
+      "horaNum": 8,
+      "horaTxt": "08:05",
+      "valor": "22",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__lotto_activo__09:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "32 Ardilla",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "32",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__lotto_activo__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "9 Ardilla",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "9",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "triples__la_ricachona__08:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "200",
+      "horaNum": 8,
+      "horaTxt": "08:05",
+      "valor": "200",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__centena__08:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "121",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "121",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__08:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "683",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "683",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__08:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "429",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "429",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    }
+  }
 }
