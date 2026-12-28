@@ -20,12 +20,14 @@ const METAS_POR_HORA = {
   18: 16, 19: 16, 20: 6
 };
 
-const PALABRAS_SORTEO = /(lotto|granjita|guacharo|guacharito|selva|centena|chance|ruleta|granja|ricachona|jungla|chaima|triple|trio|zulia|tachira|caracas|caliente|zamorano|dorado|facil|monje|activo)/i;
+const PALABRAS_SORTEO = /(lotto|loto|granjita|guacharo|guacharito|selva|centena|chance|ruleta|granja|ricachona|jungla|chaima|triple|trio|zulia|tachira|caracas|caliente|zamorano|dorado|facil|monje|activo|condor|tropigana|fruitagana|zoologico|pantera|cardenal|fauna|foca|calamar|ruco|ruca)/i;
+const RUIDO = /^(pendiente|esperando|activa|sorteos oficiales|estadisticas|compartir|hora|triple|terminal|signo|letra|comodin|por salir|hoy)$/i;
+
+const sinAcentos = (txt) =>
+  String(txt || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
 const aSlug = (txt) =>
-  String(txt || "").toLowerCase().normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "_")
-    .replace(/^_|_$/g, "");
+  sinAcentos(txt).toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
 
 function relojCaracas() {
   const partes = new Intl.DateTimeFormat("en-CA", {
@@ -84,12 +86,12 @@ async function leerPagina(origen) {
   if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
   const html = await resp.text();
   const $ = cheerio.load(html);
-  $("script, style, noscript").remove();
+  $("script, style, noscript, svg").remove();
 
   const imgsPorCodigo = new Map();
   $("img").each((_, el) => {
     const src = $(el).attr("data-src") || $(el).attr("src") || "";
-    if (!src || /logo|ads|banner|favicon/i.test(src)) return;
+    if (!src || /logo|ads|banner|favicon|cookie/i.test(src)) return;
     const urlAbs = new URL(src, origen.url).href;
     const pista = `${$(el).attr("alt") || ""} ${src}`;
     const m = pista.match(/(?:^|[^0-9])(00|[0-9]{1,2})(?:[^0-9]|$)/);
@@ -98,35 +100,71 @@ async function leerPagina(origen) {
     }
   });
 
-  const lineas = $("body").text().split(/\r?\n/)
-    .map((l) => l.replace(/\s+/g, " ").trim())
-    .filter((l) => l.length > 0 && l.length < 120);
+  // Separa cada etiqueta de bloque en su propia línea aunque el HTML venga minificado
+  $("br, p, div, li, tr, td, th, span, h1, h2, h3, h4, strong, b").after("\n");
+  const tokens = $("body").text()
+    .split(/\r?\n/)
+    .map((t) => t.replace(/\s+/g, " ").trim())
+    .filter((t) => t.length > 0 && t.length <= 80 && !RUIDO.test(sinAcentos(t)));
 
   const hallazgos = [];
   let grupoActual = "";
 
-  for (let i = 0; i < lineas.length; i++) {
-    const linea = lineas[i];
-    if (PALABRAS_SORTEO.test(linea) && !extraerHora24(linea) && linea.length <= 45) {
-      grupoActual = linea;
+  for (let i = 0; i < tokens.length; i++) {
+    const tok = tokens[i];
+    const h = extraerHora24(tok);
+
+    if (!h && PALABRAS_SORTEO.test(sinAcentos(tok)) && tok.length <= 42 && !/^\d/.test(tok)) {
+      grupoActual = tok;
       continue;
     }
 
-    const h = extraerHora24(linea);
-    if (!h || !grupoActual) continue;
+    if (!h) continue;
 
-    const ventana = [linea, lineas[i + 1] || "", lineas[i + 2] || ""].join(" ");
-    const esTriple = /(triple|trio|ricachona)/i.test(grupoActual) && !/animalito/i.test(grupoActual);
-    const mAnimal = ventana.match(/\b(00|\d{1,2})\s*[-–]\s*([A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,20})/);
-    const mTriple = ventana.match(/\b(\d{3})\b/);
+    // Si justo antes de la hora aparece el nombre de la ruleta (formato "Resultados de Hoy"), úsalo
+    const previo = tokens[i - 1] || "";
+    const ruletaTexto =
+      PALABRAS_SORTEO.test(sinAcentos(previo)) && !extraerHora24(previo) && previo.length <= 42
+        ? previo
+        : grupoActual;
+    if (!ruletaTexto) continue;
 
-    if (mAnimal) {
-      const codigo = mAnimal[1];
-      const nombreAnimal = mAnimal[2].trim();
+    const sig1 = tokens[i + 1] || "";
+    const sig2 = tokens[i + 2] || "";
+    const combinado = `${tok} ${sig1} ${sig2}`.replace(/\s+/g, " ").trim();
+    if (/pendiente|esperando|por salir/i.test(combinado)) continue;
+
+    // Formato 1: "0 - DELFÍN" o "44 - CHIGUIRE" (El Calamar DLS)
+    const mGuion = combinado.match(/\b(00|\d{1,2})\s*[-–]\s*([A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,22})/);
+    // Formato 2: "8:00 am Pavo 17" (Rodacadiz)
+    const mNombreNum = combinado.match(/\b([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,18})\s+(00|\d{1,2})\b/);
+    // Formato 3: Triple de 3 dígitos ("736", "051", "794")
+    const mTriple = `${sig1} ${sig2}`.match(/\b(\d{3})\b/);
+
+    const ruletaSlug = aSlug(ruletaTexto);
+    const esTriple =
+      /(triple|trio|terminal|ruco|ruca)/i.test(sinAcentos(ruletaTexto)) ||
+      (ruletaSlug === "la_ricachona" && Boolean(mTriple) && !mGuion);
+
+    if (mGuion && !esTriple) {
+      const codigo = mGuion[1];
+      const animal = mGuion[2].trim();
       hallazgos.push({
         tipo: "animalitos",
-        ruleta: aSlug(grupoActual),
-        titulo: `${codigo} ${nombreAnimal}`,
+        ruleta: ruletaSlug,
+        titulo: `${codigo} ${animal}`,
+        horaNum: h.hora,
+        horaTxt: h.texto,
+        codigo,
+        imagenRemota: imgsPorCodigo.get(codigo) || ""
+      });
+    } else if (mNombreNum && !esTriple && !/^(am|pm)$/i.test(mNombreNum[1])) {
+      const animal = mNombreNum[1].trim();
+      const codigo = mNombreNum[2];
+      hallazgos.push({
+        tipo: "animalitos",
+        ruleta: ruletaSlug,
+        titulo: `${codigo} ${animal}`,
         horaNum: h.hora,
         horaTxt: h.texto,
         codigo,
@@ -135,7 +173,7 @@ async function leerPagina(origen) {
     } else if (esTriple && mTriple) {
       hallazgos.push({
         tipo: "triples",
-        ruleta: aSlug(grupoActual),
+        ruleta: ruletaSlug,
         titulo: mTriple[1],
         horaNum: h.hora,
         horaTxt: h.texto,
@@ -145,7 +183,7 @@ async function leerPagina(origen) {
     }
   }
 
-  console.log(`${origen.id} -> html: ${html.length} bytes, items: ${hallazgos.length}`);
+  console.log(`${origen.id} -> html: ${html.length} bytes, tokens: ${tokens.length}, items: ${hallazgos.length}`);
   return hallazgos;
 }
 
