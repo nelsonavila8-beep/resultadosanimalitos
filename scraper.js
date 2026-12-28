@@ -4,14 +4,18 @@ import * as cheerio from "cheerio";
 import { chromium } from "playwright";
 
 function crearOrigenes(fecha) {
+  const ldh = "https://" + "loteriadehoy.com";
+  const mil = "https://" + "1000resultados.com" + "/resultados/";
+  const qFecha = "?date=" + fecha;
+  const roda = "https://" + "rodacadiz.com" + "/resultados/";
   return [
-    { id: "loteriadehoy_anim", url: "https://loteriadehoy.com" },
-    { id: "loteriadehoy_loterias", url: "https://loteriadehoy.com" },
-    { id: "milresultados", url: `https://1000resultados.com{fecha}` },
-    { id: "milresultados", url: `https://1000resultados.com{fecha}` },
-    { id: "milresultados", url: `https://1000resultados.com{fecha}` },
-    { id: "rodacadiz_anim", url: "https://rodacadiz.com/resultados/" },
-    { id: "rodacadiz_triples", url: "https://rodacadiz.com/resultados/?tipo=triples" }
+    { id: "loteriadehoy_anim", url: ldh + "/animalitos/resultados/" },
+    { id: "loteriadehoy_loterias", url: ldh + "/loterias/resultados/" },
+    { id: "milresultados", url: mil + "lotto-activo" + qFecha },
+    { id: "milresultados", url: mil + "la-granjita" + qFecha },
+    { id: "milresultados", url: mil + "zoologico-activo" + qFecha },
+    { id: "rodacadiz_anim", url: roda },
+    { id: "rodacadiz_triples", url: roda + "?tipo=triples" }
   ];
 }
 
@@ -518,7 +522,7 @@ async function ejecutar() {
       timezoneId: "America/Caracas"
     });
 
-    for (const origen of ORIGENES) {
+     for (const origen of crearOrigenes(reloj.fecha)) {
       try {
         const lista = await leerPagina(context, origen);
         for (const item of lista) {
