@@ -237,10 +237,11 @@ async function leerPagina(context, origen) {
         /(triple|trio|trinapa|terminal|ruca)/i.test(sinAcentos(ruletaTexto)) ||
         (ruletaSlug === "la_ricachona" && !/animal/i.test(sinAcentos(ruletaTexto)));
 
-      if (esTriple) {
+        if (esTriple) {
         const encontrados = [];
-        for (const celda of sig) {
-          if (PALABRAS_SORTEO.test(sinAcentos(celda))) break;
+        for (let j = i + 1; j < Math.min(tokens.length, i + 6); j++) {
+          const celda = tokens[j];
+          if (extraerHora24(celda) || PALABRAS_SORTEO.test(sinAcentos(celda))) break;
           const nums = celda.match(/\b\d{3}\b/g);
           if (nums) encontrados.push(...nums);
           if (encontrados.length >= 4) break;
