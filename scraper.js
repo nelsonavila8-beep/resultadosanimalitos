@@ -150,6 +150,137 @@ function extraer1000Resultados($, origenUrl) {
 
   return items;
 }
+
+const SIGNOS_3 = /^(ARI|TAU|GEM|CAN|LEO|VIR|LIB|ESC|SAG|CAP|ACU|PIS)$/i;
+const ES_TERMINAL = /(terminal|la_ruca|el_terminalito)/i;
+
+function extraerLdhAnimalitos($, origenUrl) {
+  const items = [];
+  let ruletaActual = "";
+  let ultimaImg = "";
+  let ultimoAnimal = null;
+
+  $("h3, img, h4, h5").each((_, el) => {
+    const tag = el.tagName?.toLowerCase();
+
+    if (tag === "h3") {
+      const txt = $(el).text().replace(/\s+/g, " ").trim();
+      if (/publicidad|contacto/i.test(txt)) {
+        ruletaActual = "";
+        return;
+      }
+      if (PALABRAS_SORTEO.test(sinAcentos(txt)) && txt.length <= 48) {
+        ruletaActual = aSlug(txt);
+        ultimaImg = "";
+        ultimoAnimal = null;
+      }
+      return;
+    }
+
+    if (!ruletaActual) return;
+
+    if (tag === "img") {
+      const src = $(el).attr("data-src") || $(el).attr("src") || "";
+      if (/animals_img/i.test(src) && !/patronus|ads|logo|side-/i.test(src)) {
+        ultimaImg = extraerUrlRealImagen(src, origenUrl);
+      }
+      return;
+    }
+
+    if (tag === "h4") {
+      const txt = $(el).text().replace(/\s+/g, " ").trim();
+      const m = txt.match(/^(00|\d{1,2})\s+([A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,24})$/);
+      if (m) {
+        ultimoAnimal = { codigo: m[1], nombre: m[2].trim() };
+      }
+      return;
+    }
+
+    if (tag === "h5" && ultimoAnimal) {
+      const h = extraerHora24($(el).text());
+      if (h) {
+        items.push({
+          tipo: "animalitos",
+          ruleta: ruletaActual,
+          titulo: `${ultimoAnimal.codigo} ${ultimoAnimal.nombre}`,
+          horaNum: h.hora,
+          horaTxt: h.texto,
+          codigo: ultimoAnimal.codigo,
+          imagenRemota: ultimaImg
+        });
+      }
+      ultimoAnimal = null;
+      ultimaImg = "";
+    }
+  });
+
+  return items;
+}
+
+function extraerLdhLoterias($) {
+  const items = [];
+  $("br, p, div, li, tr, td, th, span, h1, h2, h3, h4, h5, strong, b").after("\n");
+  const lineas = $("body").text()
+    .split(/\r?\n/)
+    .map((t) => t.replace(/\s+/g, " ").trim())
+    .filter((t) => t.length > 0 && t.length <= 50);
+
+  let loteria = "";
+  let horaActual = null;
+  let triples = [];
+  let signo = "";
+
+  const cerrarSorteo = () => {
+    if (loteria && horaActual && triples.length > 0 && !ES_TERMINAL.test(loteria)) {
+      const cols = triples.slice(0, 4);
+      items.push({
+        tipo: "triples",
+        ruleta: loteria,
+        titulo: signo ? `${cols.join(" | ")} · ${signo}` : cols.join(" | "),
+        horaNum: horaActual.hora,
+        horaTxt: horaActual.texto,
+        codigo: cols[0],
+        imagenRemota: ""
+      });
+    }
+    horaActual = null;
+    triples = [];
+    signo = "";
+  };
+
+  for (const linea of lineas) {
+    if (/publicidad|contacto|resultados de ayer/i.test(linea)) {
+      cerrarSorteo();
+      loteria = "";
+      continue;
+    }
+
+    const h = extraerHora24(linea);
+    if (h && linea.length <= 12) {
+      cerrarSorteo();
+      horaActual = h;
+      continue;
+    }
+
+    if (!h && PALABRAS_SORTEO.test(sinAcentos(linea)) && !/^\d/.test(linea) && linea.length <= 36) {
+      cerrarSorteo();
+      loteria = aSlug(linea);
+      continue;
+    }
+
+    if (!loteria || !horaActual) continue;
+
+    if (/^\d{3}$/.test(linea)) {
+      triples.push(linea);
+    } else if (SIGNOS_3.test(linea)) {
+      signo = linea.charAt(0).toUpperCase() + linea.slice(1).toLowerCase();
+    }
+  }
+
+  cerrarSorteo();
+  return items;
+}
+
 async function leerPagina(context, origen) {
   const page = await context.newPage();
   try {
@@ -158,6 +289,18 @@ async function leerPagina(context, origen) {
     const html = await page.content();
     const $ = cheerio.load(html);
     $("script, style, noscript, svg").remove();
+    if (origen.id === "loteriadehoy_anim") {
+      const anims = extraerLdhAnimalitos($, origen.url);
+      console.log(`${origen.id} -> animalitos: ${anims.length}, triples: 0`);
+      return anims;
+    }
+
+    if (origen.id === "loteriadehoy_loterias") {
+      const trips = extraerLdhLoterias($);
+      console.log(`${origen.id} -> animalitos: 0, triples: ${trips.length}`);
+      return trips;
+    }
+
 
     const hallazgos = [];
     if (origen.id === "milresultados") {
