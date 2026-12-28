@@ -1,28 +1,5 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "01:18",
-  "registros": {
-    "animalitos__loto_chaima__08:00": {
-      "tipo": "animalitos",
-      "ruleta": "loto_chaima",
-      "titulo": "8 Chaima",
-      "horaNum": 8,
-      "horaTxt": "08:00",
-      "valor": "8",
-      "imagen": "",
-      "imagenRespaldo": "",
-      "fuente": "rodacadiz_anim"
-    },
-    "animalitos__chance_animal__09:00": {
-      "tipo": "animalitos",
-      "ruleta": "chance_animal",
-      "titulo": "9 Animal",
-      "horaNum": 9,
-      "horaTxt": "09:00",
-      "valor": "9",
-      "imagen": "",
-      "imagenRespaldo": "",
-      "fuente": "rodacadiz_anim"
-    }
-  }
+  "actualizado": "01:36",
+  "registros": {}
 }
