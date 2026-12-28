@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "11:17",
+  "actualizado": "12:00",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -936,6 +936,72 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__el_guacharito_millonario__11:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "3 Ciempies",
+      "horaNum": 11,
+      "horaTxt": "11:30",
+      "valor": "3",
+      "imagen": "img/el_guacharito_millonario/3.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__11:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "95 Escarabajo",
+      "horaNum": 11,
+      "horaTxt": "11:15",
+      "valor": "95",
+      "imagen": "img/selva_plus/95.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Escarabajo_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__11:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "60 Camaleon",
+      "horaNum": 11,
+      "horaTxt": "11:15",
+      "valor": "60",
+      "imagen": "img/centena_plus/60.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Camaleon_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_int_lotto_internacional__11:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_int_lotto_internacional",
+      "titulo": "3 Ciempies",
+      "horaNum": 11,
+      "horaTxt": "11:30",
+      "valor": "3",
+      "imagen": "img/lotto_activo_int_lotto_internacional/3.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__11:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "3 Ciempies",
+      "horaNum": 11,
+      "horaTxt": "11:30",
+      "valor": "3",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__lotto_activo__12:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "21 Gallo",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "21",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
     }
   }
 }
