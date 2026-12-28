@@ -147,6 +147,7 @@ async function ejecutar() {
   for (const origen of ORIGENES) {
     try {
       const lista = await leerPagina(origen);
+      console.log(`${origen.id}: ${lista.length} hallazgos`);
       for (const item of lista) {
         const clave = `${item.tipo}__${item.ruleta}__${item.horaTxt}`;
         if (registros[clave]) continue;
