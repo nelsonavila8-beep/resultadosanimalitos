@@ -517,7 +517,7 @@ async function leerPagina(context, origen) {
 }
 
 async function ejecutar() {
-  const reloj = relojCaracas();
+    const reloj = relojCaracas();
   const rutaEstado = path.join("data", "estado.json");
   const rutaDatos = path.join("data", "resultados.json");
   const estado = leerJson(rutaEstado, { fecha: reloj.fecha, horasCerradas: [] });
@@ -525,17 +525,16 @@ async function ejecutar() {
     estado.fecha = reloj.fecha;
     estado.horasCerradas = [];
   }
-
-  if (estado.horasCerradas.includes(reloj.hora)) {
-    console.log(`Hora ${reloj.hora}:00 ya completa; se omiten consultas.`);
-    return;
-  }
-
+  
   const previo = leerJson(rutaDatos, { fecha: reloj.fecha, registros: {} });
   const registros = previo.fecha === reloj.fecha ? previo.registros : {};
   const BASURA_GUARDADA = /\b(espera|esperando|pendiente|internacional|activo|millonario|plus|animalitos|animal|chaima)\b/i;
   for (const [k, v] of Object.entries(registros)) {
-    if (BASURA_GUARDADA.test(v.titulo || "")) delete registros[k];
+  const [hV, mV] = String(v.horaTxt || "99:99").split(":").map(Number);
+  const minAhora = reloj.hora * 60 + Number(reloj.etiqueta.split(":")[1] || 0);
+  if (BASURA_GUARDADA.test(v.titulo || "") || hV * 60 + (mV || 0) > minAhora + 2) {
+   delete registros[k];
+    }
   }
 
   const browser = await chromium.launch({ headless: true });
@@ -550,6 +549,11 @@ async function ejecutar() {
       try {
         const lista = await leerPagina(context, origen);
         for (const item of lista) {
+          const minutosAhora = reloj.hora * 60 + Number(reloj.etiqueta.split(":")[1] || 0);
+          const [hItem, mItem] = item.horaTxt.split(":").map(Number);
+          const minutosItem = hItem * 60 + (mItem || 0);
+          if (minutosItem > minutosAhora + 2) continue;
+
           const clave = `${item.tipo}__${item.ruleta}__${item.horaTxt}`;
           const existente = registros[clave];
           const mejoraTriple =
@@ -581,12 +585,6 @@ async function ejecutar() {
     }
   } finally {
     await browser.close();
-  }
-
-  const enEstaHora = Object.values(registros).filter((r) => r.horaNum === reloj.hora).length;
-  const meta = METAS_POR_HORA[reloj.hora] ?? 12;
-  if (enEstaHora >= meta && !estado.horasCerradas.includes(reloj.hora)) {
-    estado.horasCerradas.push(reloj.hora);
   }
 
   fs.mkdirSync("data", { recursive: true });
