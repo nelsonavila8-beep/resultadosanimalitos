@@ -5,6 +5,7 @@ import { chromium } from "playwright";
 
 const ORIGENES = [
   { id: "loteriadehoy", url: "https://loteriadehoy.com" },
+  { id: "milresultados", url: "https://1000resultados.com" },
   { id: "elcalamar", url: "https://elcalamardelasuerte.com" },
   { id: "rodacadiz", url: "https://rodacadiz.com" }
 ];
@@ -21,8 +22,8 @@ const METAS_POR_HORA = {
   18: 16, 19: 16, 20: 6
 };
 
-const PALABRAS_SORTEO = /(lotto|loto|granjita|guacharo|guacharito|selva|centena|chance|ruleta|granja|ricachona|jungla|chaima|triple|trio|zulia|tachira|caracas|caliente|zamorano|dorado|facil|monje|activo|condor|tropigana|fruitagana|zoologico|pantera|cardenal|fauna|foca|calamar|ruco|ruca)/i;
-const RUIDO = /^(pendiente|esperando|activa|sorteos oficiales|estadisticas|compartir|hora|triple|terminal|signo|letra|comodin|por salir|hoy)$/i;
+const PALABRAS_SORTEO = /(lotto|loto|granjita|guacharo|guacharito|selva|centena|chance|ruleta|ruletica|granja|granjazo|ricachona|jungla|chaima|triple|trio|trinapa|zulia|tachira|caracas|caliente|zamorano|dorado|facil|monje|activo|condor|cazaloton|mega animal|super gana|zoologico|ruca|terminal)/i;
+const RUIDO = /^(pendiente|esperando|activa|sorteos oficiales|estadisticas|compartir|hora|triple|terminal|signo|letra|comodin|por salir|hoy|sorteo|consultar|inicio)$/i;
 
 const sinAcentos = (txt) =>
   String(txt || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -64,9 +65,38 @@ function extraerHora24(texto) {
   return { hora: h, texto: `${String(h).padStart(2, "0")}:${m[2]}` };
 }
 
+function decodificarAlt(altRaw) {
+  const alt = String(altRaw || "").trim();
+  if (!alt) return "";
+  if (/^[A-Za-z0-9+/]{4,}={0,2}$/.test(alt) && alt.length % 4 === 0) {
+    try {
+      const dec = Buffer.from(alt, "base64").toString("utf8").trim();
+      if (/^[A-Za-zÁÉÍÓÚáéíóúÑñ0-9 \-]{3,28}$/.test(dec)) return dec;
+    } catch {
+      return alt;
+    }
+  }
+  return alt;
+}
+
+function extraerUrlRealImagen(src, baseUrl) {
+  if (!src) return "";
+  try {
+    const u = new URL(src, baseUrl);
+    const embebida = u.searchParams.get("url");
+    if (embebida && /^[A-Za-z0-9+/=_-]+$/.test(embebida)) {
+      const dec = Buffer.from(embebida, "base64").toString("utf8");
+      if (/^https?:\/\//i.test(dec)) return dec;
+    }
+    return u.href;
+  } catch {
+    return src;
+  }
+}
+
 async function bajarImagenLocal(ruletaSlug, codigo, urlImg) {
   if (!urlImg || !codigo) return "";
-  const ext = (urlImg.split("?")[0].match(/\.(webp|png|jpg|jpeg)$/i)?.[0] || ".webp").toLowerCase();
+  const ext = (urlImg.split("?")[0].match(/\.(webp|png|jpg|jpeg)$/i)?.[0] || ".png").toLowerCase();
   const carpeta = path.join("img", ruletaSlug);
   const destino = path.join(carpeta, `${codigo}${ext}`);
   if (fs.existsSync(destino)) return destino.replace(/\\/g, "/");
@@ -82,6 +112,39 @@ async function bajarImagenLocal(ruletaSlug, codigo, urlImg) {
   }
 }
 
+function extraer1000Resultados($, origenUrl) {
+  const items = [];
+  const tituloPagina = $("h1").first().text().trim() || "Zoologico Activo";
+  const ruletaDefecto = aSlug(tituloPagina);
+
+  $("img").each((_, el) => {
+    const srcRaw = $(el).attr("data-src") || $(el).attr("src") || "";
+    const urlReal = extraerUrlRealImagen(srcRaw, origenUrl);
+    if (!urlReal || /logo|ads|banner|favicon/i.test(urlReal)) return;
+
+    const mRuta = urlReal.match(/\/animals\/([^/]+)\/(00|\d{1,2})\.(png|webp|jpg|jpeg)/i);
+    if (!mRuta) return;
+
+    const ruleta = aSlug(mRuta[1]) || ruletaDefecto;
+    const codigo = mRuta[2];
+    const animal = decodificarAlt($(el).attr("alt"));
+    const bloque = $(el).closest("div, article, section, li").parent().text().replace(/\s+/g, " ");
+    const h = extraerHora24(bloque);
+    if (!h) return;
+
+    items.push({
+      tipo: "animalitos",
+      ruleta,
+      titulo: animal ? `${codigo} ${animal}` : codigo,
+      horaNum: h.hora,
+      horaTxt: h.texto,
+      codigo,
+      imagenRemota: urlReal
+    });
+  });
+
+  return items;
+}
 async function leerPagina(context, origen) {
   const page = await context.newPage();
   try {
@@ -91,15 +154,51 @@ async function leerPagina(context, origen) {
     const $ = cheerio.load(html);
     $("script, style, noscript, svg").remove();
 
+    const hallazgos = [];
+    if (origen.id === "milresultados") {
+      hallazgos.push(...extraer1000Resultados($, origen.url));
+    }
+
     const imgsPorCodigo = new Map();
     $("img").each((_, el) => {
       const src = $(el).attr("data-src") || $(el).attr("src") || "";
       if (!src || /logo|ads|banner|favicon|cookie/i.test(src)) return;
-      const urlAbs = new URL(src, origen.url).href;
-      const pista = `${$(el).attr("alt") || ""} ${src}`;
+      const urlAbs = extraerUrlRealImagen(src, origen.url);
+      const pista = `${decodificarAlt($(el).attr("alt"))} ${urlAbs}`;
       const m = pista.match(/(?:^|[^0-9])(00|[0-9]{1,2})(?:[^0-9]|$)/);
       if (m && !imgsPorCodigo.has(m[1])) {
         imgsPorCodigo.set(m[1], urlAbs);
+      }
+    });
+
+    let tablaGrupo = "";
+    $("h1, h2, h3, h4, caption, tr").each((_, el) => {
+      const tag = el.tagName?.toLowerCase();
+      if (tag !== "tr") {
+        const t = $(el).text().replace(/\s+/g, " ").trim();
+        if (PALABRAS_SORTEO.test(sinAcentos(t)) && t.length <= 45) tablaGrupo = t;
+        return;
+      }
+      const celdas = $(el).find("th, td").map((__, c) => $(c).text().replace(/\s+/g, " ").trim()).get();
+      if (celdas.length < 2) return;
+      const filaTxt = celdas.join(" ");
+      const h = extraerHora24(filaTxt);
+      if (!h || !tablaGrupo) return;
+
+      const triples = celdas.slice(1).join(" ").match(/\b\d{3}\b/g);
+      if (triples && triples.length >= 1) {
+        const columnas = triples.slice(0, 4);
+        const signo = celdas.slice(1).join(" ").match(/\b(ARI|TAU|GEM|CAN|LEO|VIR|LIB|ESC|SAG|CAP|ACU|PIS|Aries|Tauro|Géminis|Geminis|Cáncer|Cancer|Leo|Virgo|Libra|Escorpio|Sagitario|Capricornio|Acuario|Piscis)\b/i);
+        const textoFinal = signo ? `${columnas.join(" | ")} · ${signo[1]}` : columnas.join(" | ");
+        hallazgos.push({
+          tipo: "triples",
+          ruleta: aSlug(tablaGrupo),
+          titulo: textoFinal,
+          horaNum: h.hora,
+          horaTxt: h.texto,
+          codigo: columnas[0],
+          imagenRemota: ""
+        });
       }
     });
 
@@ -109,9 +208,7 @@ async function leerPagina(context, origen) {
       .map((t) => t.replace(/\s+/g, " ").trim())
       .filter((t) => t.length > 0 && t.length <= 80 && !RUIDO.test(sinAcentos(t)));
 
-    const hallazgos = [];
     let grupoActual = "";
-
     for (let i = 0; i < tokens.length; i++) {
       const tok = tokens[i];
       const h = extraerHora24(tok);
@@ -120,31 +217,52 @@ async function leerPagina(context, origen) {
         grupoActual = tok;
         continue;
       }
-
       if (!h) continue;
 
-      const previo = tokens[i - 1] || "";
+      const ant2 = tokens[i - 2] || "";
+      const ant1 = tokens[i - 1] || "";
       const ruletaTexto =
-        PALABRAS_SORTEO.test(sinAcentos(previo)) && !extraerHora24(previo) && previo.length <= 42
-          ? previo
+        PALABRAS_SORTEO.test(sinAcentos(ant1)) && !extraerHora24(ant1) && ant1.length <= 42
+          ? ant1
           : grupoActual;
       if (!ruletaTexto) continue;
 
-      const sig1 = tokens[i + 1] || "";
-      const sig2 = tokens[i + 2] || "";
-      const combinado = `${tok} ${sig1} ${sig2}`.replace(/\s+/g, " ").trim();
-      if (/pendiente|esperando|por salir/i.test(combinado)) continue;
-
-      const mGuion = combinado.match(/\b(00|\d{1,2})\s*[-–]\s*([A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,22})/);
-      const mNombreNum = combinado.match(/\b([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,18})\s+(00|\d{1,2})\b/);
-      const mTriple = `${sig1} ${sig2}`.match(/\b(\d{3})\b/);
+      const sig = tokens.slice(i + 1, i + 6).filter((x) => !extraerHora24(x));
+      const ventana = `${ant2} ${ant1} ${tok} ${sig.slice(0, 3).join(" ")}`.replace(/\s+/g, " ").trim();
+      if (/pendiente|esperando|por salir/i.test(ventana)) continue;
 
       const ruletaSlug = aSlug(ruletaTexto);
       const esTriple =
-        /(triple|trio|terminal|ruco|ruca)/i.test(sinAcentos(ruletaTexto)) ||
-        (ruletaSlug === "la_ricachona" && Boolean(mTriple) && !mGuion);
+        /(triple|trio|trinapa|terminal|ruca)/i.test(sinAcentos(ruletaTexto)) ||
+        (ruletaSlug === "la_ricachona" && !/animal/i.test(sinAcentos(ruletaTexto)));
 
-      if (mGuion && !esTriple) {
+      if (esTriple) {
+        const encontrados = [];
+        for (const celda of sig) {
+          if (PALABRAS_SORTEO.test(sinAcentos(celda))) break;
+          const nums = celda.match(/\b\d{3}\b/g);
+          if (nums) encontrados.push(...nums);
+          if (encontrados.length >= 4) break;
+        }
+        if (encontrados.length > 0) {
+          const cols = encontrados.slice(0, 4);
+          hallazgos.push({
+            tipo: "triples",
+            ruleta: ruletaSlug,
+            titulo: cols.join(" | "),
+            horaNum: h.hora,
+            horaTxt: h.texto,
+            codigo: cols[0],
+            imagenRemota: ""
+          });
+        }
+        continue;
+      }
+
+      const mGuion = ventana.match(/\b(00|\d{1,2})\s*[-–]?\s*([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,20})\b/);
+      const mNombreNum = ventana.match(/\b([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,18})\s+(00|\d{1,2})\b/);
+
+      if (mGuion && !/^(am|pm|del|las|los|por|sorteo)$/i.test(mGuion[2])) {
         const codigo = mGuion[1];
         const animal = mGuion[2].trim();
         hallazgos.push({
@@ -156,7 +274,7 @@ async function leerPagina(context, origen) {
           codigo,
           imagenRemota: imgsPorCodigo.get(codigo) || ""
         });
-      } else if (mNombreNum && !esTriple && !/^(am|pm)$/i.test(mNombreNum[1])) {
+      } else if (mNombreNum && !/^(am|pm|del|las|los|por|sorteo)$/i.test(mNombreNum[1])) {
         const animal = mNombreNum[1].trim();
         const codigo = mNombreNum[2];
         hallazgos.push({
@@ -168,20 +286,12 @@ async function leerPagina(context, origen) {
           codigo,
           imagenRemota: imgsPorCodigo.get(codigo) || ""
         });
-      } else if (esTriple && mTriple) {
-        hallazgos.push({
-          tipo: "triples",
-          ruleta: ruletaSlug,
-          titulo: mTriple[1],
-          horaNum: h.hora,
-          horaTxt: h.texto,
-          codigo: mTriple[1],
-          imagenRemota: ""
-        });
       }
     }
 
-    console.log(`${origen.id} -> html: ${html.length} bytes, tokens: ${tokens.length}, items: ${hallazgos.length}`);
+    const nAnim = hallazgos.filter((x) => x.tipo === "animalitos").length;
+    const nTrip = hallazgos.filter((x) => x.tipo === "triples").length;
+    console.log(`${origen.id} -> animalitos: ${nAnim}, triples: ${nTrip}`);
     return hallazgos;
   } finally {
     await page.close();
@@ -219,10 +329,18 @@ async function ejecutar() {
         const lista = await leerPagina(context, origen);
         for (const item of lista) {
           const clave = `${item.tipo}__${item.ruleta}__${item.horaTxt}`;
-          if (registros[clave]) continue;
+          const existente = registros[clave];
+          const mejoraTriple =
+            item.tipo === "triples" &&
+            existente &&
+            item.titulo.length > existente.titulo.length;
+
+          if (existente && !mejoraTriple) continue;
+
           const imgLocal = item.imagenRemota
             ? await bajarImagenLocal(item.ruleta, item.codigo, item.imagenRemota)
-            : "";
+            : existente?.imagen || "";
+
           registros[clave] = {
             tipo: item.tipo,
             ruleta: item.ruleta,
@@ -231,7 +349,7 @@ async function ejecutar() {
             horaTxt: item.horaTxt,
             valor: item.codigo,
             imagen: imgLocal,
-            imagenRespaldo: item.imagenRemota,
+            imagenRespaldo: item.imagenRemota || existente?.imagenRespaldo || "",
             fuente: origen.id
           };
         }
