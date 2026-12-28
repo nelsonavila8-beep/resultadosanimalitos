@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "19:07",
+  "actualizado": "19:42",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -3089,6 +3089,149 @@
       "horaNum": 19,
       "horaTxt": "19:00",
       "valor": "862",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__lotto_activo_2_monje_millonario__19:05": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_2_monje_millonario",
+      "titulo": "5 Leon",
+      "horaNum": 19,
+      "horaTxt": "19:05",
+      "valor": "5",
+      "imagen": "img/lotto_activo_2_monje_millonario/5.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Leon_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__19:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "11 Gato",
+      "horaNum": 19,
+      "horaTxt": "19:30",
+      "valor": "11",
+      "imagen": "img/el_guacharito_millonario/11.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gato_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__19:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "49 Pereza",
+      "horaNum": 19,
+      "horaTxt": "19:15",
+      "valor": "49",
+      "imagen": "img/selva_plus/49.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pereza_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__19:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "35 Jirafa",
+      "horaNum": 19,
+      "horaTxt": "19:15",
+      "valor": "35",
+      "imagen": "img/centena_plus/35.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jirafa_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_int_lotto_internacional__19:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_int_lotto_internacional",
+      "titulo": "20 Cochino",
+      "horaNum": 19,
+      "horaTxt": "19:30",
+      "valor": "20",
+      "imagen": "img/lotto_activo_int_lotto_internacional/20.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cochino_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "18 Burro",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "18",
+      "imagen": "img/ruleta_activa/18.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Burro_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__19:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "23 Cebra",
+      "horaNum": 19,
+      "horaTxt": "19:10",
+      "valor": "23",
+      "imagen": "img/la_ricachona/23.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cebra_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__19:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "20 Cochino",
+      "horaNum": 19,
+      "horaTxt": "19:30",
+      "valor": "20",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__monje_millonario__19:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "5 Leon",
+      "horaNum": 19,
+      "horaTxt": "19:05",
+      "valor": "5",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "triples__loteria_de_caracas__19:00": {
+      "tipo": "triples",
+      "ruleta": "loteria_de_caracas",
+      "titulo": "293 | 001 | 056 · Capricornio",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "293",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__loteria_del_zulia__19:05": {
+      "tipo": "triples",
+      "ruleta": "loteria_del_zulia",
+      "titulo": "259 | 239 | 508 · Leo",
+      "horaNum": 19,
+      "horaTxt": "19:05",
+      "valor": "259",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_caliente__19:10": {
+      "tipo": "triples",
+      "ruleta": "triple_caliente",
+      "titulo": "912 | 033 | 073 · Leo",
+      "horaNum": 19,
+      "horaTxt": "19:10",
+      "valor": "912",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__19:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "273",
+      "horaNum": 19,
+      "horaTxt": "19:05",
+      "valor": "273",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
