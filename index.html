@@ -81,16 +81,30 @@
       }
     }
 
-    async function refrescar() {
-      try {
-        const res = await fetch(`./data/resultados.json?v=${Date.now()}`);
-        cache = await res.json();
-        document.getElementById("marca").textContent = `${cache.fecha} · ${cache.actualizado}`;
-        pintar();
-      } catch {
-        document.getElementById("marca").textContent = "Sin primera ejecución todavía";
-      }
+   let firmaActual = "";
+
+async function refrescar() {
+  if (document.hidden) return;
+  try {
+    const res = await fetch(`./data/resultados.json?v=${Date.now()}`, {
+      cache: "no-store"
+    });
+    if (!res.ok) return;
+    const datos = await res.json();
+    const total = Object.keys(datos.registros || {}).length;
+    const firmaNueva = `${datos.fecha || ""}|${datos.actualizado || ""}|${total}`;
+    if (firmaNueva !== firmaActual) {
+      firmaActual = firmaNueva;
+      cache = datos;
+      document.getElementById("marca").textContent = `${cache.fecha} · ${cache.actualizado}`;
+      pintar();
     }
+  } catch {
+    if (!firmaActual) {
+      document.getElementById("marca").textContent = "Sin primera ejecución todavía";
+    }
+  }
+}
 
     document.querySelectorAll("[data-ver]").forEach((b) => {
       b.addEventListener("click", () => {
@@ -103,6 +117,10 @@
 
     refrescar();
     setInterval(refrescar, 60000);
+    document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) refrescar();
+});
+window.addEventListener("focus", refrescar);
   </script>
 </body>
 </html>
