@@ -1,11 +1,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import * as cheerio from "cheerio";
+import { chromium } from "playwright";
 
 const ORIGENES = [
+  { id: "loteriadehoy", url: "https://loteriadehoy.com" },
   { id: "elcalamar", url: "https://elcalamardelasuerte.com" },
-  { id: "rodacadiz", url: "https://rodacadiz.com" },
-  { id: "loteriadehoy", url: "https://loteriadehoy.com" }
+  { id: "rodacadiz", url: "https://rodacadiz.com" }
 ];
 
 const HEADERS = {
@@ -81,110 +82,110 @@ async function bajarImagenLocal(ruletaSlug, codigo, urlImg) {
   }
 }
 
-async function leerPagina(origen) {
-  const resp = await fetch(origen.url, { headers: HEADERS });
-  if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-  const html = await resp.text();
-  const $ = cheerio.load(html);
-  $("script, style, noscript, svg").remove();
+async function leerPagina(context, origen) {
+  const page = await context.newPage();
+  try {
+    await page.goto(origen.url, { waitUntil: "domcontentloaded", timeout: 30000 });
+    await page.waitForTimeout(3500);
+    const html = await page.content();
+    const $ = cheerio.load(html);
+    $("script, style, noscript, svg").remove();
 
-  const imgsPorCodigo = new Map();
-  $("img").each((_, el) => {
-    const src = $(el).attr("data-src") || $(el).attr("src") || "";
-    if (!src || /logo|ads|banner|favicon|cookie/i.test(src)) return;
-    const urlAbs = new URL(src, origen.url).href;
-    const pista = `${$(el).attr("alt") || ""} ${src}`;
-    const m = pista.match(/(?:^|[^0-9])(00|[0-9]{1,2})(?:[^0-9]|$)/);
-    if (m && !imgsPorCodigo.has(m[1])) {
-      imgsPorCodigo.set(m[1], urlAbs);
+    const imgsPorCodigo = new Map();
+    $("img").each((_, el) => {
+      const src = $(el).attr("data-src") || $(el).attr("src") || "";
+      if (!src || /logo|ads|banner|favicon|cookie/i.test(src)) return;
+      const urlAbs = new URL(src, origen.url).href;
+      const pista = `${$(el).attr("alt") || ""} ${src}`;
+      const m = pista.match(/(?:^|[^0-9])(00|[0-9]{1,2})(?:[^0-9]|$)/);
+      if (m && !imgsPorCodigo.has(m[1])) {
+        imgsPorCodigo.set(m[1], urlAbs);
+      }
+    });
+
+    $("br, p, div, li, tr, td, th, span, h1, h2, h3, h4, strong, b").after("\n");
+    const tokens = $("body").text()
+      .split(/\r?\n/)
+      .map((t) => t.replace(/\s+/g, " ").trim())
+      .filter((t) => t.length > 0 && t.length <= 80 && !RUIDO.test(sinAcentos(t)));
+
+    const hallazgos = [];
+    let grupoActual = "";
+
+    for (let i = 0; i < tokens.length; i++) {
+      const tok = tokens[i];
+      const h = extraerHora24(tok);
+
+      if (!h && PALABRAS_SORTEO.test(sinAcentos(tok)) && tok.length <= 42 && !/^\d/.test(tok)) {
+        grupoActual = tok;
+        continue;
+      }
+
+      if (!h) continue;
+
+      const previo = tokens[i - 1] || "";
+      const ruletaTexto =
+        PALABRAS_SORTEO.test(sinAcentos(previo)) && !extraerHora24(previo) && previo.length <= 42
+          ? previo
+          : grupoActual;
+      if (!ruletaTexto) continue;
+
+      const sig1 = tokens[i + 1] || "";
+      const sig2 = tokens[i + 2] || "";
+      const combinado = `${tok} ${sig1} ${sig2}`.replace(/\s+/g, " ").trim();
+      if (/pendiente|esperando|por salir/i.test(combinado)) continue;
+
+      const mGuion = combinado.match(/\b(00|\d{1,2})\s*[-–]\s*([A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,22})/);
+      const mNombreNum = combinado.match(/\b([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,18})\s+(00|\d{1,2})\b/);
+      const mTriple = `${sig1} ${sig2}`.match(/\b(\d{3})\b/);
+
+      const ruletaSlug = aSlug(ruletaTexto);
+      const esTriple =
+        /(triple|trio|terminal|ruco|ruca)/i.test(sinAcentos(ruletaTexto)) ||
+        (ruletaSlug === "la_ricachona" && Boolean(mTriple) && !mGuion);
+
+      if (mGuion && !esTriple) {
+        const codigo = mGuion[1];
+        const animal = mGuion[2].trim();
+        hallazgos.push({
+          tipo: "animalitos",
+          ruleta: ruletaSlug,
+          titulo: `${codigo} ${animal}`,
+          horaNum: h.hora,
+          horaTxt: h.texto,
+          codigo,
+          imagenRemota: imgsPorCodigo.get(codigo) || ""
+        });
+      } else if (mNombreNum && !esTriple && !/^(am|pm)$/i.test(mNombreNum[1])) {
+        const animal = mNombreNum[1].trim();
+        const codigo = mNombreNum[2];
+        hallazgos.push({
+          tipo: "animalitos",
+          ruleta: ruletaSlug,
+          titulo: `${codigo} ${animal}`,
+          horaNum: h.hora,
+          horaTxt: h.texto,
+          codigo,
+          imagenRemota: imgsPorCodigo.get(codigo) || ""
+        });
+      } else if (esTriple && mTriple) {
+        hallazgos.push({
+          tipo: "triples",
+          ruleta: ruletaSlug,
+          titulo: mTriple[1],
+          horaNum: h.hora,
+          horaTxt: h.texto,
+          codigo: mTriple[1],
+          imagenRemota: ""
+        });
+      }
     }
-  });
 
-  // Separa cada etiqueta de bloque en su propia línea aunque el HTML venga minificado
-  $("br, p, div, li, tr, td, th, span, h1, h2, h3, h4, strong, b").after("\n");
-  const tokens = $("body").text()
-    .split(/\r?\n/)
-    .map((t) => t.replace(/\s+/g, " ").trim())
-    .filter((t) => t.length > 0 && t.length <= 80 && !RUIDO.test(sinAcentos(t)));
-
-  const hallazgos = [];
-  let grupoActual = "";
-
-  for (let i = 0; i < tokens.length; i++) {
-    const tok = tokens[i];
-    const h = extraerHora24(tok);
-
-    if (!h && PALABRAS_SORTEO.test(sinAcentos(tok)) && tok.length <= 42 && !/^\d/.test(tok)) {
-      grupoActual = tok;
-      continue;
-    }
-
-    if (!h) continue;
-
-    // Si justo antes de la hora aparece el nombre de la ruleta (formato "Resultados de Hoy"), úsalo
-    const previo = tokens[i - 1] || "";
-    const ruletaTexto =
-      PALABRAS_SORTEO.test(sinAcentos(previo)) && !extraerHora24(previo) && previo.length <= 42
-        ? previo
-        : grupoActual;
-    if (!ruletaTexto) continue;
-
-    const sig1 = tokens[i + 1] || "";
-    const sig2 = tokens[i + 2] || "";
-    const combinado = `${tok} ${sig1} ${sig2}`.replace(/\s+/g, " ").trim();
-    if (/pendiente|esperando|por salir/i.test(combinado)) continue;
-
-    // Formato 1: "0 - DELFÍN" o "44 - CHIGUIRE" (El Calamar DLS)
-    const mGuion = combinado.match(/\b(00|\d{1,2})\s*[-–]\s*([A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,22})/);
-    // Formato 2: "8:00 am Pavo 17" (Rodacadiz)
-    const mNombreNum = combinado.match(/\b([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,18})\s+(00|\d{1,2})\b/);
-    // Formato 3: Triple de 3 dígitos ("736", "051", "794")
-    const mTriple = `${sig1} ${sig2}`.match(/\b(\d{3})\b/);
-
-    const ruletaSlug = aSlug(ruletaTexto);
-    const esTriple =
-      /(triple|trio|terminal|ruco|ruca)/i.test(sinAcentos(ruletaTexto)) ||
-      (ruletaSlug === "la_ricachona" && Boolean(mTriple) && !mGuion);
-
-    if (mGuion && !esTriple) {
-      const codigo = mGuion[1];
-      const animal = mGuion[2].trim();
-      hallazgos.push({
-        tipo: "animalitos",
-        ruleta: ruletaSlug,
-        titulo: `${codigo} ${animal}`,
-        horaNum: h.hora,
-        horaTxt: h.texto,
-        codigo,
-        imagenRemota: imgsPorCodigo.get(codigo) || ""
-      });
-    } else if (mNombreNum && !esTriple && !/^(am|pm)$/i.test(mNombreNum[1])) {
-      const animal = mNombreNum[1].trim();
-      const codigo = mNombreNum[2];
-      hallazgos.push({
-        tipo: "animalitos",
-        ruleta: ruletaSlug,
-        titulo: `${codigo} ${animal}`,
-        horaNum: h.hora,
-        horaTxt: h.texto,
-        codigo,
-        imagenRemota: imgsPorCodigo.get(codigo) || ""
-      });
-    } else if (esTriple && mTriple) {
-      hallazgos.push({
-        tipo: "triples",
-        ruleta: ruletaSlug,
-        titulo: mTriple[1],
-        horaNum: h.hora,
-        horaTxt: h.texto,
-        codigo: mTriple[1],
-        imagenRemota: ""
-      });
-    }
+    console.log(`${origen.id} -> html: ${html.length} bytes, tokens: ${tokens.length}, items: ${hallazgos.length}`);
+    return hallazgos;
+  } finally {
+    await page.close();
   }
-
-  console.log(`${origen.id} -> html: ${html.length} bytes, tokens: ${tokens.length}, items: ${hallazgos.length}`);
-  return hallazgos;
 }
 
 async function ejecutar() {
@@ -205,30 +206,41 @@ async function ejecutar() {
   const previo = leerJson(rutaDatos, { fecha: reloj.fecha, registros: {} });
   const registros = previo.fecha === reloj.fecha ? previo.registros : {};
 
-  for (const origen of ORIGENES) {
-    try {
-      const lista = await leerPagina(origen);
-      for (const item of lista) {
-        const clave = `${item.tipo}__${item.ruleta}__${item.horaTxt}`;
-        if (registros[clave]) continue;
-        const imgLocal = item.imagenRemota
-          ? await bajarImagenLocal(item.ruleta, item.codigo, item.imagenRemota)
-          : "";
-        registros[clave] = {
-          tipo: item.tipo,
-          ruleta: item.ruleta,
-          titulo: item.titulo,
-          horaNum: item.horaNum,
-          horaTxt: item.horaTxt,
-          valor: item.codigo,
-          imagen: imgLocal,
-          imagenRespaldo: item.imagenRemota,
-          fuente: origen.id
-        };
+  const browser = await chromium.launch({ headless: true });
+  try {
+    const context = await browser.newContext({
+      userAgent: HEADERS["User-Agent"],
+      locale: "es-VE",
+      timezoneId: "America/Caracas"
+    });
+
+    for (const origen of ORIGENES) {
+      try {
+        const lista = await leerPagina(context, origen);
+        for (const item of lista) {
+          const clave = `${item.tipo}__${item.ruleta}__${item.horaTxt}`;
+          if (registros[clave]) continue;
+          const imgLocal = item.imagenRemota
+            ? await bajarImagenLocal(item.ruleta, item.codigo, item.imagenRemota)
+            : "";
+          registros[clave] = {
+            tipo: item.tipo,
+            ruleta: item.ruleta,
+            titulo: item.titulo,
+            horaNum: item.horaNum,
+            horaTxt: item.horaTxt,
+            valor: item.codigo,
+            imagen: imgLocal,
+            imagenRespaldo: item.imagenRemota,
+            fuente: origen.id
+          };
+        }
+      } catch (e) {
+        console.log(`Fallo ${origen.id}: ${e.message}`);
       }
-    } catch (e) {
-      console.log(`Fallo ${origen.id}: ${e.message}`);
     }
+  } finally {
+    await browser.close();
   }
 
   const enEstaHora = Object.values(registros).filter((r) => r.horaNum === reloj.hora).length;
