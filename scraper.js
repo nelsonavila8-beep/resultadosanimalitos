@@ -70,7 +70,8 @@ function extraerHora24(texto) {
   const mer = (m[3] || "").toUpperCase();
   if (mer === "PM" && h < 12) h += 12;
   if (mer === "AM" && h === 12) h = 0;
-  if (h > 23) return null;
+  if (!mer && h >= 1 && h <= 7) h += 12;
+  if (h < 8 || h > 23) return null;
   return { hora: h, texto: `${String(h).padStart(2, "0")}:${m[2]}` };
 }
 
@@ -227,8 +228,9 @@ function extraerLdhLoterias($) {
   const lineas = $("body").text()
     .split(/\r?\n/)
     .map((t) => t.replace(/\s+/g, " ").trim())
-    .filter((t) => t.length > 0 && t.length <= 50);
+    .filter((t) => t.length > 0 && t.length <= 60);
 
+  let enContenido = false;
   let loteria = "";
   let horaActual = null;
   let triples = [];
@@ -253,20 +255,32 @@ function extraerLdhLoterias($) {
   };
 
   for (const linea of lineas) {
-    if (/publicidad|contacto|resultados de ayer/i.test(linea)) {
-      cerrarSorteo();
-      loteria = "";
+    if (/mostrar resultados/i.test(linea)) {
+      enContenido = true;
       continue;
+    }
+    if (!enContenido) continue;
+
+    if (/quieres hacer publicidad|contacto/i.test(linea)) {
+      cerrarSorteo();
+      break;
     }
 
     const h = extraerHora24(linea);
-    if (h && linea.length <= 12) {
+    if (h) {
       cerrarSorteo();
       horaActual = h;
+      const resto = linea.replace(/\b\d{1,2}:\d{2}\s*(AM|PM)?\b/gi, " ").trim();
+      const numsInline = resto.match(/\b\d{3}\b/g);
+      if (numsInline) triples.push(...numsInline);
+      const sigInline = resto.match(/\b(ARI|TAU|GEM|CAN|LEO|VIR|LIB|ESC|SAG|CAP|ACU|PIS)\b/i);
+      if (sigInline) {
+        signo = sigInline[1].charAt(0).toUpperCase() + sigInline[1].slice(1).toLowerCase();
+      }
       continue;
     }
 
-    if (!h && PALABRAS_SORTEO.test(sinAcentos(linea)) && !/^\d/.test(linea) && linea.length <= 36) {
+    if (PALABRAS_SORTEO.test(sinAcentos(linea)) && !/^\d/.test(linea) && linea.length <= 38) {
       cerrarSorteo();
       loteria = aSlug(linea);
       continue;
@@ -457,6 +471,36 @@ async function leerPagina(context, origen) {
         continue;
       }
 
+        const ES_SIGNO = /^(am|pm|del|las|los|por|sorteo|aries|tauro|geminis|cancer|leo|virgo|libra|escorpio|sagitario|capricornio|acuario|piscis)$/i;
+      const mGuion = ventana.match(/\b(00|\d{1,2})\s*[-–]?\s*([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,20})\b/);
+      const mNombreNum = ventana.match(/\b([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,18})\s+(00|\d{1,2})\b/);
+
+      if (mGuion && !ES_SIGNO.test(sinAcentos(mGuion[2]))) {
+        const codigo = mGuion[1];
+        const animal = mGuion[2].trim();
+        hallazgos.push({
+          tipo: "animalitos",
+          ruleta: ruletaSlug,
+          titulo: `${codigo} ${animal}`,
+          horaNum: h.hora,
+          horaTxt: h.texto,
+          codigo,
+          imagenRemota: imgsPorCodigo.get(codigo) || ""
+        });
+      } else if (mNombreNum && !ES_SIGNO.test(sinAcentos(mNombreNum[1]))) {
+        const animal = mNombreNum[1].trim();
+        const codigo = mNombreNum[2];
+        hallazgos.push({
+          tipo: "animalitos",
+          ruleta: ruletaSlug,
+          titulo: `${codigo} ${animal}`,
+          horaNum: h.hora,
+          horaTxt: h.texto,
+          codigo,
+          imagenRemota: imgsPorCodigo.get(codigo) || ""
+        });
+      }
+    
       const mGuion = ventana.match(/\b(00|\d{1,2})\s*[-–]?\s*([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,20})\b/);
       const mNombreNum = ventana.match(/\b([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,18})\s+(00|\d{1,2})\b/);
 
@@ -487,10 +531,14 @@ async function leerPagina(context, origen) {
       }
     }
 
-    const nAnim = hallazgos.filter((x) => x.tipo === "animalitos").length;
-    const nTrip = hallazgos.filter((x) => x.tipo === "triples").length;
+    const filtrados =
+      origen.id === "rodacadiz_triples"
+        ? hallazgos.filter((x) => x.tipo === "triples")
+        : hallazgos;
+    const nAnim = filtrados.filter((x) => x.tipo === "animalitos").length;
+    const nTrip = filtrados.filter((x) => x.tipo === "triples").length;
     console.log(`${origen.id} -> animalitos: ${nAnim}, triples: ${nTrip}`);
-    return hallazgos;
+    return filtrados;
   } finally {
     await page.close();
   }
