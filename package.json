@@ -1,0 +1,7 @@
+﻿{
+  "name": "sorteos-gratis-web",
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": { "scrape": "node scraper.js" },
+  "dependencies": { "cheerio": "^1.0.0" }
+}

@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tablero de Sorteos</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 14px; font-family: system-ui, sans-serif; background: #0b1120; color: #f1f5f9; }
+    .barra { max-width: 1000px; margin: 0 auto 14px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; }
+    .btn { padding: 7px 13px; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: #f1f5f9; cursor: pointer; }
+    .btn.on { background: #0284c7; border-color: #0284c7; }
+    .malla { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    .tarjeta { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 12px; }
+    .tarjeta h2 { margin: 0 0 8px; font-size: 0.98rem; color: #38bdf8; }
+    .linea { display: flex; justify-content: space-between; align-items: center; padding: 5px 0; border-bottom: 1px solid #334155; font-size: 0.9rem; }
+    .linea:last-child { border-bottom: none; }
+    .derecha { display: flex; align-items: center; gap: 8px; font-weight: 700; color: #fde047; }
+    .foto { width: 34px; height: 34px; object-fit: contain; border-radius: 6px; background: #0f172a; }
+  </style>
+</head>
+<body>
+  <div class="barra">
+    <div>
+      <strong>Sorteos del día</strong>
+      <span id="marca" style="font-size:0.82rem;color:#94a3b8;margin-left:8px;">Cargando...</span>
+    </div>
+    <div>
+      <button class="btn on" data-ver="todos">Todos</button>
+      <button class="btn" data-ver="animalitos">Animalitos</button>
+      <button class="btn" data-ver="triples">Triples</button>
+    </div>
+  </div>
+  <main class="malla" id="malla"></main>
+  <script>
+    let cache = { registros: {} };
+    let vista = "todos";
+
+    function pintar() {
+      const malla = document.getElementById("malla");
+      malla.innerHTML = "";
+      const grupos = new Map();
+      for (const item of Object.values(cache.registros || {})) {
+        if (vista !== "todos" && item.tipo !== vista) continue;
+        const llave = `${item.tipo}:${item.ruleta}`;
+        if (!grupos.has(llave)) grupos.set(llave, []);
+        grupos.get(llave).push(item);
+      }
+      for (const filas of grupos.values()) {
+        filas.sort((a, b) => a.horaTxt.localeCompare(b.horaTxt));
+        const card = document.createElement("section");
+        card.className = "tarjeta";
+        const h2 = document.createElement("h2");
+        h2.textContent = filas[0].ruleta.replace(/_/g, " ").toUpperCase();
+        card.appendChild(h2);
+        for (const r of filas) {
+          const row = document.createElement("div");
+          row.className = "linea";
+          const hora = document.createElement("span");
+          hora.textContent = r.horaTxt;
+          const der = document.createElement("div");
+          der.className = "derecha";
+          if (r.imagen || r.imagenRespaldo) {
+            const img = document.createElement("img");
+            img.className = "foto";
+            img.src = r.imagen || r.imagenRespaldo;
+            img.alt = r.titulo || r.valor;
+            img.onerror = () => {
+              if (r.imagenRespaldo && img.src !== r.imagenRespaldo) img.src = r.imagenRespaldo;
+              else img.remove();
+            };
+            der.appendChild(img);
+          }
+          const txt = document.createElement("span");
+          txt.textContent = r.titulo || r.valor;
+          der.appendChild(txt);
+          row.append(hora, der);
+          card.appendChild(row);
+        }
+        malla.appendChild(card);
+      }
+    }
+
+    async function refrescar() {
+      try {
+        const res = await fetch(`./data/resultados.json?v=${Date.now()}`);
+        cache = await res.json();
+        document.getElementById("marca").textContent = `${cache.fecha} · ${cache.actualizado}`;
+        pintar();
+      } catch {
+        document.getElementById("marca").textContent = "Sin primera ejecución todavía";
+      }
+    }
+
+    document.querySelectorAll("[data-ver]").forEach((b) => {
+      b.addEventListener("click", () => {
+        document.querySelectorAll("[data-ver]").forEach((x) => x.classList.remove("on"));
+        b.classList.add("on");
+        vista = b.dataset.ver;
+        pintar();
+      });
+    });
+
+    refrescar();
+    setInterval(refrescar, 60000);
+  </script>
+</body>
+</html>
