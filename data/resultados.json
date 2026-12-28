@@ -1,11 +1,11 @@
 {
   "fecha": "2026-12-27",
-  "actualizado": "22:34",
+  "actualizado": "22:52",
   "registros": {
     "triples__triple_chance__09:00": {
       "tipo": "triples",
       "ruleta": "triple_chance",
-      "titulo": "463",
+      "titulo": "463 | 696 | 836",
       "horaNum": 9,
       "horaTxt": "09:00",
       "valor": "463",
@@ -16,7 +16,7 @@
     "triples__triple_chance__10:00": {
       "tipo": "triples",
       "ruleta": "triple_chance",
-      "titulo": "074",
+      "titulo": "074 | 824 | 114",
       "horaNum": 10,
       "horaTxt": "10:00",
       "valor": "074",
@@ -27,7 +27,7 @@
     "triples__triple_chance__11:00": {
       "tipo": "triples",
       "ruleta": "triple_chance",
-      "titulo": "592",
+      "titulo": "592 | 032 | 447",
       "horaNum": 11,
       "horaTxt": "11:00",
       "valor": "592",
@@ -38,7 +38,7 @@
     "triples__triple_chance__12:00": {
       "tipo": "triples",
       "ruleta": "triple_chance",
-      "titulo": "256",
+      "titulo": "256 | 328 | 966",
       "horaNum": 12,
       "horaTxt": "12:00",
       "valor": "256",
@@ -49,7 +49,7 @@
     "triples__triple_chance__13:00": {
       "tipo": "triples",
       "ruleta": "triple_chance",
-      "titulo": "174",
+      "titulo": "174 | 680 | 757",
       "horaNum": 13,
       "horaTxt": "13:00",
       "valor": "174",
@@ -60,7 +60,7 @@
     "triples__triple_chance__14:00": {
       "tipo": "triples",
       "ruleta": "triple_chance",
-      "titulo": "166",
+      "titulo": "166 | 817 | 350",
       "horaNum": 14,
       "horaTxt": "14:00",
       "valor": "166",
@@ -71,7 +71,7 @@
     "triples__triple_chance__15:00": {
       "tipo": "triples",
       "ruleta": "triple_chance",
-      "titulo": "272",
+      "titulo": "272 | 938 | 791",
       "horaNum": 15,
       "horaTxt": "15:00",
       "valor": "272",
@@ -82,7 +82,7 @@
     "triples__triple_chance__16:00": {
       "tipo": "triples",
       "ruleta": "triple_chance",
-      "titulo": "604",
+      "titulo": "604 | 053 | 145",
       "horaNum": 16,
       "horaTxt": "16:00",
       "valor": "604",
@@ -93,7 +93,7 @@
     "triples__triple_chance__17:00": {
       "tipo": "triples",
       "ruleta": "triple_chance",
-      "titulo": "575",
+      "titulo": "575 | 612 | 206",
       "horaNum": 17,
       "horaTxt": "17:00",
       "valor": "575",
@@ -104,7 +104,7 @@
     "triples__triple_chance__18:00": {
       "tipo": "triples",
       "ruleta": "triple_chance",
-      "titulo": "497",
+      "titulo": "497 | 025 | 231",
       "horaNum": 18,
       "horaTxt": "18:00",
       "valor": "497",
@@ -115,7 +115,7 @@
     "triples__triple_chance__19:00": {
       "tipo": "triples",
       "ruleta": "triple_chance",
-      "titulo": "470",
+      "titulo": "470 | 943 | 192",
       "horaNum": 19,
       "horaTxt": "19:00",
       "valor": "470",
@@ -126,7 +126,7 @@
     "triples__triple_zulia__19:05": {
       "tipo": "triples",
       "ruleta": "triple_zulia",
-      "titulo": "529",
+      "titulo": "529 | 352 | 194",
       "horaNum": 19,
       "horaTxt": "19:05",
       "valor": "529",
@@ -137,7 +137,7 @@
     "triples__triple_tachira__22:10": {
       "tipo": "triples",
       "ruleta": "triple_tachira",
-      "titulo": "536",
+      "titulo": "536 | 417 | 069",
       "horaNum": 22,
       "horaTxt": "22:10",
       "valor": "536",
@@ -148,7 +148,7 @@
     "triples__triple_caracas__19:00": {
       "tipo": "triples",
       "ruleta": "triple_caracas",
-      "titulo": "022",
+      "titulo": "022 | 601 | 487",
       "horaNum": 19,
       "horaTxt": "19:00",
       "valor": "022",
@@ -159,7 +159,7 @@
     "triples__triple_caliente__19:10": {
       "tipo": "triples",
       "ruleta": "triple_caliente",
-      "titulo": "586",
+      "titulo": "586 | 523 | 842",
       "horaNum": 19,
       "horaTxt": "19:10",
       "valor": "586",
@@ -170,7 +170,7 @@
     "triples__triple_zamorano__19:00": {
       "tipo": "triples",
       "ruleta": "triple_zamorano",
-      "titulo": "012",
+      "titulo": "012 | 498",
       "horaNum": 19,
       "horaTxt": "19:00",
       "valor": "012",
@@ -181,7 +181,7 @@
     "triples__la_ricachona__08:05": {
       "tipo": "triples",
       "ruleta": "la_ricachona",
-      "titulo": "051",
+      "titulo": "051 | 522 | 298",
       "horaNum": 8,
       "horaTxt": "08:05",
       "valor": "051",
@@ -192,7 +192,7 @@
     "triples__la_ricachona__09:05": {
       "tipo": "triples",
       "ruleta": "la_ricachona",
-      "titulo": "522",
+      "titulo": "522 | 298 | 729",
       "horaNum": 9,
       "horaTxt": "09:05",
       "valor": "522",
@@ -203,7 +203,7 @@
     "triples__la_ricachona__10:05": {
       "tipo": "triples",
       "ruleta": "la_ricachona",
-      "titulo": "298",
+      "titulo": "298 | 729 | 150",
       "horaNum": 10,
       "horaTxt": "10:05",
       "valor": "298",
@@ -214,7 +214,7 @@
     "triples__la_ricachona__11:05": {
       "tipo": "triples",
       "ruleta": "la_ricachona",
-      "titulo": "729",
+      "titulo": "729 | 150 | 492",
       "horaNum": 11,
       "horaTxt": "11:05",
       "valor": "729",
@@ -225,7 +225,7 @@
     "triples__la_ricachona__12:05": {
       "tipo": "triples",
       "ruleta": "la_ricachona",
-      "titulo": "150",
+      "titulo": "150 | 492 | 225",
       "horaNum": 12,
       "horaTxt": "12:05",
       "valor": "150",
@@ -236,7 +236,7 @@
     "triples__la_ricachona__13:05": {
       "tipo": "triples",
       "ruleta": "la_ricachona",
-      "titulo": "492",
+      "titulo": "492 | 225 | 086",
       "horaNum": 13,
       "horaTxt": "13:05",
       "valor": "492",
@@ -247,7 +247,7 @@
     "triples__la_ricachona__14:05": {
       "tipo": "triples",
       "ruleta": "la_ricachona",
-      "titulo": "225",
+      "titulo": "225 | 086 | 373",
       "horaNum": 14,
       "horaTxt": "14:05",
       "valor": "225",
@@ -258,7 +258,7 @@
     "triples__la_ricachona__15:05": {
       "tipo": "triples",
       "ruleta": "la_ricachona",
-      "titulo": "086",
+      "titulo": "086 | 373 | 882",
       "horaNum": 15,
       "horaTxt": "15:05",
       "valor": "086",
@@ -269,7 +269,7 @@
     "triples__la_ricachona__16:05": {
       "tipo": "triples",
       "ruleta": "la_ricachona",
-      "titulo": "373",
+      "titulo": "373 | 882 | 474",
       "horaNum": 16,
       "horaTxt": "16:05",
       "valor": "373",
@@ -280,7 +280,7 @@
     "triples__la_ricachona__17:05": {
       "tipo": "triples",
       "ruleta": "la_ricachona",
-      "titulo": "882",
+      "titulo": "882 | 474 | 738",
       "horaNum": 17,
       "horaTxt": "17:05",
       "valor": "882",
@@ -291,7 +291,7 @@
     "triples__la_ricachona__18:05": {
       "tipo": "triples",
       "ruleta": "la_ricachona",
-      "titulo": "474",
+      "titulo": "474 | 738",
       "horaNum": 18,
       "horaTxt": "18:05",
       "valor": "474",
@@ -313,7 +313,7 @@
     "triples__trio_activo__08:00": {
       "tipo": "triples",
       "ruleta": "trio_activo",
-      "titulo": "736",
+      "titulo": "736 | 043 | 146",
       "horaNum": 8,
       "horaTxt": "08:00",
       "valor": "736",
@@ -324,7 +324,7 @@
     "triples__trio_activo__09:00": {
       "tipo": "triples",
       "ruleta": "trio_activo",
-      "titulo": "043",
+      "titulo": "043 | 146 | 897",
       "horaNum": 9,
       "horaTxt": "09:00",
       "valor": "043",
@@ -335,7 +335,7 @@
     "triples__trio_activo__10:00": {
       "tipo": "triples",
       "ruleta": "trio_activo",
-      "titulo": "146",
+      "titulo": "146 | 897 | 893",
       "horaNum": 10,
       "horaTxt": "10:00",
       "valor": "146",
@@ -346,7 +346,7 @@
     "triples__trio_activo__11:00": {
       "tipo": "triples",
       "ruleta": "trio_activo",
-      "titulo": "897",
+      "titulo": "897 | 893 | 642",
       "horaNum": 11,
       "horaTxt": "11:00",
       "valor": "897",
@@ -357,7 +357,7 @@
     "triples__trio_activo__12:00": {
       "tipo": "triples",
       "ruleta": "trio_activo",
-      "titulo": "893",
+      "titulo": "893 | 642 | 620",
       "horaNum": 12,
       "horaTxt": "12:00",
       "valor": "893",
@@ -368,7 +368,7 @@
     "triples__trio_activo__13:00": {
       "tipo": "triples",
       "ruleta": "trio_activo",
-      "titulo": "642",
+      "titulo": "642 | 620 | 831",
       "horaNum": 13,
       "horaTxt": "13:00",
       "valor": "642",
@@ -379,7 +379,7 @@
     "triples__trio_activo__14:00": {
       "tipo": "triples",
       "ruleta": "trio_activo",
-      "titulo": "620",
+      "titulo": "620 | 831 | 525",
       "horaNum": 14,
       "horaTxt": "14:00",
       "valor": "620",
@@ -390,7 +390,7 @@
     "triples__trio_activo__15:00": {
       "tipo": "triples",
       "ruleta": "trio_activo",
-      "titulo": "831",
+      "titulo": "831 | 525 | 743",
       "horaNum": 15,
       "horaTxt": "15:00",
       "valor": "831",
@@ -401,7 +401,7 @@
     "triples__trio_activo__16:00": {
       "tipo": "triples",
       "ruleta": "trio_activo",
-      "titulo": "525",
+      "titulo": "525 | 743 | 826",
       "horaNum": 16,
       "horaTxt": "16:00",
       "valor": "525",
@@ -412,7 +412,7 @@
     "triples__trio_activo__17:00": {
       "tipo": "triples",
       "ruleta": "trio_activo",
-      "titulo": "743",
+      "titulo": "743 | 826 | 304",
       "horaNum": 17,
       "horaTxt": "17:00",
       "valor": "743",
@@ -423,7 +423,7 @@
     "triples__trio_activo__18:00": {
       "tipo": "triples",
       "ruleta": "trio_activo",
-      "titulo": "826",
+      "titulo": "826 | 304",
       "horaNum": 18,
       "horaTxt": "18:00",
       "valor": "826",
@@ -445,7 +445,7 @@
     "triples__triple_centena__08:00": {
       "tipo": "triples",
       "ruleta": "triple_centena",
-      "titulo": "803",
+      "titulo": "803 | 794 | 036",
       "horaNum": 8,
       "horaTxt": "08:00",
       "valor": "803",
@@ -456,7 +456,7 @@
     "triples__triple_centena__09:00": {
       "tipo": "triples",
       "ruleta": "triple_centena",
-      "titulo": "794",
+      "titulo": "794 | 036 | 420",
       "horaNum": 9,
       "horaTxt": "09:00",
       "valor": "794",
@@ -467,7 +467,7 @@
     "triples__triple_centena__10:00": {
       "tipo": "triples",
       "ruleta": "triple_centena",
-      "titulo": "036",
+      "titulo": "036 | 420 | 304",
       "horaNum": 10,
       "horaTxt": "10:00",
       "valor": "036",
@@ -478,7 +478,7 @@
     "triples__triple_centena__11:00": {
       "tipo": "triples",
       "ruleta": "triple_centena",
-      "titulo": "420",
+      "titulo": "420 | 304 | 181",
       "horaNum": 11,
       "horaTxt": "11:00",
       "valor": "420",
@@ -489,7 +489,7 @@
     "triples__triple_centena__12:00": {
       "tipo": "triples",
       "ruleta": "triple_centena",
-      "titulo": "304",
+      "titulo": "304 | 181 | 353",
       "horaNum": 12,
       "horaTxt": "12:00",
       "valor": "304",
@@ -500,7 +500,7 @@
     "triples__triple_centena__13:00": {
       "tipo": "triples",
       "ruleta": "triple_centena",
-      "titulo": "181",
+      "titulo": "181 | 353 | 621",
       "horaNum": 13,
       "horaTxt": "13:00",
       "valor": "181",
@@ -511,7 +511,7 @@
     "triples__triple_centena__14:00": {
       "tipo": "triples",
       "ruleta": "triple_centena",
-      "titulo": "353",
+      "titulo": "353 | 621 | 296",
       "horaNum": 14,
       "horaTxt": "14:00",
       "valor": "353",
@@ -522,7 +522,7 @@
     "triples__triple_centena__15:00": {
       "tipo": "triples",
       "ruleta": "triple_centena",
-      "titulo": "621",
+      "titulo": "621 | 296 | 756",
       "horaNum": 15,
       "horaTxt": "15:00",
       "valor": "621",
@@ -533,7 +533,7 @@
     "triples__triple_centena__16:00": {
       "tipo": "triples",
       "ruleta": "triple_centena",
-      "titulo": "296",
+      "titulo": "296 | 756 | 423",
       "horaNum": 16,
       "horaTxt": "16:00",
       "valor": "296",
@@ -544,7 +544,7 @@
     "triples__triple_centena__17:00": {
       "tipo": "triples",
       "ruleta": "triple_centena",
-      "titulo": "756",
+      "titulo": "756 | 423 | 540",
       "horaNum": 17,
       "horaTxt": "17:00",
       "valor": "756",
@@ -555,7 +555,7 @@
     "triples__triple_centena__18:00": {
       "tipo": "triples",
       "ruleta": "triple_centena",
-      "titulo": "423",
+      "titulo": "423 | 540 | 390",
       "horaNum": 18,
       "horaTxt": "18:00",
       "valor": "423",
@@ -566,7 +566,7 @@
     "triples__triple_centena__19:00": {
       "tipo": "triples",
       "ruleta": "triple_centena",
-      "titulo": "540",
+      "titulo": "540 | 390",
       "horaNum": 19,
       "horaTxt": "19:00",
       "valor": "540",
@@ -588,7 +588,7 @@
     "triples__triple_dorado__08:00": {
       "tipo": "triples",
       "ruleta": "triple_dorado",
-      "titulo": "287",
+      "titulo": "287 | 753 | 188",
       "horaNum": 8,
       "horaTxt": "08:00",
       "valor": "287",
@@ -599,7 +599,7 @@
     "triples__triple_dorado__09:00": {
       "tipo": "triples",
       "ruleta": "triple_dorado",
-      "titulo": "753",
+      "titulo": "753 | 188 | 024",
       "horaNum": 9,
       "horaTxt": "09:00",
       "valor": "753",
@@ -610,7 +610,7 @@
     "triples__triple_dorado__10:00": {
       "tipo": "triples",
       "ruleta": "triple_dorado",
-      "titulo": "188",
+      "titulo": "188 | 024 | 315",
       "horaNum": 10,
       "horaTxt": "10:00",
       "valor": "188",
@@ -621,7 +621,7 @@
     "triples__triple_dorado__11:00": {
       "tipo": "triples",
       "ruleta": "triple_dorado",
-      "titulo": "024",
+      "titulo": "024 | 315 | 840",
       "horaNum": 11,
       "horaTxt": "11:00",
       "valor": "024",
@@ -632,7 +632,7 @@
     "triples__triple_dorado__13:00": {
       "tipo": "triples",
       "ruleta": "triple_dorado",
-      "titulo": "315",
+      "titulo": "315 | 840 | 054",
       "horaNum": 13,
       "horaTxt": "13:00",
       "valor": "315",
@@ -643,7 +643,7 @@
     "triples__triple_dorado__14:00": {
       "tipo": "triples",
       "ruleta": "triple_dorado",
-      "titulo": "840",
+      "titulo": "840 | 054 | 278",
       "horaNum": 14,
       "horaTxt": "14:00",
       "valor": "840",
@@ -654,7 +654,7 @@
     "triples__triple_dorado__15:00": {
       "tipo": "triples",
       "ruleta": "triple_dorado",
-      "titulo": "054",
+      "titulo": "054 | 278 | 293",
       "horaNum": 15,
       "horaTxt": "15:00",
       "valor": "054",
@@ -665,7 +665,7 @@
     "triples__triple_dorado__16:00": {
       "tipo": "triples",
       "ruleta": "triple_dorado",
-      "titulo": "278",
+      "titulo": "278 | 293 | 749",
       "horaNum": 16,
       "horaTxt": "16:00",
       "valor": "278",
@@ -676,7 +676,7 @@
     "triples__triple_dorado__17:00": {
       "tipo": "triples",
       "ruleta": "triple_dorado",
-      "titulo": "293",
+      "titulo": "293 | 749",
       "horaNum": 17,
       "horaTxt": "17:00",
       "valor": "293",
@@ -698,7 +698,7 @@
     "triples__triple_facil__08:00": {
       "tipo": "triples",
       "ruleta": "triple_facil",
-      "titulo": "438",
+      "titulo": "438 | 560 | 845",
       "horaNum": 8,
       "horaTxt": "08:00",
       "valor": "438",
@@ -709,7 +709,7 @@
     "triples__triple_facil__09:00": {
       "tipo": "triples",
       "ruleta": "triple_facil",
-      "titulo": "560",
+      "titulo": "560 | 845 | 921",
       "horaNum": 9,
       "horaTxt": "09:00",
       "valor": "560",
@@ -720,7 +720,7 @@
     "triples__triple_facil__10:00": {
       "tipo": "triples",
       "ruleta": "triple_facil",
-      "titulo": "845",
+      "titulo": "845 | 921 | 080",
       "horaNum": 10,
       "horaTxt": "10:00",
       "valor": "845",
@@ -731,7 +731,7 @@
     "triples__triple_facil__11:00": {
       "tipo": "triples",
       "ruleta": "triple_facil",
-      "titulo": "921",
+      "titulo": "921 | 080 | 311",
       "horaNum": 11,
       "horaTxt": "11:00",
       "valor": "921",
@@ -742,7 +742,7 @@
     "triples__triple_facil__12:00": {
       "tipo": "triples",
       "ruleta": "triple_facil",
-      "titulo": "080",
+      "titulo": "080 | 311 | 343",
       "horaNum": 12,
       "horaTxt": "12:00",
       "valor": "080",
@@ -753,7 +753,7 @@
     "triples__triple_facil__13:00": {
       "tipo": "triples",
       "ruleta": "triple_facil",
-      "titulo": "311",
+      "titulo": "311 | 343 | 213",
       "horaNum": 13,
       "horaTxt": "13:00",
       "valor": "311",
@@ -764,7 +764,7 @@
     "triples__triple_facil__14:00": {
       "tipo": "triples",
       "ruleta": "triple_facil",
-      "titulo": "343",
+      "titulo": "343 | 213 | 084",
       "horaNum": 14,
       "horaTxt": "14:00",
       "valor": "343",
@@ -775,7 +775,7 @@
     "triples__triple_facil__15:00": {
       "tipo": "triples",
       "ruleta": "triple_facil",
-      "titulo": "213",
+      "titulo": "213 | 084 | 532",
       "horaNum": 15,
       "horaTxt": "15:00",
       "valor": "213",
@@ -786,7 +786,7 @@
     "triples__triple_facil__16:00": {
       "tipo": "triples",
       "ruleta": "triple_facil",
-      "titulo": "084",
+      "titulo": "084 | 532 | 018",
       "horaNum": 16,
       "horaTxt": "16:00",
       "valor": "084",
@@ -797,7 +797,7 @@
     "triples__triple_facil__17:00": {
       "tipo": "triples",
       "ruleta": "triple_facil",
-      "titulo": "532",
+      "titulo": "532 | 018 | 166",
       "horaNum": 17,
       "horaTxt": "17:00",
       "valor": "532",
@@ -808,7 +808,7 @@
     "triples__triple_facil__18:00": {
       "tipo": "triples",
       "ruleta": "triple_facil",
-      "titulo": "018",
+      "titulo": "018 | 166",
       "horaNum": 18,
       "horaTxt": "18:00",
       "valor": "018",
@@ -834,6 +834,17 @@
       "horaNum": 19,
       "horaTxt": "19:00",
       "valor": "7",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "elcalamar"
+    },
+    "animalitos__ruleta_aruleta_b__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_aruleta_b",
+      "titulo": "1 min",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "1",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "elcalamar"
