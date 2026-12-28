@@ -471,11 +471,12 @@ async function leerPagina(context, origen) {
         continue;
       }
 
-      const ES_SIGNO = /^(am|pm|del|las|los|por|sorteo|espera|esperando|pendiente|activo|activa|internacional|millonario|plus|animalitos|ruleta|lotto|loto|granjita|selva|centena|monje|guacharo|guacharito|aries|tauro|geminis|cancer|leo|virgo|libra|escorpio|sagitario|capricornio|acuario|piscis)$/i;
+      const ES_SIGNO = /^(am|pm|del|las|los|por|sorteo|espera|esperando|pendiente|activo|activa|internacional|millonario|plus|animalitos|animal|chaima|chance|ruleta|lotto|loto|granjita|selva|centena|monje|guacharo|guacharito|aries|tauro|geminis|cancer|leo|virgo|libra|escorpio|sagitario|capricornio|acuario|piscis)$/i;
+      const palabrasRuleta = new Set(aSlug(ruletaTexto).split("_"));
       const mGuion = ventana.match(/\b(00|\d{1,2})\s*[-–]?\s*([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,20})\b/);
       const mNombreNum = ventana.match(/\b([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,18})\s+(00|\d{1,2})\b/);
 
-      if (mGuion && !ES_SIGNO.test(sinAcentos(mGuion[2]))) {
+      if (mGuion && !ES_SIGNO.test(sinAcentos(mGuion[2])) && !palabrasRuleta.has(aSlug(mGuion[2]))) {
         const codigo = mGuion[1];
         const animal = mGuion[2].trim();
         hallazgos.push({
@@ -487,7 +488,7 @@ async function leerPagina(context, origen) {
           codigo,
           imagenRemota: imgsPorCodigo.get(codigo) || ""
         });
-      } else if (mNombreNum && !ES_SIGNO.test(sinAcentos(mNombreNum[1]))) {
+      } else if (mNombreNum && !ES_SIGNO.test(sinAcentos(mNombreNum[1])) && !palabrasRuleta.has(aSlug(mNombreNum[1]))) {
         const animal = mNombreNum[1].trim();
         const codigo = mNombreNum[2];
         hallazgos.push({
@@ -532,7 +533,7 @@ async function ejecutar() {
 
   const previo = leerJson(rutaDatos, { fecha: reloj.fecha, registros: {} });
   const registros = previo.fecha === reloj.fecha ? previo.registros : {};
-  const BASURA_GUARDADA = /\b(espera|esperando|pendiente|internacional|activo|millonario|plus|animalitos)\b/i;
+  const BASURA_GUARDADA = /\b(espera|esperando|pendiente|internacional|activo|millonario|plus|animalitos|animal|chaima)\b/i;
   for (const [k, v] of Object.entries(registros)) {
     if (BASURA_GUARDADA.test(v.titulo || "")) delete registros[k];
   }
