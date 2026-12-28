@@ -440,7 +440,7 @@ async function leerPagina(context, origen) {
 
       const sig = tokens.slice(i + 1, i + 6).filter((x) => !extraerHora24(x));
       const ventana = `${ant2} ${ant1} ${tok} ${sig.slice(0, 3).join(" ")}`.replace(/\s+/g, " ").trim();
-      if (/pendiente|esperando|por salir/i.test(ventana)) continue;
+      if (/pendiente|esperando|espera|por salir/i.test(ventana)) continue;
 
       const ruletaSlug = aSlug(ruletaTexto);
       const esTriple =
@@ -471,7 +471,7 @@ async function leerPagina(context, origen) {
         continue;
       }
 
-        const ES_SIGNO = /^(am|pm|del|las|los|por|sorteo|aries|tauro|geminis|cancer|leo|virgo|libra|escorpio|sagitario|capricornio|acuario|piscis)$/i;
+      const ES_SIGNO = /^(am|pm|del|las|los|por|sorteo|espera|esperando|pendiente|activo|activa|internacional|millonario|plus|animalitos|ruleta|lotto|loto|granjita|selva|centena|monje|guacharo|guacharito|aries|tauro|geminis|cancer|leo|virgo|libra|escorpio|sagitario|capricornio|acuario|piscis)$/i;
       const mGuion = ventana.match(/\b(00|\d{1,2})\s*[-–]?\s*([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,20})\b/);
       const mNombreNum = ventana.match(/\b([A-Za-zÁÉÍÓÚáéíóúÑñ]{3,18})\s+(00|\d{1,2})\b/);
 
@@ -532,6 +532,10 @@ async function ejecutar() {
 
   const previo = leerJson(rutaDatos, { fecha: reloj.fecha, registros: {} });
   const registros = previo.fecha === reloj.fecha ? previo.registros : {};
+  const BASURA_GUARDADA = /\b(espera|esperando|pendiente|internacional|activo|millonario|plus|animalitos)\b/i;
+  for (const [k, v] of Object.entries(registros)) {
+    if (BASURA_GUARDADA.test(v.titulo || "")) delete registros[k];
+  }
 
   const browser = await chromium.launch({ headless: true });
   try {
