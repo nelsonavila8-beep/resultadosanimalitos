@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "09:38",
+  "actualizado": "10:24",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -449,6 +449,182 @@
       "horaNum": 9,
       "horaTxt": "09:00",
       "valor": "319",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__lotto_activo__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "15 Zorro",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "15",
+      "imagen": "img/lotto_activo/15.png",
+      "imagenRespaldo": "https://api.1000resultados.com/public/images/animals/lottoactivo/15.png",
+      "fuente": "milresultados"
+    },
+    "animalitos__la_granjita__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "23 Cebra",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "23",
+      "imagen": "img/la_granjita/23.png",
+      "imagenRespaldo": "https://api.1000resultados.com/public/images/animals/granjita/23.png",
+      "fuente": "milresultados"
+    },
+    "animalitos__zoologico_activo__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "zoologico_activo",
+      "titulo": "50 Cisne",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "50",
+      "imagen": "img/zoologico_activo/50.png",
+      "imagenRespaldo": "https://api.1000resultados.com/public/images/animals/zoologicoactivo/50.png",
+      "fuente": "milresultados"
+    },
+    "animalitos__guacharo_activo__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "49 Pereza",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "49",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__selva_plus__10:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "85 Hamster",
+      "horaNum": 10,
+      "horaTxt": "10:15",
+      "valor": "85",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__monje_millonario__10:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "55 Oso",
+      "horaNum": 10,
+      "horaTxt": "10:05",
+      "valor": "55",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__centena_animalitos__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "4 Alacran",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "4",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__centena_plus__10:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "85 Mosca",
+      "horaNum": 10,
+      "horaTxt": "10:15",
+      "valor": "85",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__loto_chaima__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "19 Último",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "19",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "animalitos__chance_animal__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_animal",
+      "titulo": "0 Delfin",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "0",
+      "imagen": "img/chance_animal/0.webp",
+      "imagenRespaldo": "https://d197n0snw5qz6p.cloudfront.net/lotto-activo/15-64.webp",
+      "fuente": "rodacadiz_anim"
+    },
+    "triples__triple_zamorano__10:00": {
+      "tipo": "triples",
+      "ruleta": "triple_zamorano",
+      "titulo": "597 | 610 · Cáncer",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "597",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__chance__10:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "179 | 724 | 681 · Géminis",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "179",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__10:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "021",
+      "horaNum": 10,
+      "horaTxt": "10:05",
+      "valor": "021",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__centena__10:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "175",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "175",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__10:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "841",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "841",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__10:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "345",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "345",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
