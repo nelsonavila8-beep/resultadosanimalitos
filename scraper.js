@@ -523,9 +523,14 @@ async function ejecutar() {
   const BASURA_GUARDADA = /\b(espera|esperando|pendiente|internacional|activo|millonario|plus|animalitos|animal|chaima)\b/i;
   for (const [k, v] of Object.entries(registros)) {
       if (v.fuente === "rodacadiz_anim" || v.fuente === "milresultados") {
+      if (
+      k.includes("lotto_activo_int_lotto_internacional") ||
+      k.includes("lotto_activo_2_monje_millonario")
+    ) {
       delete registros[k];
       continue;
     }
+
   const [hV, mV] = String(v.horaTxt || "99:99").split(":").map(Number);
   const minAhora = reloj.hora * 60 + Number(reloj.etiqueta.split(":")[1] || 0);
   if (BASURA_GUARDADA.test(v.titulo || "") || hV * 60 + (mV || 0) > minAhora + 2) {
