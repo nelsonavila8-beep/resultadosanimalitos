@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "19:22",
+  "actualizado": "19:36",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2717,6 +2717,28 @@
       "valor": "82",
       "imagen": "img/centena_plus/82.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jabali_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__19:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "41 Canguro",
+      "horaNum": 19,
+      "horaTxt": "19:30",
+      "valor": "41",
+      "imagen": "img/el_guacharito_millonario/41.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Canguro_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__19:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "30 Caiman",
+      "horaNum": 19,
+      "horaTxt": "19:30",
+      "valor": "30",
+      "imagen": "img/lotto_activo_internacional/30.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
