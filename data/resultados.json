@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "14:53",
+  "actualizado": "15:30",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1549,6 +1549,193 @@
       "horaNum": 14,
       "horaTxt": "14:00",
       "valor": "657",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__lotto_activo__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "19 Chivo",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "19",
+      "imagen": "img/lotto_activo/19.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Chivo_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "17 Pavo",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "17",
+      "imagen": "img/la_granjita/17.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pavo_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__monje_millonario__15:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "25 Gallina",
+      "horaNum": 15,
+      "horaTxt": "15:05",
+      "valor": "25",
+      "imagen": "img/monje_millonario/25.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallina_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "74 Turpial",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "74",
+      "imagen": "img/guacharo_activo/74.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Turpial_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__15:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "73 Hipopotamo",
+      "horaNum": 15,
+      "horaTxt": "15:15",
+      "valor": "73",
+      "imagen": "img/selva_plus/73.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Hipopotamo_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__15:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "37 Tortuga",
+      "horaNum": 15,
+      "horaTxt": "15:15",
+      "valor": "37",
+      "imagen": "img/centena_plus/37.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tortuga_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "34 Venado",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "34",
+      "imagen": "img/mega_animal_40/34.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Venado_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "25 Gallina",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "25",
+      "imagen": "img/centena_animalitos/25.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallina_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "9 Aguila",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "9",
+      "imagen": "img/chance_con_animalitos/9.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Aguila_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "26 Vaca",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "26",
+      "imagen": "img/ruleta_activa/26.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Vaca_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__15:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "9 Aguila",
+      "horaNum": 15,
+      "horaTxt": "15:10",
+      "valor": "9",
+      "imagen": "img/la_ricachona/9.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Aguila_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "39 Lechuza",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "39",
+      "imagen": "img/loto_chaima/39.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lechuza_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__chance__15:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "845 | 209 | 611 · Capricornio",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "845",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__15:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "791",
+      "horaNum": 15,
+      "horaTxt": "15:05",
+      "valor": "791",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__centena__15:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "054",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "054",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__15:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "771",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "771",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__15:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "180",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "180",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
