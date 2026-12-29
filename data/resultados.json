@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "16:22",
+  "actualizado": "16:36",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1970,6 +1970,39 @@
       "imagen": "img/la_ricachona/10.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tigre_19.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__16:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "75 Guahcaro",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "75",
+      "imagen": "img/el_guacharito_millonario/75.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Guacharo_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__16:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "21 Gallo",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "21",
+      "imagen": "img/lotto_activo_internacional/21.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallo_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__loteria_de_caracas__16:30": {
+      "tipo": "triples",
+      "ruleta": "loteria_de_caracas",
+      "titulo": "167 | 846 | 856 · Capricornio",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "167",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
