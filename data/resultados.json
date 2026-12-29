@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "16:36",
+  "actualizado": "16:45",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2000,6 +2000,17 @@
       "horaNum": 16,
       "horaTxt": "16:30",
       "valor": "167",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_caliente__16:30": {
+      "tipo": "triples",
+      "ruleta": "triple_caliente",
+      "titulo": "513 | 925 | 468 · Sagitario",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "513",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
