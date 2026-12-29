@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "18:36",
+  "actualizado": "18:45",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2453,6 +2453,28 @@
       "valor": "64",
       "imagen": "img/centena_plus/64.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gavilan_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__18:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "29 Elefante",
+      "horaNum": 18,
+      "horaTxt": "18:30",
+      "valor": "29",
+      "imagen": "img/el_guacharito_millonario/29.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Elefante_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__18:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "3 Ciempies",
+      "horaNum": 18,
+      "horaTxt": "18:30",
+      "valor": "3",
+      "imagen": "img/lotto_activo_internacional/3.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
