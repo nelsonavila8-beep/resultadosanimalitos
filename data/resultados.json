@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "11:10",
+  "actualizado": "11:36",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -911,6 +911,83 @@
       "horaNum": 11,
       "horaTxt": "11:00",
       "valor": "879",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__el_guacharito_millonario__11:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "6 Rana",
+      "horaNum": 11,
+      "horaTxt": "11:30",
+      "valor": "6",
+      "imagen": "img/el_guacharito_millonario/6.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Rana_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__11:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "46 Puma",
+      "horaNum": 11,
+      "horaTxt": "11:15",
+      "valor": "46",
+      "imagen": "img/selva_plus/46.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Puma_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__11:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "76 Tuqueque",
+      "horaNum": 11,
+      "horaTxt": "11:15",
+      "valor": "76",
+      "imagen": "img/centena_plus/76.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tuqueque_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_int_lotto_internacional__11:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_int_lotto_internacional",
+      "titulo": "28 Zamuro",
+      "horaNum": 11,
+      "horaTxt": "11:30",
+      "valor": "28",
+      "imagen": "img/lotto_activo_int_lotto_internacional/28.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zamuro_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__11:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "28 Zamuro",
+      "horaNum": 11,
+      "horaTxt": "11:10",
+      "valor": "28",
+      "imagen": "img/la_ricachona/28.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zamuro_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__11:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "28 Zamuro",
+      "horaNum": 11,
+      "horaTxt": "11:30",
+      "valor": "28",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "triples__la_ricachona__11:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "392",
+      "horaNum": 11,
+      "horaTxt": "11:05",
+      "valor": "392",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
