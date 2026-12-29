@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "15:30",
+  "actualizado": "15:43",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1739,6 +1739,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__el_guacharito_millonario__15:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "83 Buho",
+      "horaNum": 15,
+      "horaTxt": "15:30",
+      "valor": "83",
+      "imagen": "img/el_guacharito_millonario/83.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Buho_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__15:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "30 Caiman",
+      "horaNum": 15,
+      "horaTxt": "15:30",
+      "valor": "30",
+      "imagen": "img/lotto_activo_internacional/30.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
