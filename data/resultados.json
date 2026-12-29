@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "17:12",
+  "actualizado": "17:18",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2201,6 +2201,17 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__la_ricachona__17:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "9 Aguila",
+      "horaNum": 17,
+      "horaTxt": "17:10",
+      "valor": "9",
+      "imagen": "img/la_ricachona/9.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Aguila_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
