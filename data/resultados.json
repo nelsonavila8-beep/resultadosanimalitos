@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "20:26",
+  "actualizado": "22:18",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -3298,6 +3298,17 @@
       "horaNum": 20,
       "horaTxt": "20:00",
       "valor": "193",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_tachira__22:10": {
+      "tipo": "triples",
+      "ruleta": "triple_tachira",
+      "titulo": "038 | 278 | 185 · Leo",
+      "horaNum": 22,
+      "horaTxt": "22:10",
+      "valor": "038",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
