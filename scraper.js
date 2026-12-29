@@ -39,6 +39,11 @@ const sinAcentos = (txt) =>
 
 const aSlug = (txt) =>
   sinAcentos(txt).toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
+const ALIAS_RULETA = {
+  lotto_activo_int_lotto_internacional: "lotto_activo_internacional",
+  lotto_activo_2_monje_millonario: "monje_millonario"
+};
+const normalizarRuleta = (slug) => ALIAS_RULETA[slug] || slug;
 
 function relojCaracas() {
   const partes = new Intl.DateTimeFormat("en-CA", {
@@ -547,6 +552,8 @@ async function ejecutar() {
           const [hItem, mItem] = item.horaTxt.split(":").map(Number);
           const minutosItem = hItem * 60 + (mItem || 0);
           if (minutosItem > minutosAhora + 2) continue;
+          if (/\bultimo\b/i.test(sinAcentos(item.titulo || ""))) continue;
+          item.ruleta = normalizarRuleta(item.ruleta);
 
           const clave = `${item.tipo}__${item.ruleta}__${item.horaTxt}`;
           const existente = registros[clave];
