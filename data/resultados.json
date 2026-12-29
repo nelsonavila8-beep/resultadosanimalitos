@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "16:18",
+  "actualizado": "16:22",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1937,6 +1937,39 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__16:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "84 Camaron",
+      "horaNum": 16,
+      "horaTxt": "16:15",
+      "valor": "84",
+      "imagen": "img/selva_plus/84.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Camaron_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__16:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "14 Paloma",
+      "horaNum": 16,
+      "horaTxt": "16:15",
+      "valor": "14",
+      "imagen": "img/centena_plus/14.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Paloma_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__16:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "10 Tigre",
+      "horaNum": 16,
+      "horaTxt": "16:10",
+      "valor": "10",
+      "imagen": "img/la_ricachona/10.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tigre_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
