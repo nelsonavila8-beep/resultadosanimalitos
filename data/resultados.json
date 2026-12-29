@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "13:21",
+  "actualizado": "14:00",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1310,6 +1310,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__el_guacharito_millonario__13:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "71 Guacamaya",
+      "horaNum": 13,
+      "horaTxt": "13:30",
+      "valor": "71",
+      "imagen": "img/el_guacharito_millonario/71.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Guacamaya_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__13:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "4 Alacran",
+      "horaNum": 13,
+      "horaTxt": "13:30",
+      "valor": "4",
+      "imagen": "img/lotto_activo_internacional/4.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Alacran_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
