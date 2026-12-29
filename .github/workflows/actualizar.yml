@@ -2,7 +2,7 @@ name: Sincronizar sorteos
 
 on:
   schedule:
-    - cron: "*/5 12-23,0 * * *"
+    - cron: "3,8,18,33,48 12-23,0 * * *"
   workflow_dispatch:
 
 permissions:
