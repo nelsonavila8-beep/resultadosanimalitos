@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "16:48",
+  "actualizado": "17:03",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2011,6 +2011,83 @@
       "horaNum": 16,
       "horaTxt": "16:30",
       "valor": "513",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__guacharo_activo__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "51 Pelicano",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "51",
+      "imagen": "img/guacharo_activo/51.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pelicano_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "37 Bufalo",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "37",
+      "imagen": "img/chance_con_animalitos/37.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Bufalo_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "7 Perico",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "7",
+      "imagen": "img/ruleta_activa/7.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perico_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "21 Gallo",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "21",
+      "imagen": "img/loto_chaima/21.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallo_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_tachira__16:45": {
+      "tipo": "triples",
+      "ruleta": "triple_tachira",
+      "titulo": "249 | 023 | 705 · Escorpio",
+      "horaNum": 16,
+      "horaTxt": "16:45",
+      "valor": "249",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__centena__17:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "496",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "496",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__17:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "305",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "305",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
