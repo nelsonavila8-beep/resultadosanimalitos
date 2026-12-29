@@ -17,6 +17,7 @@
     .linea:last-child { border-bottom: none; }
     .derecha { display: flex; align-items: center; justify-content: flex-end; gap: 8px; min-height: 34px; text-align: right; font-weight: 700; color: #fde047; }
     .foto { width: 34px; height: 34px; object-fit: contain; border-radius: 6px; background: #0f172a; flex-shrink: 0; }
+    .divisor { grid-column: 1 / -1; margin: 8px 0 2px; padding-bottom: 4px; border-bottom: 1px solid #334155; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; color: #94a3b8; text-transform: uppercase; }
   </style>
 </head>
 <body>
@@ -46,7 +47,20 @@
         if (!grupos.has(llave)) grupos.set(llave, []);
         grupos.get(llave).push(item);
       }
-      for (const filas of grupos.values()) {
+        const listasOrdenadas = [...grupos.values()].sort((a, b) =>
+        a[0].tipo === b[0].tipo
+          ? a[0].ruleta.localeCompare(b[0].ruleta)
+          : a[0].tipo === "animalitos" ? -1 : 1
+      );
+      let tipoAnterior = "";
+      for (const filas of listasOrdenadas) {
+        if (vista === "todos" && filas[0].tipo !== tipoAnterior) {
+          tipoAnterior = filas[0].tipo;
+          const sep = document.createElement("div");
+          sep.className = "divisor";
+          sep.textContent = tipoAnterior === "animalitos" ? "Animalitos" : "Triples";
+          malla.appendChild(sep);
+        }
         filas.sort((a, b) => a.horaTxt.localeCompare(b.horaTxt));
         const card = document.createElement("section");
         card.className = "tarjeta";
