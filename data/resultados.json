@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "17:48",
+  "actualizado": "18:03",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2256,6 +2256,39 @@
       "imagen": "img/lotto_activo_internacional/00.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ballena_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "12 Caballo",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "12",
+      "imagen": "img/guacharo_activo/12.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caballo_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "28 Zamuro",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "28",
+      "imagen": "img/mega_animal_40/28.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zamuro_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__18:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "799",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "799",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
