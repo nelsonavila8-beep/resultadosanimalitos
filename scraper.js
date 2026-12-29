@@ -3,18 +3,11 @@ import path from "node:path";
 import * as cheerio from "cheerio";
 import { chromium } from "playwright";
 
-function crearOrigenes(fecha) {
+function crearOrigenes() {
   const ldh = "https://" + "loteriadehoy.com";
-  const mil = "https://" + "1000resultados.com" + "/resultados/";
-  const qFecha = "?date=" + fecha;
   const roda = "https://" + "rodacadiz.com" + "/resultados/";
   return [
     { id: "loteriadehoy_anim", url: ldh + "/animalitos/resultados/" },
-    { id: "loteriadehoy_loterias", url: ldh + "/loterias/resultados/" },
-    { id: "milresultados", url: mil + "lotto-activo" + qFecha },
-    { id: "milresultados", url: mil + "la-granjita" + qFecha },
-    { id: "milresultados", url: mil + "zoologico-activo" + qFecha },
-    { id: "rodacadiz_anim", url: roda },
     { id: "rodacadiz_triples", url: roda + "?tipo=triples" }
   ];
 }
@@ -529,6 +522,10 @@ async function ejecutar() {
   const registros = previo.fecha === reloj.fecha ? previo.registros : {};
   const BASURA_GUARDADA = /\b(espera|esperando|pendiente|internacional|activo|millonario|plus|animalitos|animal|chaima)\b/i;
   for (const [k, v] of Object.entries(registros)) {
+      if (v.fuente === "rodacadiz_anim" || v.fuente === "milresultados") {
+      delete registros[k];
+      continue;
+    }
   const [hV, mV] = String(v.horaTxt || "99:99").split(":").map(Number);
   const minAhora = reloj.hora * 60 + Number(reloj.etiqueta.split(":")[1] || 0);
   if (BASURA_GUARDADA.test(v.titulo || "") || hV * 60 + (mV || 0) > minAhora + 2) {
