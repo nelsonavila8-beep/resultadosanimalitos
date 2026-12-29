@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "18:18",
+  "actualizado": "18:22",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2442,6 +2442,17 @@
       "valor": "36",
       "imagen": "img/la_ricachona/36.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Culebra_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__18:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "64 Gavilan",
+      "horaNum": 18,
+      "horaTxt": "18:15",
+      "valor": "64",
+      "imagen": "img/centena_plus/64.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gavilan_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
