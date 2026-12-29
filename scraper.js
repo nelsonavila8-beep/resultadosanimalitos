@@ -230,7 +230,6 @@ function extraerLdhLoterias($) {
     .map((t) => t.replace(/\s+/g, " ").trim())
     .filter((t) => t.length > 0 && t.length <= 60);
 
-  let enContenido = false;
   let loteria = "";
   let horaActual = null;
   let triples = [];
@@ -255,12 +254,7 @@ function extraerLdhLoterias($) {
   };
 
   for (const linea of lineas) {
-    if (/mostrar resultados/i.test(linea)) {
-      enContenido = true;
-      continue;
-    }
-    if (!enContenido) continue;
-
+    
     if (/quieres hacer publicidad|contacto/i.test(linea)) {
       cerrarSorteo();
       break;
@@ -439,7 +433,7 @@ async function leerPagina(context, origen) {
       if (!ruletaTexto) continue;
 
       const sig = tokens.slice(i + 1, i + 6).filter((x) => !extraerHora24(x));
-      const ventana = `${ant2} ${ant1} ${tok} ${sig.slice(0, 3).join(" ")}`.replace(/\s+/g, " ").trim();
+      const ventana = `${tok} ${sig.slice(0, 3).join(" ")}`.replace(/\s+/g, " ").trim();
       if (/pendiente|esperando|espera|por salir/i.test(ventana)) continue;
 
       const ruletaSlug = aSlug(ruletaTexto);
