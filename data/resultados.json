@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "13:11",
+  "actualizado": "13:21",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1230,6 +1230,83 @@
       "horaNum": 13,
       "horaTxt": "13:00",
       "valor": "092",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__13:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "0 Delfin",
+      "horaNum": 13,
+      "horaTxt": "13:15",
+      "valor": "0",
+      "imagen": "img/selva_plus/0.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Delfin_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__13:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "32 Ardilla",
+      "horaNum": 13,
+      "horaTxt": "13:15",
+      "valor": "32",
+      "imagen": "img/centena_plus/32.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ardilla_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__13:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "24 Iguana",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "24",
+      "imagen": "img/mega_animal_40/24.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Iguana_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__13:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "14 Paloma",
+      "horaNum": 13,
+      "horaTxt": "13:10",
+      "valor": "14",
+      "imagen": "img/la_ricachona/14.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Paloma_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_tachira__13:15": {
+      "tipo": "triples",
+      "ruleta": "triple_tachira",
+      "titulo": "613 | 918 | 485 · Tauro",
+      "horaNum": 13,
+      "horaTxt": "13:15",
+      "valor": "613",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_caliente__13:00": {
+      "tipo": "triples",
+      "ruleta": "triple_caliente",
+      "titulo": "702 | 079 | 746 · Géminis",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "702",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__13:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "783",
+      "horaNum": 13,
+      "horaTxt": "13:05",
+      "valor": "783",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
