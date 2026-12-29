@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "16:03",
+  "actualizado": "16:08",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1813,6 +1813,116 @@
       "horaNum": 16,
       "horaTxt": "16:00",
       "valor": "674",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__lotto_activo__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "36 Culebra",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "36",
+      "imagen": "img/lotto_activo/36.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Culebra_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "33 Pescado",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "33",
+      "imagen": "img/la_granjita/33.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pescado_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__monje_millonario__16:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "38 Bufalo",
+      "horaNum": 16,
+      "horaTxt": "16:05",
+      "valor": "38",
+      "imagen": "img/monje_millonario/38.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Bufalo_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "28 Zamuro",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "28",
+      "imagen": "img/centena_animalitos/28.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zamuro_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "17 Pavo",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "17",
+      "imagen": "img/chance_con_animalitos/17.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pavo_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__granja_millionaria__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "granja_millionaria",
+      "titulo": "28 Zamuro",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "28",
+      "imagen": "img/granja_millionaria/28.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zamuro_34.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_zamorano__16:00": {
+      "tipo": "triples",
+      "ruleta": "triple_zamorano",
+      "titulo": "978 | 018 · Libra",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "978",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__chance__16:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "239 | 394 | 702 · Escorpio",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "239",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__16:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "255",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "255",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__16:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "903",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "903",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
