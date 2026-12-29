@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "19:08",
+  "actualizado": "19:12",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2638,6 +2638,28 @@
       "horaNum": 19,
       "horaTxt": "19:00",
       "valor": "497",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__19:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "69 Conejo",
+      "horaNum": 19,
+      "horaTxt": "19:05",
+      "valor": "69",
+      "imagen": "img/monje_millonario/69.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Conejo_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__19:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "027",
+      "horaNum": 19,
+      "horaTxt": "19:05",
+      "valor": "027",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
