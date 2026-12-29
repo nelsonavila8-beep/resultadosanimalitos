@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "12:15",
+  "actualizado": "12:34",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1200,6 +1200,50 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__el_guacharito_millonario__12:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "65 Arana",
+      "horaNum": 12,
+      "horaTxt": "12:30",
+      "valor": "65",
+      "imagen": "img/el_guacharito_millonario/65.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Arana_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__12:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "98 Cocodrilo",
+      "horaNum": 12,
+      "horaTxt": "12:15",
+      "valor": "98",
+      "imagen": "img/selva_plus/98.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cocodrilo_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__12:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "3 Ciempies",
+      "horaNum": 12,
+      "horaTxt": "12:15",
+      "valor": "3",
+      "imagen": "img/centena_plus/3.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__12:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "13 Mono",
+      "horaNum": 12,
+      "horaTxt": "12:30",
+      "valor": "13",
+      "imagen": "img/lotto_activo_internacional/13.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Mono_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
