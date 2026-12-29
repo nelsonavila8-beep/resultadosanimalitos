@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "17:18",
+  "actualizado": "17:22",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2211,6 +2211,17 @@
       "valor": "9",
       "imagen": "img/la_ricachona/9.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Aguila_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__17:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "30 Caiman",
+      "horaNum": 17,
+      "horaTxt": "17:15",
+      "valor": "30",
+      "imagen": "img/centena_plus/30.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
