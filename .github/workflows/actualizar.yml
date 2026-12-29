@@ -1,12 +1,14 @@
 name: Sincronizar sorteos
 
 on:
-  schedule:
-    - cron: "3,8,18,33,48 12-23,0 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: sincronizar-sorteos
+  cancel-in-progress: false
 
 jobs:
   correr:
