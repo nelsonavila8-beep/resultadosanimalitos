@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "18:08",
+  "actualizado": "18:12",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2407,6 +2407,17 @@
       "horaNum": 18,
       "horaTxt": "18:00",
       "valor": "562",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__18:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "559",
+      "horaNum": 18,
+      "horaTxt": "18:05",
+      "valor": "559",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
