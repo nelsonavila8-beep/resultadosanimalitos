@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "18:48",
+  "actualizado": "19:03",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2476,6 +2476,39 @@
       "imagen": "img/lotto_activo_internacional/3.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "46 Puma",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "46",
+      "imagen": "img/guacharo_activo/46.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Puma_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "51 Pelicano",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "51",
+      "imagen": "img/loto_chaima/51.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pelicano_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__19:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "484",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "484",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
