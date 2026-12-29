@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "19:18",
+  "actualizado": "19:22",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2707,6 +2707,17 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__centena_plus__19:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "82 Jabali",
+      "horaNum": 19,
+      "horaTxt": "19:15",
+      "valor": "82",
+      "imagen": "img/centena_plus/82.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jabali_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
