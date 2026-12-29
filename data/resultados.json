@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "18:12",
+  "actualizado": "18:18",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2421,6 +2421,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__18:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "29 Elefante",
+      "horaNum": 18,
+      "horaTxt": "18:15",
+      "valor": "29",
+      "imagen": "img/selva_plus/29.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Elefante_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__18:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "36 Culebra",
+      "horaNum": 18,
+      "horaTxt": "18:10",
+      "valor": "36",
+      "imagen": "img/la_ricachona/36.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Culebra_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
