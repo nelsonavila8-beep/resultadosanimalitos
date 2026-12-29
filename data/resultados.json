@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "19:42",
+  "actualizado": "20:26",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -3232,6 +3232,72 @@
       "horaNum": 19,
       "horaTxt": "19:05",
       "valor": "273",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__20:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "55 Oso Hormiguero",
+      "horaNum": 20,
+      "horaTxt": "20:15",
+      "valor": "55",
+      "imagen": "img/selva_plus/55.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Oso_Hormiguero_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__20:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "21 Gallo",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "21",
+      "imagen": "img/mega_animal_40/21.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallo_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__20:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "30 Caiman",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "30",
+      "imagen": "img/centena_animalitos/30.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__granja_millionaria__20:00": {
+      "tipo": "animalitos",
+      "ruleta": "granja_millionaria",
+      "titulo": "22 Camello",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "22",
+      "imagen": "img/granja_millionaria/22.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Camello_34.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__20:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "49 Pereza",
+      "horaNum": 20,
+      "horaTxt": "20:15",
+      "valor": "49",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_anim"
+    },
+    "triples__centena__20:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "193",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "193",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
