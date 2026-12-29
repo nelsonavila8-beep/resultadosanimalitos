@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "19:12",
+  "actualizado": "19:18",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2660,6 +2660,50 @@
       "horaNum": 19,
       "horaTxt": "19:05",
       "valor": "027",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__19:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "57 Pato",
+      "horaNum": 19,
+      "horaTxt": "19:15",
+      "valor": "57",
+      "imagen": "img/selva_plus/57.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pato_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__19:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "4 Alacran",
+      "horaNum": 19,
+      "horaTxt": "19:10",
+      "valor": "4",
+      "imagen": "img/la_ricachona/4.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Alacran_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__loteria_del_zulia__19:05": {
+      "tipo": "triples",
+      "ruleta": "loteria_del_zulia",
+      "titulo": "162 | 386 | 300 · Aries",
+      "horaNum": 19,
+      "horaTxt": "19:05",
+      "valor": "162",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_caliente__19:10": {
+      "tipo": "triples",
+      "ruleta": "triple_caliente",
+      "titulo": "439 | 850 | 137 · Acuario",
+      "horaNum": 19,
+      "horaTxt": "19:10",
+      "valor": "439",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
