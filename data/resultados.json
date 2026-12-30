@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "19:20",
+  "actualizado": "19:28",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2608,6 +2608,17 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__centena_plus__19:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "5 Leon",
+      "horaNum": 19,
+      "horaTxt": "19:15",
+      "valor": "5",
+      "imagen": "img/centena_plus/5.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Leon_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
