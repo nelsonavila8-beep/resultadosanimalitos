@@ -34,9 +34,49 @@ const aSlug = (txt) =>
   sinAcentos(txt).toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
 const ALIAS_RULETA = {
   lotto_activo_int_lotto_internacional: "lotto_activo_internacional",
-  lotto_activo_2_monje_millonario: "monje_millonario"
+  lotto_activo_rd_int: "lotto_activo_internacional",
+  lotto_activo_2_monje_millonario: "monje_millonario",
+  granja_millonaria: "granja_millionaria",
+  triple_chance: "chance",
+  triple_zulia: "loteria_del_zulia",
+  triple_caracas: "loteria_de_caracas",
+  triple_centena: "centena"
 };
 const normalizarRuleta = (slug) => ALIAS_RULETA[slug] || slug;
+
+const ORDEN_ANIMALITOS = [
+  "lotto_activo",
+  "la_granjita",
+  "guacharo_activo",
+  "monje_millonario",
+  "selva_plus",
+  "el_guacharito_millonario",
+  "lotto_activo_internacional",
+  "loto_chaima",
+  "centena_animalitos",
+  "centena_plus",
+  "granja_millionaria",
+  "chance_con_animalitos",
+  "la_ricachona",
+  "ruleta_activa",
+  "mega_animal_40"
+];
+
+const ORDEN_TRIPLES = [
+  "trio_activo",
+  "la_ricachona",
+  "triple_facil",
+  "centena",
+  "chance",
+  "triple_zamorano",
+  "loteria_del_zulia",
+  "loteria_de_caracas",
+  "triple_caliente",
+  "triple_tachira"
+];
+
+const PERMITIDAS_ANIMALITOS = new Set(ORDEN_ANIMALITOS);
+const PERMITIDAS_TRIPLES = new Set(ORDEN_TRIPLES);
 
 function relojCaracas() {
   const partes = new Intl.DateTimeFormat("en-CA", {
@@ -548,46 +588,73 @@ async function ejecutar() {
       timezoneId: "America/Caracas"
     });
 
-     for (const origen of crearOrigenes(reloj.fecha)) {
+    const ldh = "https://" + "loteriadehoy.com";
+    const lotoven = "https://" + "lotoven.com";
+    const roda = "https://" + "rodacadiz.com" + "/resultados/";
+
+    const consultarConRespaldo = async (principal, respaldo) => {
       try {
-        const lista = await leerPagina(context, origen);
-        for (const item of lista) {
-          const minutosAhora = reloj.hora * 60 + Number(reloj.etiqueta.split(":")[1] || 0);
-          const [hItem, mItem] = item.horaTxt.split(":").map(Number);
-          const minutosItem = hItem * 60 + (mItem || 0);
-          if (minutosItem > minutosAhora + 2) continue;
-          if (/\bultimo\b/i.test(sinAcentos(item.titulo || ""))) continue;
-          item.ruleta = normalizarRuleta(item.ruleta);
-
-          const clave = `${item.tipo}__${item.ruleta}__${item.horaTxt}`;
-          const existente = registros[clave];
-          const mejoraTriple =
-            item.tipo === "triples" &&
-            existente &&
-            item.titulo.length > existente.titulo.length;
-
-          if (existente && !mejoraTriple) continue;
-
-          const imgLocal = item.imagenRemota
-            ? await bajarImagenLocal(item.ruleta, item.codigo, item.imagenRemota)
-            : existente?.imagen || "";
-
-          registros[clave] = {
-            tipo: item.tipo,
-            ruleta: item.ruleta,
-            titulo: item.titulo,
-            horaNum: item.horaNum,
-            horaTxt: item.horaTxt,
-            valor: item.codigo,
-            imagen: imgLocal,
-            imagenRespaldo: item.imagenRemota || existente?.imagenRespaldo || "",
-            fuente: origen.id
-          };
-        }
+        const lista = await leerPagina(context, principal);
+        if (lista.length > 0) return lista;
+        console.log(`${principal.id} devolvió 0; usando respaldo ${respaldo.url}`);
       } catch (e) {
-        console.log(`Fallo ${origen.id}: ${e.message}`);
+        console.log(`Fallo ${principal.id}: ${e.message}; usando respaldo ${respaldo.url}`);
       }
+      try {
+        return await leerPagina(context, respaldo);
+      } catch (e2) {
+        console.log(`Fallo respaldo ${respaldo.url}: ${e2.message}`);
+        return [];
+      }
+    };
+
+    const anims = await consultarConRespaldo(
+      { id: "loteriadehoy_anim", url: ldh + "/animalitos/resultados/" },
+      { id: "loteriadehoy_anim", url: lotoven + "/animalitos/" }
+    );
+    const trips = await consultarConRespaldo(
+      { id: "rodacadiz_triples", url: roda + "?tipo=triples" },
+      { id: "loteriadehoy_loterias", url: ldh + "/loterias/resultados/" }
+    );
+
+    for (const item of [...anims, ...trips]) {
+      const minutosAhora = reloj.hora * 60 + Number(reloj.etiqueta.split(":")[1] || 0);
+      const [hItem, mItem] = item.horaTxt.split(":").map(Number);
+      const minutosItem = hItem * 60 + (mItem || 0);
+      if (minutosItem > minutosAhora + 5) continue;
+      if (/\bultimo\b/i.test(sinAcentos(item.titulo || ""))) continue;
+
+      item.ruleta = normalizarRuleta(item.ruleta);
+      const permitidas =
+        item.tipo === "animalitos" ? PERMITIDAS_ANIMALITOS : PERMITIDAS_TRIPLES;
+      if (!permitidas.has(item.ruleta)) continue;
+
+      const clave = `${item.tipo}__${item.ruleta}__${item.horaTxt}`;
+      const existente = registros[clave];
+      const mejoraTriple =
+        item.tipo === "triples" &&
+        existente &&
+        item.titulo.length > existente.titulo.length;
+
+      if (existente && !mejoraTriple) continue;
+
+      const imgLocal = item.imagenRemota
+        ? await bajarImagenLocal(item.ruleta, item.codigo, item.imagenRemota)
+        : existente?.imagen || "";
+
+      registros[clave] = {
+        tipo: item.tipo,
+        ruleta: item.ruleta,
+        titulo: item.titulo,
+        horaNum: item.horaNum,
+        horaTxt: item.horaTxt,
+        valor: item.codigo,
+        imagen: imgLocal,
+        imagenRespaldo: item.imagenRemota || existente?.imagenRespaldo || "",
+        fuente: item.tipo === "animalitos" ? "loteriadehoy_anim" : "rodacadiz_triples"
+      };
     }
+
   } finally {
     await browser.close();
   }
