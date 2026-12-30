@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "12:08",
+  "actualizado": "12:12",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -955,6 +955,17 @@
       "horaNum": 12,
       "horaTxt": "12:00",
       "valor": "135",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__12:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "690",
+      "horaNum": 12,
+      "horaTxt": "12:05",
+      "valor": "690",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
