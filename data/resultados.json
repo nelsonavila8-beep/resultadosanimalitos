@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "18:13",
+  "actualizado": "18:20",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2333,6 +2333,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__18:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "13 Mono",
+      "horaNum": 18,
+      "horaTxt": "18:15",
+      "valor": "13",
+      "imagen": "img/selva_plus/13.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Mono_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__18:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "27 Perro",
+      "horaNum": 18,
+      "horaTxt": "18:10",
+      "valor": "27",
+      "imagen": "img/la_ricachona/27.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perro_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
