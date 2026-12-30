@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "13:20",
+  "actualizado": "13:28",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1233,6 +1233,28 @@
       "imagen": "img/la_ricachona/20.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cochino_19.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__13:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "71 Guacamaya",
+      "horaNum": 13,
+      "horaTxt": "13:15",
+      "valor": "71",
+      "imagen": "img/centena_plus/71.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Guacamaya_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_tachira__13:15": {
+      "tipo": "triples",
+      "ruleta": "triple_tachira",
+      "titulo": "744 | 972 | 291 · Sagitario",
+      "horaNum": 13,
+      "horaTxt": "13:15",
+      "valor": "744",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
