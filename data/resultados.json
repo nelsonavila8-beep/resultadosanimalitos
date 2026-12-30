@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "14:28",
+  "actualizado": "14:36",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1474,6 +1474,28 @@
       "valor": "86",
       "imagen": "img/centena_plus/86.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Piojo_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__14:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "23 Cebra",
+      "horaNum": 14,
+      "horaTxt": "14:30",
+      "valor": "23",
+      "imagen": "img/el_guacharito_millonario/23.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cebra_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__14:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "28 Zamuro",
+      "horaNum": 14,
+      "horaTxt": "14:30",
+      "valor": "28",
+      "imagen": "img/lotto_activo_internacional/28.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zamuro_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
