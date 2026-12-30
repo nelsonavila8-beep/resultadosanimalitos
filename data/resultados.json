@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "08:03",
+  "actualizado": "08:08",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -42,6 +42,61 @@
       "horaNum": 8,
       "horaTxt": "08:00",
       "valor": "154",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__lotto_activo__08:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "5 Leon",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "5",
+      "imagen": "img/lotto_activo/5.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Leon_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__08:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "28 Zamuro",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "28",
+      "imagen": "img/la_granjita/28.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zamuro_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__monje_millonario__08:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "65 Arana",
+      "horaNum": 8,
+      "horaTxt": "08:05",
+      "valor": "65",
+      "imagen": "img/monje_millonario/65.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Arana_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__08:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "22 Camello",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "22",
+      "imagen": "img/centena_animalitos/22.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Camello_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__trio_activo__08:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "093",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "093",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
