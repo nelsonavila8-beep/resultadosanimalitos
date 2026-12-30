@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "10:48",
+  "actualizado": "11:03",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -595,6 +595,39 @@
       "imagen": "img/lotto_activo_internacional/15.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zorro_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "7 Perico",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "7",
+      "imagen": "img/guacharo_activo/7.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perico_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "10 Tigre",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "10",
+      "imagen": "img/loto_chaima/10.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tigre_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__11:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "307",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "307",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
