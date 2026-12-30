@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "09:36",
+  "actualizado": "09:45",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -363,6 +363,17 @@
       "valor": "19",
       "imagen": "img/lotto_activo_internacional/19.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Chivo_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__09:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "17 Pavo",
+      "horaNum": 9,
+      "horaTxt": "09:30",
+      "valor": "17",
+      "imagen": "img/el_guacharito_millonario/17.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pavo_36.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
