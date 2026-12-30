@@ -143,11 +143,15 @@ function extraerUrlRealImagen(src, baseUrl) {
 }
 
 async function bajarImagenLocal(ruletaSlug, codigo, urlImg) {
-  if (!urlImg || !codigo) return "";
-  const ext = (urlImg.split("?")[0].match(/\.(webp|png|jpg|jpeg)$/i)?.[0] || ".png").toLowerCase();
+    if (!codigo) return "";
   const carpeta = path.join("img", ruletaSlug);
+  if (fs.existsSync(carpeta)) {
+    const previa = fs.readdirSync(carpeta).find((f) => f.startsWith(`${codigo}.`));
+    if (previa) return path.join(carpeta, previa).replace(/\\/g, "/");
+  }
+  if (!urlImg) return "";
+  const ext = (urlImg.split("?")[0].match(/\.(webp|png|jpg|jpeg)$/i)?.[0] || ".png").toLowerCase();
   const destino = path.join(carpeta, `${codigo}${ext}`);
-  if (fs.existsSync(destino)) return destino.replace(/\\/g, "/");
   try {
     const resp = await fetch(urlImg, { headers: HEADERS });
     if (!resp.ok) return urlImg;
