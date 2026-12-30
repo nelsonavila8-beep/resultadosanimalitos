@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "16:20",
+  "actualizado": "16:28",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1892,6 +1892,17 @@
       "valor": "1",
       "imagen": "img/la_ricachona/1.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Carnero_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__16:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "53 Caracol",
+      "horaNum": 16,
+      "horaTxt": "16:15",
+      "valor": "53",
+      "imagen": "img/centena_plus/53.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caracol_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
