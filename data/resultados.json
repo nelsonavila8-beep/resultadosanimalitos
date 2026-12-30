@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "11:12",
+  "actualizado": "11:18",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -727,6 +727,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__ruleta_activa__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "0 Delfin",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "0",
+      "imagen": "img/ruleta_activa/0.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Delfin_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__11:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "00 Ballena",
+      "horaNum": 11,
+      "horaTxt": "11:10",
+      "valor": "00",
+      "imagen": "img/la_ricachona/00.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ballena_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
