@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "20:03",
+  "actualizado": "20:08",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2751,6 +2751,39 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__mega_animal_40__20:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "35 Jirafa",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "35",
+      "imagen": "img/mega_animal_40/35.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jirafa_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__20:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "0 Delfin",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "0",
+      "imagen": "img/centena_animalitos/0.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Delfin_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__granja_millionaria__20:00": {
+      "tipo": "animalitos",
+      "ruleta": "granja_millionaria",
+      "titulo": "7 Perico",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "7",
+      "imagen": "img/granja_millionaria/7.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perico_34.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
