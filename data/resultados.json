@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "09:22",
+  "actualizado": "09:36",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -352,6 +352,17 @@
       "valor": "38",
       "imagen": "img/centena_plus/38.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Bufalo_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__09:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "19 Chivo",
+      "horaNum": 9,
+      "horaTxt": "09:30",
+      "valor": "19",
+      "imagen": "img/lotto_activo_internacional/19.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Chivo_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
