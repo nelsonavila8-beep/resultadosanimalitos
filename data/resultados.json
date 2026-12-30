@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "12:03",
+  "actualizado": "12:08",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -845,6 +845,116 @@
       "horaNum": 12,
       "horaTxt": "12:00",
       "valor": "733",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__lotto_activo__12:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "2 Toro",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "2",
+      "imagen": "img/lotto_activo/2.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Toro_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__12:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "35 Jirafa",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "35",
+      "imagen": "img/la_granjita/35.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jirafa_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__monje_millonario__12:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "49 Pereza",
+      "horaNum": 12,
+      "horaTxt": "12:05",
+      "valor": "49",
+      "imagen": "img/monje_millonario/49.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pereza_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__12:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "27 Perro",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "27",
+      "imagen": "img/mega_animal_40/27.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perro_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__12:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "00 Ballena",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "00",
+      "imagen": "img/centena_animalitos/00.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ballena_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__12:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "24 Iguana",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "24",
+      "imagen": "img/ruleta_activa/24.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Iguana_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_zamorano__12:00": {
+      "tipo": "triples",
+      "ruleta": "triple_zamorano",
+      "titulo": "342 | 280 · Escorpio",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "342",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__chance__12:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "077 | 968 | 540 · Escorpio",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "077",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__12:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "131",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "131",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__12:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "135",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "135",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
