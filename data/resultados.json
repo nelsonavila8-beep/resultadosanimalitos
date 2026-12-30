@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "17:13",
+  "actualizado": "17:20",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2135,6 +2135,17 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__17:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "90 Huron",
+      "horaNum": 17,
+      "horaTxt": "17:15",
+      "valor": "90",
+      "imagen": "img/selva_plus/90.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Huron_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
