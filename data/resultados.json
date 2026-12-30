@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "18:28",
+  "actualizado": "18:36",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2365,6 +2365,28 @@
       "valor": "46",
       "imagen": "img/centena_plus/46.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Puma_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__18:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "67 Avestruz",
+      "horaNum": 18,
+      "horaTxt": "18:30",
+      "valor": "67",
+      "imagen": "img/el_guacharito_millonario/67.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Avestruz_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__18:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "35 Jirafa",
+      "horaNum": 18,
+      "horaTxt": "18:30",
+      "valor": "35",
+      "imagen": "img/lotto_activo_internacional/35.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jirafa_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
