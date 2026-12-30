@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "13:06",
+  "actualizado": "13:13",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1142,6 +1142,72 @@
       "horaNum": 13,
       "horaTxt": "13:00",
       "valor": "417",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__13:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "48 Puercoespin",
+      "horaNum": 13,
+      "horaTxt": "13:05",
+      "valor": "48",
+      "imagen": "img/monje_millonario/48.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Puercoespin_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__13:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "11 Gato",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "11",
+      "imagen": "img/centena_animalitos/11.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gato_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__13:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "8 Raton",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "8",
+      "imagen": "img/ruleta_activa/8.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Raton_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__loteria_de_caracas__13:00": {
+      "tipo": "triples",
+      "ruleta": "loteria_de_caracas",
+      "titulo": "143 | 788 | 736 · Tauro",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "143",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_caliente__13:00": {
+      "tipo": "triples",
+      "ruleta": "triple_caliente",
+      "titulo": "812 | 475 | 689 · Tauro",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "812",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__13:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "785",
+      "horaNum": 13,
+      "horaTxt": "13:05",
+      "valor": "785",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
