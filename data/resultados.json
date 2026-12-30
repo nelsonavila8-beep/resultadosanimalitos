@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "14:06",
+  "actualizado": "14:13",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1395,6 +1395,39 @@
       "horaNum": 14,
       "horaTxt": "14:00",
       "valor": "260",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__14:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "74 Turpial",
+      "horaNum": 14,
+      "horaTxt": "14:05",
+      "valor": "74",
+      "imagen": "img/monje_millonario/74.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Turpial_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__14:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "7 Perico",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "7",
+      "imagen": "img/ruleta_activa/7.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perico_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__14:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "083",
+      "horaNum": 14,
+      "horaTxt": "14:05",
+      "valor": "083",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
