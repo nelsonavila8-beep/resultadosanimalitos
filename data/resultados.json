@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "14:20",
+  "actualizado": "14:28",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1452,6 +1452,28 @@
       "valor": "24",
       "imagen": "img/la_ricachona/24.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Iguana_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__14:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "85 Hamster",
+      "horaNum": 14,
+      "horaTxt": "14:15",
+      "valor": "85",
+      "imagen": "img/selva_plus/85.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Hamster_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__14:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "86 Piojo",
+      "horaNum": 14,
+      "horaTxt": "14:15",
+      "valor": "86",
+      "imagen": "img/centena_plus/86.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Piojo_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
