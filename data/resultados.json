@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "19:13",
+  "actualizado": "19:20",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2561,6 +2561,50 @@
       "horaNum": 19,
       "horaTxt": "19:05",
       "valor": "823",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__19:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "54 Grillo",
+      "horaNum": 19,
+      "horaTxt": "19:15",
+      "valor": "54",
+      "imagen": "img/selva_plus/54.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Grillo_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "0 Delfin",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "0",
+      "imagen": "img/ruleta_activa/0.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Delfin_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__loteria_del_zulia__19:05": {
+      "tipo": "triples",
+      "ruleta": "loteria_del_zulia",
+      "titulo": "195 | 458 | 707 · Capricornio",
+      "horaNum": 19,
+      "horaTxt": "19:05",
+      "valor": "195",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_caliente__19:10": {
+      "tipo": "triples",
+      "ruleta": "triple_caliente",
+      "titulo": "613 | 658 | 444 · Leo",
+      "horaNum": 19,
+      "horaTxt": "19:10",
+      "valor": "613",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
