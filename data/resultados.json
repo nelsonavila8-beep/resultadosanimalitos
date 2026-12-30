@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "19:06",
+  "actualizado": "19:13",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2528,6 +2528,39 @@
       "horaNum": 19,
       "horaTxt": "19:00",
       "valor": "241",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__19:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "2 Toro",
+      "horaNum": 19,
+      "horaTxt": "19:05",
+      "valor": "2",
+      "imagen": "img/monje_millonario/2.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Toro_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__19:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "15 Zorro",
+      "horaNum": 19,
+      "horaTxt": "19:10",
+      "valor": "15",
+      "imagen": "img/la_ricachona/15.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zorro_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__19:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "823",
+      "horaNum": 19,
+      "horaTxt": "19:05",
+      "valor": "823",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
