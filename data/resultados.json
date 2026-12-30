@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "17:06",
+  "actualizado": "17:13",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2077,6 +2077,61 @@
       "horaNum": 17,
       "horaTxt": "17:00",
       "valor": "110",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__17:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "32 Ardilla",
+      "horaNum": 17,
+      "horaTxt": "17:05",
+      "valor": "32",
+      "imagen": "img/monje_millonario/32.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ardilla_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "21 Gallo",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "21",
+      "imagen": "img/centena_animalitos/21.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallo_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "3 Ciempies",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "3",
+      "imagen": "img/ruleta_activa/3.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__17:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "20 Cochino",
+      "horaNum": 17,
+      "horaTxt": "17:10",
+      "valor": "20",
+      "imagen": "img/la_ricachona/20.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cochino_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__17:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "478",
+      "horaNum": 17,
+      "horaTxt": "17:05",
+      "valor": "478",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
