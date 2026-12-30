@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "12:50",
+  "actualizado": "13:06",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1024,6 +1024,127 @@
       "imagen": "img/lotto_activo_internacional/36.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Culebra_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo__13:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "33 Pescado",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "33",
+      "imagen": "img/lotto_activo/33.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pescado_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__13:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "19 Chivo",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "19",
+      "imagen": "img/la_granjita/19.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Chivo_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__13:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "60 Camaleon",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "60",
+      "imagen": "img/guacharo_activo/60.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Camaleon_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__13:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "12 Caballo",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "12",
+      "imagen": "img/mega_animal_40/12.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caballo_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__13:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "23 Cebra",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "23",
+      "imagen": "img/chance_con_animalitos/23.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cebra_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__13:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "26 Vaca",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "26",
+      "imagen": "img/loto_chaima/26.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Vaca_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__loteria_del_zulia__12:45": {
+      "tipo": "triples",
+      "ruleta": "loteria_del_zulia",
+      "titulo": "119 | 278 | 204 · Cáncer",
+      "horaNum": 12,
+      "horaTxt": "12:45",
+      "valor": "119",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__chance__13:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "289 | 632 | 158 · Libra",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "289",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__centena__13:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "893",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "893",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__13:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "294",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "294",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__13:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "417",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "417",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
