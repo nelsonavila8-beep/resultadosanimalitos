@@ -159,7 +159,8 @@ async function refrescar() {
     if (firmaNueva !== firmaActual) {
       firmaActual = firmaNueva;
       cache = datos;
-      document.getElementById("marca").textContent = `${cache.fecha} · ${cache.actualizado}`;
+      const fechaDMY = (cache.fecha || "").split("-").reverse().join("-");
+      document.getElementById("marca").textContent = `${fechaDMY} · Act.: ${formato12h(cache.actualizado)}`;
       pintar();
     }
   } catch {
