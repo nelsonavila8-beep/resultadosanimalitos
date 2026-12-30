@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "15:50",
+  "actualizado": "16:06",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1706,6 +1706,105 @@
       "imagen": "img/lotto_activo_internacional/30.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "27 Perro",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "27",
+      "imagen": "img/lotto_activo/27.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perro_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "3 Ciempies",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "3",
+      "imagen": "img/la_granjita/3.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "4 Alacran",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "4",
+      "imagen": "img/guacharo_activo/4.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Alacran_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "12 Caballo",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "12",
+      "imagen": "img/chance_con_animalitos/12.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caballo_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "54 Grillo",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "54",
+      "imagen": "img/loto_chaima/54.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Grillo_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_zamorano__16:00": {
+      "tipo": "triples",
+      "ruleta": "triple_zamorano",
+      "titulo": "654 | 340 · Leo",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "654",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__chance__16:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "861 | 315 | 625 · Libra",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "861",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__centena__16:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "046",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "046",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__16:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "089",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "089",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
