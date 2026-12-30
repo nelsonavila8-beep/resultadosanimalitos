@@ -44,6 +44,42 @@ function formato12h(horaTxt) {
   const h12 = hh % 12 === 0 ? 12 : hh % 12;
   return `${String(h12).padStart(2, "0")}:${String(mm || 0).padStart(2, "0")} ${mer}`;
 }
+const ORDEN_ANIMALITOS = [
+  "lotto_activo",
+  "la_granjita",
+  "guacharo_activo",
+  "monje_millonario",
+  "selva_plus",
+  "el_guacharito_millonario",
+  "lotto_activo_internacional",
+  "loto_chaima",
+  "centena_animalitos",
+  "centena_plus",
+  "granja_millionaria",
+  "chance_con_animalitos",
+  "la_ricachona",
+  "ruleta_activa",
+  "mega_animal_40"
+];
+
+const ORDEN_TRIPLES = [
+  "trio_activo",
+  "la_ricachona",
+  "triple_facil",
+  "centena",
+  "chance",
+  "triple_zamorano",
+  "loteria_del_zulia",
+  "loteria_de_caracas",
+  "triple_caliente",
+  "triple_tachira"
+];
+
+function posicionTarjeta(tipo, ruleta) {
+  const lista = tipo === "animalitos" ? ORDEN_ANIMALITOS : ORDEN_TRIPLES;
+  const idx = lista.indexOf(ruleta);
+  return idx === -1 ? 999 : idx;
+}
 
     function pintar() {
       const malla = document.getElementById("malla");
@@ -55,11 +91,16 @@ function formato12h(horaTxt) {
         if (!grupos.has(llave)) grupos.set(llave, []);
         grupos.get(llave).push(item);
       }
-        const listasOrdenadas = [...grupos.values()].sort((a, b) =>
-        a[0].tipo === b[0].tipo
-          ? a[0].ruleta.localeCompare(b[0].ruleta)
-          : a[0].tipo === "animalitos" ? -1 : 1
-      );
+        const listasOrdenadas = [...grupos.values()].sort((a, b) => {
+        if (a[0].tipo !== b[0].tipo) {
+          return a[0].tipo === "animalitos" ? -1 : 1;
+        }
+        return (
+          posicionTarjeta(a[0].tipo, a[0].ruleta) -
+          posicionTarjeta(b[0].tipo, b[0].ruleta)
+        );
+      });
+
       let tipoAnterior = "";
       for (const filas of listasOrdenadas) {
         if (vista === "todos" && filas[0].tipo !== tipoAnterior) {
