@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "17:20",
+  "actualizado": "17:28",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2145,6 +2145,17 @@
       "valor": "90",
       "imagen": "img/selva_plus/90.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Huron_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__17:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "78 Mapache",
+      "horaNum": 17,
+      "horaTxt": "17:15",
+      "valor": "78",
+      "imagen": "img/centena_plus/78.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Mapache_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
