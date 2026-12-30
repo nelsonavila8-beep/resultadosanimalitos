@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "11:48",
+  "actualizado": "12:03",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -804,6 +804,50 @@
       "imagen": "img/mega_animal_40/16.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Oso_33.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__12:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "56 Tiburon",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "56",
+      "imagen": "img/guacharo_activo/56.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tiburon_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__12:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "7 Loro",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "7",
+      "imagen": "img/chance_con_animalitos/7.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Loro_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__12:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "51 Pelicano",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "51",
+      "imagen": "img/loto_chaima/51.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pelicano_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__12:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "733",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "733",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
