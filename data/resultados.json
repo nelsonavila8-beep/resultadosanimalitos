@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "16:28",
+  "actualizado": "16:36",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1904,6 +1904,39 @@
       "imagen": "img/centena_plus/53.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caracol_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__16:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "63 Cangrejo",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "63",
+      "imagen": "img/el_guacharito_millonario/63.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cangrejo_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__16:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "13 Mono",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "13",
+      "imagen": "img/lotto_activo_internacional/13.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Mono_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_caliente__16:30": {
+      "tipo": "triples",
+      "ruleta": "triple_caliente",
+      "titulo": "040 | 278 | 405 · Leo",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "040",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
