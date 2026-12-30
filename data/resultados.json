@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "09:48",
+  "actualizado": "10:03",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -375,6 +375,17 @@
       "imagen": "img/el_guacharito_millonario/17.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pavo_36.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__10:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "011",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "011",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
