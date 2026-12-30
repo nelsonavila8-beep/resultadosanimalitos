@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "11:22",
+  "actualizado": "11:36",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -770,6 +770,28 @@
       "valor": "87",
       "imagen": "img/centena_plus/87.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Salta_montes_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__11:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "27 Perro",
+      "horaNum": 11,
+      "horaTxt": "11:30",
+      "valor": "27",
+      "imagen": "img/el_guacharito_millonario/27.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perro_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__11:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "33 Pescado",
+      "horaNum": 11,
+      "horaTxt": "11:30",
+      "valor": "33",
+      "imagen": "img/lotto_activo_internacional/33.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pescado_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
