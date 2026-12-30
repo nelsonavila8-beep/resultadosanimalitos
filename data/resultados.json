@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "22:12",
+  "actualizado": "22:18",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2795,6 +2795,17 @@
       "imagen": "img/selva_plus/4.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Alacran_16.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_tachira__22:10": {
+      "tipo": "triples",
+      "ruleta": "triple_tachira",
+      "titulo": "058 | 277 | 750 · Escorpio",
+      "horaNum": 22,
+      "horaTxt": "22:10",
+      "valor": "058",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
