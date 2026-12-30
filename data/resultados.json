@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "10:22",
+  "actualizado": "10:36",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -572,6 +572,28 @@
       "valor": "36",
       "imagen": "img/centena_plus/36.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Culebra_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__10:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "38 Bufalo",
+      "horaNum": 10,
+      "horaTxt": "10:30",
+      "valor": "38",
+      "imagen": "img/el_guacharito_millonario/38.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Bufalo_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__10:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "15 Zorro",
+      "horaNum": 10,
+      "horaTxt": "10:30",
+      "valor": "15",
+      "imagen": "img/lotto_activo_internacional/15.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zorro_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
