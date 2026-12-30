@@ -207,16 +207,17 @@ function extraerLdhAnimalitos($, origenUrl) {
   let ultimaImg = "";
   let ultimoAnimal = null;
 
-  $("h3, img, h4, h5").each((_, el) => {
+  $("h2, h3, img, h4, h5").each((_, el) => {
     const tag = el.tagName?.toLowerCase();
 
-    if (tag === "h3") {
-      const txt = $(el).text().replace(/\s+/g, " ").trim();
-      if (/publicidad|contacto/i.test(txt)) {
+    if (tag === "h2" || tag === "h3") {
+      const bruto = $(el).text().replace(/\s+/g, " ").trim();
+      const txt = bruto.replace(/^resultados\s+(de\s+)?/i, "").trim();
+      if (/publicidad|contacto|quien somos|enlaces/i.test(txt)) {
         ruletaActual = "";
         return;
       }
-      if (PALABRAS_SORTEO.test(sinAcentos(txt)) && txt.length <= 48) {
+      if (PALABRAS_SORTEO.test(sinAcentos(txt)) && txt.length <= 54) {
         ruletaActual = aSlug(txt);
         ultimaImg = "";
         ultimoAnimal = null;
@@ -228,7 +229,7 @@ function extraerLdhAnimalitos($, origenUrl) {
 
     if (tag === "img") {
       const src = $(el).attr("data-src") || $(el).attr("src") || "";
-      if (/animals_img/i.test(src) && !/patronus|ads|logo|side-/i.test(src)) {
+      if (src && !/patronus|ads|logo|side-|banner|icon|favicon/i.test(src)) {
         ultimaImg = extraerUrlRealImagen(src, origenUrl);
       }
       return;
@@ -338,7 +339,7 @@ function extraerLdhLoterias($) {
 async function leerPagina(context, origen) {
   const page = await context.newPage();
   try {
-    await page.goto(origen.url, { waitUntil: "domcontentloaded", timeout: 30000 });
+    await page.goto(origen.url, { waitUntil: "domcontentloaded", timeout: 45000 });
     await page.waitForTimeout(3500);
     const html = await page.content();
     const $ = cheerio.load(html);
