@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "08:12",
+  "actualizado": "08:18",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -111,6 +111,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__08:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "28 Zamuro",
+      "horaNum": 8,
+      "horaTxt": "08:15",
+      "valor": "28",
+      "imagen": "img/selva_plus/28.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zamuro_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__08:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "5 Leon",
+      "horaNum": 8,
+      "horaTxt": "08:10",
+      "valor": "5",
+      "imagen": "img/la_ricachona/5.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Leon_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
