@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "15:06",
+  "actualizado": "15:13",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1604,6 +1604,61 @@
       "horaNum": 15,
       "horaTxt": "15:00",
       "valor": "578",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__15:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "5 Leon",
+      "horaNum": 15,
+      "horaTxt": "15:05",
+      "valor": "5",
+      "imagen": "img/monje_millonario/5.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Leon_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "29 Elefante",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "29",
+      "imagen": "img/centena_animalitos/29.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Elefante_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__15:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "29 Elefante",
+      "horaNum": 15,
+      "horaTxt": "15:10",
+      "valor": "29",
+      "imagen": "img/la_ricachona/29.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Elefante_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__chance__15:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "578 | 207 | 033 · Cáncer",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "578",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__15:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "951",
+      "horaNum": 15,
+      "horaTxt": "15:05",
+      "valor": "951",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
