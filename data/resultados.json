@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "11:18",
+  "actualizado": "11:22",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -748,6 +748,28 @@
       "valor": "00",
       "imagen": "img/la_ricachona/00.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ballena_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__11:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "87 Cabra",
+      "horaNum": 11,
+      "horaTxt": "11:15",
+      "valor": "87",
+      "imagen": "img/selva_plus/87.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cabra_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__11:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "87 Salta Montes",
+      "horaNum": 11,
+      "horaTxt": "11:15",
+      "valor": "87",
+      "imagen": "img/centena_plus/87.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Salta_montes_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
