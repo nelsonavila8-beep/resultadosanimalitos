@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "19:48",
+  "actualizado": "20:03",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2740,6 +2740,17 @@
       "imagen": "img/lotto_activo_internacional/30.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__20:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "913",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "913",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
