@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "14:13",
+  "actualizado": "14:20",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1431,6 +1431,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__mega_animal_40__14:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "30 Caiman",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "30",
+      "imagen": "img/mega_animal_40/30.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__14:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "24 Iguana",
+      "horaNum": 14,
+      "horaTxt": "14:10",
+      "valor": "24",
+      "imagen": "img/la_ricachona/24.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Iguana_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
