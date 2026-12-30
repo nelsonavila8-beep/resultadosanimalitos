@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "08:18",
+  "actualizado": "08:22",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -132,6 +132,17 @@
       "valor": "5",
       "imagen": "img/la_ricachona/5.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Leon_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__08:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "58 Hormiga",
+      "horaNum": 8,
+      "horaTxt": "08:15",
+      "valor": "58",
+      "imagen": "img/centena_plus/58.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Hormiga_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
