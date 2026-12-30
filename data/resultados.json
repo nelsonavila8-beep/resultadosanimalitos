@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "09:08",
+  "actualizado": "09:12",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -295,6 +295,28 @@
       "horaNum": 9,
       "horaTxt": "09:00",
       "valor": "191",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__la_ricachona__09:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "32 Ardilla",
+      "horaNum": 9,
+      "horaTxt": "09:10",
+      "valor": "32",
+      "imagen": "img/la_ricachona/32.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ardilla_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__09:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "595",
+      "horaNum": 9,
+      "horaTxt": "09:05",
+      "valor": "595",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
