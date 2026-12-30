@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "08:22",
+  "actualizado": "08:36",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -143,6 +143,28 @@
       "valor": "58",
       "imagen": "img/centena_plus/58.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Hormiga_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__08:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "71 Guacamaya",
+      "horaNum": 8,
+      "horaTxt": "08:30",
+      "valor": "71",
+      "imagen": "img/el_guacharito_millonario/71.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Guacamaya_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__08:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "2 Toro",
+      "horaNum": 8,
+      "horaTxt": "08:30",
+      "valor": "2",
+      "imagen": "img/lotto_activo_internacional/2.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Toro_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
