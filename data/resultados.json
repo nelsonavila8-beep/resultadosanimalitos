@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "15:13",
+  "actualizado": "15:20",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1662,6 +1662,17 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__15:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "38 Bufalo",
+      "horaNum": 15,
+      "horaTxt": "15:15",
+      "valor": "38",
+      "imagen": "img/selva_plus/38.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Bufalo_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
