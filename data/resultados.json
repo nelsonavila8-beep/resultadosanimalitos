@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "11:36",
+  "actualizado": "11:45",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -792,6 +792,17 @@
       "valor": "33",
       "imagen": "img/lotto_activo_internacional/33.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pescado_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "16 Oso",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "16",
+      "imagen": "img/mega_animal_40/16.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Oso_33.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
