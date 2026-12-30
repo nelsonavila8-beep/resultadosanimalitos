@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "11:03",
+  "actualizado": "11:08",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -625,6 +625,94 @@
       "horaNum": 11,
       "horaTxt": "11:00",
       "valor": "307",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__lotto_activo__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "3 Ciempies",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "3",
+      "imagen": "img/lotto_activo/3.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "15 Zorro",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "15",
+      "imagen": "img/la_granjita/15.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zorro_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__monje_millonario__11:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "63 Cangrejo",
+      "horaNum": 11,
+      "horaTxt": "11:05",
+      "valor": "63",
+      "imagen": "img/monje_millonario/63.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cangrejo_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "14 Paloma",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "14",
+      "imagen": "img/centena_animalitos/14.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Paloma_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "17 Pavo",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "17",
+      "imagen": "img/chance_con_animalitos/17.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pavo_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__chance__11:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "820 | 509 | 487 · Aries",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "820",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__11:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "531",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "531",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__11:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "446",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "446",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
