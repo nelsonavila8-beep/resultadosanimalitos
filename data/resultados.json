@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "10:12",
+  "actualizado": "10:18",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -427,6 +427,138 @@
       "horaNum": 10,
       "horaTxt": "10:00",
       "valor": "391",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__lotto_activo__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "28 Zamuro",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "28",
+      "imagen": "img/lotto_activo/28.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zamuro_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "26 Vaca",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "26",
+      "imagen": "img/la_granjita/26.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Vaca_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__monje_millonario__10:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "1 Carnero",
+      "horaNum": 10,
+      "horaTxt": "10:05",
+      "valor": "1",
+      "imagen": "img/monje_millonario/1.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Carnero_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "20 Cochino",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "20",
+      "imagen": "img/guacharo_activo/20.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cochino_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__10:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "39 Lechuza",
+      "horaNum": 10,
+      "horaTxt": "10:15",
+      "valor": "39",
+      "imagen": "img/selva_plus/39.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lechuza_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "21 Gallo",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "21",
+      "imagen": "img/mega_animal_40/21.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallo_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "21 Gallo",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "21",
+      "imagen": "img/centena_animalitos/21.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallo_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "0 Delfin",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "0",
+      "imagen": "img/chance_con_animalitos/0.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Delfin_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "32 Ardilla",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "32",
+      "imagen": "img/ruleta_activa/32.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ardilla_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__10:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "26 Vaca",
+      "horaNum": 10,
+      "horaTxt": "10:10",
+      "valor": "26",
+      "imagen": "img/la_ricachona/26.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Vaca_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "39 Lechuza",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "39",
+      "imagen": "img/loto_chaima/39.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lechuza_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_zamorano__10:00": {
+      "tipo": "triples",
+      "ruleta": "triple_zamorano",
+      "titulo": "269 | 162 · Libra",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "269",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
