@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "18:06",
+  "actualizado": "18:13",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2297,6 +2297,39 @@
       "horaNum": 18,
       "horaTxt": "18:00",
       "valor": "882",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__18:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "69 Conejo",
+      "horaNum": 18,
+      "horaTxt": "18:05",
+      "valor": "69",
+      "imagen": "img/monje_millonario/69.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Conejo_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "35 Jirafa",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "35",
+      "imagen": "img/ruleta_activa/35.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jirafa_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__18:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "667",
+      "horaNum": 18,
+      "horaTxt": "18:05",
+      "valor": "667",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
