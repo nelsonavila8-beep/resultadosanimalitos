@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "16:36",
+  "actualizado": "16:50",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -1934,6 +1934,17 @@
       "horaNum": 16,
       "horaTxt": "16:30",
       "valor": "040",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__loteria_de_caracas__16:30": {
+      "tipo": "triples",
+      "ruleta": "loteria_de_caracas",
+      "titulo": "609 | 271 | 746 · Géminis",
+      "horaNum": 16,
+      "horaTxt": "16:30",
+      "valor": "609",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
