@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "19:28",
+  "actualizado": "19:36",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2387,6 +2387,28 @@
       "valor": "40",
       "imagen": "img/centena_plus/40.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Avispa_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__19:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "46 Puma",
+      "horaNum": 19,
+      "horaTxt": "19:30",
+      "valor": "46",
+      "imagen": "img/el_guacharito_millonario/46.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Puma_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__19:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "21 Gallo",
+      "horaNum": 19,
+      "horaTxt": "19:30",
+      "valor": "21",
+      "imagen": "img/lotto_activo_internacional/21.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallo_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
