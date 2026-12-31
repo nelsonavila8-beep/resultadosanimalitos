@@ -23,6 +23,21 @@
     .derecha.triple { gap: 8px; }
     .derecha.triple span.nums { width: auto; text-align: right; font-variant-numeric: tabular-nums; }
     .derecha.triple span.signo { width: 98px; text-align: left; white-space: nowrap; flex-shrink: 0; }
+     @media (min-width: 900px) {
+      :has(> .triple-corto) {
+        display: grid;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+      }
+      :has(> .triple-corto) > .tarjeta { grid-column: span 4; }
+      :has(> .triple-corto) > .tarjeta.triple-corto {
+        grid-column: span 3;
+        order: -1;
+      }
+      :has(> .triple-corto) > .tarjeta.triple-corto .linea {
+        padding-top: 4px;
+        padding-bottom: 4px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -87,6 +102,7 @@ function posicionTarjeta(tipo, ruleta) {
     function pintar() {
       const malla = document.getElementById("malla");
       malla.innerHTML = "";
+      malla.classList.remove("tiene-triple-corto");
       const grupos = new Map();
       for (const item of Object.values(cache.registros || {})) {
         if (vista !== "todos" && item.tipo !== vista) continue;
@@ -115,6 +131,10 @@ function posicionTarjeta(tipo, ruleta) {
         }
         filas.sort((a, b) => a.horaTxt.localeCompare(b.horaTxt));
         const card = document.createElement("section");
+        const TRIPLE_CORTO = new Set(["trio_activo", "la_ricachona", "triple_facil", "centena"]);
+          if (TRIPLE_CORTO.has(String(filas[0]?.ruleta || "").toLowerCase())) {
+            card.classList.add("triple-corto");
+          }
         card.className = "tarjeta";
         const h2 = document.createElement("h2");
         h2.textContent = filas[0].ruleta.replace(/_/g, " ").toUpperCase();
