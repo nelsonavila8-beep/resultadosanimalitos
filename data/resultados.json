@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "08:28",
+  "actualizado": "08:36",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -143,6 +143,28 @@
       "valor": "6",
       "imagen": "img/centena_plus/6.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Rana_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__08:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "82 Cucaracha",
+      "horaNum": 8,
+      "horaTxt": "08:30",
+      "valor": "82",
+      "imagen": "img/el_guacharito_millonario/82.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cucaracha_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__08:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "00 Ballena",
+      "horaNum": 8,
+      "horaTxt": "08:30",
+      "valor": "00",
+      "imagen": "img/lotto_activo_internacional/00.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ballena_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
