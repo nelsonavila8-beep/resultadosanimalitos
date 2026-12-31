@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "17:28",
+  "actualizado": "17:36",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2013,6 +2013,28 @@
       "valor": "7",
       "imagen": "img/centena_plus/7.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perico_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__17:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "19 Chivo",
+      "horaNum": 17,
+      "horaTxt": "17:30",
+      "valor": "19",
+      "imagen": "img/el_guacharito_millonario/19.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Chivo_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__17:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "10 Tigre",
+      "horaNum": 17,
+      "horaTxt": "17:30",
+      "valor": "10",
+      "imagen": "img/lotto_activo_internacional/10.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tigre_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
