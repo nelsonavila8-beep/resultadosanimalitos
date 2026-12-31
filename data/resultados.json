@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "09:50",
+  "actualizado": "10:06",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -375,6 +375,94 @@
       "imagen": "img/lotto_activo_internacional/25.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallina_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "6 Rana",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "6",
+      "imagen": "img/lotto_activo/6.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Rana_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "4 Alacran",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "4",
+      "imagen": "img/la_granjita/4.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Alacran_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "31 Lapa",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "31",
+      "imagen": "img/guacharo_activo/31.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lapa_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "1 Carnero",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "1",
+      "imagen": "img/chance_con_animalitos/1.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Carnero_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "51 Pelicano",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "51",
+      "imagen": "img/loto_chaima/51.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pelicano_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__chance__10:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "914 | 720 | 669 · Aries",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "914",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__centena__10:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "010",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "010",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__10:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "498",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "498",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
