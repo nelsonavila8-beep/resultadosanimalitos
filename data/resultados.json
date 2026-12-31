@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "11:20",
+  "actualizado": "11:28",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -770,6 +770,17 @@
       "valor": "25",
       "imagen": "img/selva_plus/25.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallina_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__11:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "8 Raton",
+      "horaNum": 11,
+      "horaTxt": "11:15",
+      "valor": "8",
+      "imagen": "img/centena_plus/8.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Raton_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
