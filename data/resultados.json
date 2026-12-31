@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "10:20",
+  "actualizado": "10:28",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -561,6 +561,17 @@
       "valor": "25",
       "imagen": "img/la_ricachona/25.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallina_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__10:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "79 Gusano",
+      "horaNum": 10,
+      "horaTxt": "10:15",
+      "valor": "79",
+      "imagen": "img/centena_plus/79.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gusano_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
