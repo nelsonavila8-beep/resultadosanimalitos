@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "14:28",
+  "actualizado": "14:36",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1430,6 +1430,28 @@
       "valor": "16",
       "imagen": "img/centena_plus/16.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Oso_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__14:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "39 Lechuza",
+      "horaNum": 14,
+      "horaTxt": "14:30",
+      "valor": "39",
+      "imagen": "img/el_guacharito_millonario/39.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lechuza_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__14:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "00 Ballena",
+      "horaNum": 14,
+      "horaTxt": "14:30",
+      "valor": "00",
+      "imagen": "img/lotto_activo_internacional/00.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ballena_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
