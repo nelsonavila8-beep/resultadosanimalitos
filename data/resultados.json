@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "13:13",
+  "actualizado": "13:20",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1200,6 +1200,17 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__13:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "70 Bisonte",
+      "horaNum": 13,
+      "horaTxt": "13:15",
+      "valor": "70",
+      "imagen": "img/selva_plus/70.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Bisonte_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
