@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "08:50",
+  "actualizado": "09:06",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -166,6 +166,105 @@
       "imagen": "img/lotto_activo_internacional/00.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ballena_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo__09:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "16 Oso",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "16",
+      "imagen": "img/lotto_activo/16.png",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Oso_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__09:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "29 Elefante",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "29",
+      "imagen": "img/guacharo_activo/29.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Elefante_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__09:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "13 Mono",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "13",
+      "imagen": "img/mega_animal_40/13.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Mono_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__09:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "19 Cabra",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "19",
+      "imagen": "img/chance_con_animalitos/19.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cabra_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__09:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "17 Pavo",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "17",
+      "imagen": "img/loto_chaima/17.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pavo_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__chance__09:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "773 | 184 | 043 · Cáncer",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "773",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__centena__09:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "563",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "563",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__09:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "957",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "957",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__09:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "111",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "111",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
