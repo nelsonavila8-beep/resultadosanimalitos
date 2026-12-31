@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "19:50",
+  "actualizado": "20:06",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2641,6 +2641,28 @@
       "imagen": "img/lotto_activo_internacional/9.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Aguila_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__20:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "32 Ardilla",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "32",
+      "imagen": "img/mega_animal_40/32.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/files_img/mega.webp",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__20:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "943",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "943",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
