@@ -139,10 +139,6 @@ function posicionTarjeta(tipo, ruleta) {
           malla.appendChild(sep);
         }
         filas.sort((a, b) => a.horaTxt.localeCompare(b.horaTxt));
-        const card = document.createElement("section");
-        card.className = "tarjeta";
-        const h2 = document.createElement("h2");
-        h2.textContent = filas[0].ruleta.replace(/_/g, " ").toUpperCase();
         const card = document.createElement("div");
           card.className = "tarjeta";
           const h2 = document.createElement("h2");
@@ -164,7 +160,6 @@ function posicionTarjeta(tipo, ruleta) {
             card.classList.add("triple-corto");
             malla.classList.add("tiene-triple-corto");
           }
-        card.appendChild(h2);
         for (const r of filas) {
           const row = document.createElement("div");
           row.className = "linea";
