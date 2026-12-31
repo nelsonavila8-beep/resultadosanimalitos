@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "18:20",
+  "actualizado": "18:28",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2189,6 +2189,17 @@
       "valor": "37",
       "imagen": "img/selva_plus/37.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tortuga_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__18:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "92 Plaga",
+      "horaNum": 18,
+      "horaTxt": "18:15",
+      "valor": "92",
+      "imagen": "img/centena_plus/92.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Plaga_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
