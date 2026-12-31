@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "16:20",
+  "actualizado": "16:28",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1815,6 +1815,17 @@
       "valor": "40",
       "imagen": "img/selva_plus/40.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Avispa_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__16:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "28 Zamuro",
+      "horaNum": 16,
+      "horaTxt": "16:15",
+      "valor": "28",
+      "imagen": "img/centena_plus/28.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zamuro_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
