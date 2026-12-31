@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "20:13",
+  "actualizado": "20:20",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2673,6 +2673,17 @@
       "valor": "13",
       "imagen": "img/centena_animalitos/13.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Mono_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__20:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "69 Conejo",
+      "horaNum": 20,
+      "horaTxt": "20:15",
+      "valor": "69",
+      "imagen": "img/selva_plus/69.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Conejo_16.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
