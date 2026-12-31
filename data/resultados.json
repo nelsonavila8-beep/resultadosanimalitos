@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "11:06",
+  "actualizado": "11:13",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -702,6 +702,61 @@
       "horaNum": 11,
       "horaTxt": "11:00",
       "valor": "014",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__11:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "63 Cangrejo",
+      "horaNum": 11,
+      "horaTxt": "11:05",
+      "valor": "63",
+      "imagen": "img/monje_millonario/63.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cangrejo_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "26 Vaca",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "26",
+      "imagen": "img/ruleta_activa/26.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Vaca_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__11:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "0 Delfin",
+      "horaNum": 11,
+      "horaTxt": "11:10",
+      "valor": "0",
+      "imagen": "img/la_ricachona/0.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Delfin_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__chance__11:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "619 | 360 | 023 · Escorpio",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "619",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__11:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "222",
+      "horaNum": 11,
+      "horaTxt": "11:05",
+      "valor": "222",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
