@@ -24,16 +24,17 @@
     .derecha.triple span.nums { width: auto; text-align: right; font-variant-numeric: tabular-nums; }
     .derecha.triple span.signo { width: 98px; text-align: left; white-space: nowrap; flex-shrink: 0; }
      @media (min-width: 900px) {
+      .tiene-triple-corto,
       #malla.tiene-triple-corto {
-        display: grid;
-        grid-template-columns: repeat(12, minmax(0, 1fr));
+        display: grid !important;
+        grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
       }
-      #malla.tiene-triple-corto > .tarjeta { grid-column: span 4; }
-      #malla.tiene-triple-corto > .tarjeta.triple-corto {
-        grid-column: span 3;
+      .tiene-triple-corto > .tarjeta { grid-column: span 4 !important; }
+      .tiene-triple-corto > .tarjeta.triple-corto {
+        grid-column: span 3 !important;
         order: -1;
       }
-      #malla.tiene-triple-corto > .tarjeta.triple-corto .linea {
+      .tiene-triple-corto > .tarjeta.triple-corto .linea {
         padding-top: 4px;
         padding-bottom: 4px;
       }
@@ -55,7 +56,13 @@
   <main class="malla" id="malla"></main>
   <script>
     let cache = { registros: {} };
-    let vista = "todos";
+        let vista = sessionStorage.getItem("sorteos_vista") || "todos";
+    sessionStorage.removeItem("sorteos_scroll_pendiente");
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    window.addEventListener("beforeunload", () => {
+      sessionStorage.setItem("sorteos_vista", vista);
+      sessionStorage.setItem("sorteos_scroll_y", String(Math.round(window.scrollY)));
+    });
 function formato12h(horaTxt) {
   const [hh, mm] = String(horaTxt || "00:00").split(":").map(Number);
   const mer = hh >= 12 ? "PM" : "AM";
@@ -213,13 +220,24 @@ async function refrescar() {
       document.getElementById("marca").textContent = "Sin primera ejecución todavía";
     }
   }
+     const scrollPendiente = sessionStorage.getItem("sorteos_scroll_pendiente");
+      if (scrollPendiente === null) {
+        sessionStorage.setItem("sorteos_scroll_pendiente", "1");
+        const yGuardado = Number(sessionStorage.getItem("sorteos_scroll_y") || 0);
+        if (yGuardado > 0) {
+          requestAnimationFrame(() => window.scrollTo(0, yGuardado));
+        }
+      }
 }
 
     document.querySelectorAll("[data-ver]").forEach((b) => {
+      b.classList.toggle("on", b.dataset.ver === vista);
       b.addEventListener("click", () => {
         document.querySelectorAll("[data-ver]").forEach((x) => x.classList.remove("on"));
         b.classList.add("on");
         vista = b.dataset.ver;
+        sessionStorage.setItem("sorteos_vista", vista);
+        sessionStorage.setItem("sorteos_scroll_y", "0");
         pintar();
       });
     });
