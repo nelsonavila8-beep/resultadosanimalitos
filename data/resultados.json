@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "16:50",
+  "actualizado": "17:06",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1849,6 +1849,94 @@
       "imagen": "img/lotto_activo_internacional/3.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "29 Elefante",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "29",
+      "imagen": "img/lotto_activo/29.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Elefante_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "36 Culebra",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "36",
+      "imagen": "img/la_granjita/36.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Culebra_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "41 Canguro",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "41",
+      "imagen": "img/guacharo_activo/41.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Canguro_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "4 Alacran",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "4",
+      "imagen": "img/mega_animal_40/4.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Alacran_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "47 Pavo Real",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "47",
+      "imagen": "img/loto_chaima/47.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pavo_Real_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__17:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "277",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "277",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__17:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "459",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "459",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__17:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "253",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "253",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
