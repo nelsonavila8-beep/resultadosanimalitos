@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "14:50",
+  "actualizado": "15:06",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1453,6 +1453,105 @@
       "imagen": "img/lotto_activo_internacional/00.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ballena_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "4 Alacran",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "4",
+      "imagen": "img/lotto_activo/4.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Alacran_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "6 Rana",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "6",
+      "imagen": "img/la_granjita/6.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Rana_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "21 Gallo",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "21",
+      "imagen": "img/guacharo_activo/21.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallo_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__14:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "25 Gallina",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "25",
+      "imagen": "img/mega_animal_40/25.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallina_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "5 Leon",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "5",
+      "imagen": "img/mega_animal_40/5.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Leon_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "14 Paloma",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "14",
+      "imagen": "img/loto_chaima/14.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Paloma_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__15:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "687",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "687",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__15:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "195",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "195",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__15:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "192",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "192",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
