@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "12:20",
+  "actualizado": "12:28",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -990,6 +990,17 @@
       "valor": "32",
       "imagen": "img/la_ricachona/32.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ardilla_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__12:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "89 Erizo de Mar",
+      "horaNum": 12,
+      "horaTxt": "12:15",
+      "valor": "89",
+      "imagen": "img/centena_plus/89.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Erizo_De_Mar_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
