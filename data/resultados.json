@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "09:20",
+  "actualizado": "09:28",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -341,6 +341,17 @@
       "valor": "56",
       "imagen": "img/selva_plus/56.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tiburon_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__09:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "73 Hipopotamo",
+      "horaNum": 9,
+      "horaTxt": "09:15",
+      "valor": "73",
+      "imagen": "img/centena_plus/73.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Hipopotamo_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
