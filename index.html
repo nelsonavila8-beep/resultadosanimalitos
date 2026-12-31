@@ -92,19 +92,27 @@
     body.modo-tv[data-vista="animalitos"] .derecha img + span {
       width: 78px;
     }
-    body.modo-tv[data-vista="triples"] .derecha.triple span.signo {
-      width: 58px;
-    }
-        body.modo-tv[data-vista="triples"] .linea {
+    body.modo-tv[data-vista="triples"] .linea {
       font-size: 0.56rem;
       gap: 3px;
     }
+    body.modo-tv[data-vista="triples"] .linea > span:first-child {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
     body.modo-tv[data-vista="triples"] .derecha.triple {
-      gap: 3px;
+      gap: 2px;
       min-width: 0;
     }
+    body.modo-tv[data-vista="triples"] .derecha.triple span.nums {
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
     body.modo-tv[data-vista="triples"] .derecha.triple span.signo {
-      width: auto;
+      width: 56px;
+      flex-shrink: 0;
+      text-align: left;
+      white-space: nowrap;
     }
   </style>
 </head>
@@ -124,10 +132,10 @@
   <script>
     let cache = { registros: {} };
         let vista = sessionStorage.getItem("sorteos_vista") || "todos";
-        const esOnnTV =
+      const esOnnTV =
       /Android/i.test(navigator.userAgent) &&
-      (/TV|wv|onn|AFT|BRAVIA|SmartTV/i.test(navigator.userAgent) ||
-        window.innerWidth >= 900);
+      window.innerWidth >= 900 &&
+      window.innerWidth > window.innerHeight;
     if (esOnnTV) document.body.classList.add("modo-tv");
     sessionStorage.removeItem("sorteos_scroll_pendiente");
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
