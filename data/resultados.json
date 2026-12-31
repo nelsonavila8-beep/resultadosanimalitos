@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "10:50",
+  "actualizado": "11:06",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -595,6 +595,116 @@
       "imagen": "img/lotto_activo_internacional/29.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Elefante_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "32 Ardilla",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "32",
+      "imagen": "img/lotto_activo/32.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ardilla_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "0 Delfin",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "0",
+      "imagen": "img/la_granjita/0.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Delfin_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "42 Tucan",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "42",
+      "imagen": "img/guacharo_activo/42.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tucan_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "24 Iguana",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "24",
+      "imagen": "img/mega_animal_40/24.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Iguana_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "19 Chivo",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "19",
+      "imagen": "img/centena_animalitos/19.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Chivo_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "20 Cochino",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "20",
+      "imagen": "img/chance_con_animalitos/20.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cochino_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "10 Tigre",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "10",
+      "imagen": "img/loto_chaima/10.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tigre_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__11:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "339",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "339",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__11:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "352",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "352",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__11:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "014",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "014",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
