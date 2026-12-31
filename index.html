@@ -23,18 +23,20 @@
     .derecha.triple { gap: 8px; }
     .derecha.triple span.nums { width: auto; text-align: right; font-variant-numeric: tabular-nums; }
     .derecha.triple span.signo { width: 98px; text-align: left; white-space: nowrap; flex-shrink: 0; }
-     @media (min-width: 900px) {
-      .tiene-triple-corto,
+    @media (min-width: 900px) {
       #malla.tiene-triple-corto {
+        max-width: 1280px !important;
         display: grid !important;
         grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
       }
-      .tiene-triple-corto > .tarjeta { grid-column: span 4 !important; }
-      .tiene-triple-corto > .tarjeta.triple-corto {
-        grid-column: span 3 !important;
-        order: -1;
+      #malla.tiene-triple-corto > .tarjeta {
+        grid-column: span 4 !important;
       }
-      .tiene-triple-corto > .tarjeta.triple-corto .linea {
+      #malla.tiene-triple-corto > .tarjeta.triple-corto {
+        grid-column: span 3 !important;
+        order: -1 !important;
+      }
+      #malla.tiene-triple-corto > .tarjeta.triple-corto .linea {
         padding-top: 4px;
         padding-bottom: 4px;
       }
@@ -138,17 +140,22 @@ function posicionTarjeta(tipo, ruleta) {
         }
         filas.sort((a, b) => a.horaTxt.localeCompare(b.horaTxt));
         const card = document.createElement("section");
-        const TRIPLE_CORTO = new Set(["trio_activo", "la_ricachona", "triple_facil", "centena"]);
-          const claveNorm = String(filas[0]?.ruleta || "")
+        const TRIPLE_CORTO = new Set([
+            "TRIO ACTIVO",
+            "LA RICACHONA",
+            "TRIPLE FACIL",
+            "CENTENA"
+          ]);
+          const tituloNorm = h2.textContent
             .normalize("NFD")
             .replace(/[\u0300-\u036f]/g, "")
             .trim()
-            .toLowerCase()
-            .replace(/[\s-]+/g, "_");
-          if (vista === "triples" && TRIPLE_CORTO.has(claveNorm)) {
+            .toUpperCase();
+          if (vista === "triples" && TRIPLE_CORTO.has(tituloNorm)) {
             card.classList.add("triple-corto");
             malla.classList.add("tiene-triple-corto");
           }
+
         card.className = "tarjeta";
         const h2 = document.createElement("h2");
         h2.textContent = filas[0].ruleta.replace(/_/g, " ").toUpperCase();
