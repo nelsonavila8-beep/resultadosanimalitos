@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "15:13",
+  "actualizado": "15:20",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1607,6 +1607,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__15:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "9 Aguila",
+      "horaNum": 15,
+      "horaTxt": "15:15",
+      "valor": "9",
+      "imagen": "img/selva_plus/9.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Aguila_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__15:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "26 Vaca",
+      "horaNum": 15,
+      "horaTxt": "15:10",
+      "valor": "26",
+      "imagen": "img/la_ricachona/26.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Vaca_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
