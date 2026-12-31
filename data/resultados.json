@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "20:20",
+  "actualizado": "20:28",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2684,6 +2684,17 @@
       "valor": "69",
       "imagen": "img/selva_plus/69.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Conejo_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__20:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "62 Cachicamo",
+      "horaNum": 20,
+      "horaTxt": "20:15",
+      "valor": "62",
+      "imagen": "img/centena_plus/62.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cachicamo_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
