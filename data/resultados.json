@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "13:06",
+  "actualizado": "13:13",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1142,6 +1142,61 @@
       "horaNum": 13,
       "horaTxt": "13:00",
       "valor": "520",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__13:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "71 Guacamaya",
+      "horaNum": 13,
+      "horaTxt": "13:05",
+      "valor": "71",
+      "imagen": "img/monje_millonario/71.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Guacamaya_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__13:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "31 Lapa",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "31",
+      "imagen": "img/centena_animalitos/31.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lapa_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__13:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "7 Perico",
+      "horaNum": 13,
+      "horaTxt": "13:10",
+      "valor": "7",
+      "imagen": "img/la_ricachona/7.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perico_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__loteria_de_caracas__13:00": {
+      "tipo": "triples",
+      "ruleta": "loteria_de_caracas",
+      "titulo": "196 | 040 | 984 · Escorpio",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "196",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__13:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "674",
+      "horaNum": 13,
+      "horaTxt": "13:05",
+      "valor": "674",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
