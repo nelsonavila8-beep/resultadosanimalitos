@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "18:06",
+  "actualizado": "18:13",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2121,6 +2121,61 @@
       "horaNum": 18,
       "horaTxt": "18:00",
       "valor": "602",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__18:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "69 Conejo",
+      "horaNum": 18,
+      "horaTxt": "18:05",
+      "valor": "69",
+      "imagen": "img/monje_millonario/69.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Conejo_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "2 Toro",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "2",
+      "imagen": "img/centena_animalitos/2.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Toro_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "11 Gato",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "11",
+      "imagen": "img/ruleta_activa/11.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gato_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__18:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "18 Burro",
+      "horaNum": 18,
+      "horaTxt": "18:10",
+      "valor": "18",
+      "imagen": "img/la_ricachona/18.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Burro_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__18:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "220",
+      "horaNum": 18,
+      "horaTxt": "18:05",
+      "valor": "220",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
