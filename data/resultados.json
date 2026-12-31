@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "19:06",
+  "actualizado": "19:13",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2330,6 +2330,39 @@
       "horaNum": 19,
       "horaTxt": "19:00",
       "valor": "964",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__19:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "8 Raton",
+      "horaNum": 19,
+      "horaTxt": "19:05",
+      "valor": "8",
+      "imagen": "img/monje_millonario/8.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Raton_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__19:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "33 Pescado",
+      "horaNum": 19,
+      "horaTxt": "19:10",
+      "valor": "33",
+      "imagen": "img/la_ricachona/33.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pescado_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__19:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "733",
+      "horaNum": 19,
+      "horaTxt": "19:05",
+      "valor": "733",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
