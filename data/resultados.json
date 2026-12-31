@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "13:50",
+  "actualizado": "14:06",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1277,6 +1277,94 @@
       "imagen": "img/mega_animal_40/7.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perico_33.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo__14:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "7 Perico",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "7",
+      "imagen": "img/lotto_activo/7.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perico_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__14:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "36 Culebra",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "36",
+      "imagen": "img/guacharo_activo/36.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Culebra_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__14:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "10 Tigre",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "10",
+      "imagen": "img/centena_animalitos/10.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tigre_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__14:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "2 Toro",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "2",
+      "imagen": "img/loto_chaima/2.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Toro_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_zamorano__14:00": {
+      "tipo": "triples",
+      "ruleta": "triple_zamorano",
+      "titulo": "197 | 862 · Géminis",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "197",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__centena__14:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "431",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "431",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__14:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "241",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "241",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__14:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "834",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "834",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
