@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "16:06",
+  "actualizado": "16:13",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1736,6 +1736,72 @@
       "horaNum": 16,
       "horaTxt": "16:00",
       "valor": "986",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__la_granjita__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "9 Aguila",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "9",
+      "imagen": "img/la_granjita/9.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Aguila_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__monje_millonario__16:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "39 Lechuza",
+      "horaNum": 16,
+      "horaTxt": "16:05",
+      "valor": "39",
+      "imagen": "img/monje_millonario/39.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lechuza_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "16 Oso",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "16",
+      "imagen": "img/centena_animalitos/16.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Oso_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "9 Aguila",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "9",
+      "imagen": "img/ruleta_activa/9.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Aguila_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__16:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "15 Zorro",
+      "horaNum": 16,
+      "horaTxt": "16:10",
+      "valor": "15",
+      "imagen": "img/la_ricachona/15.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zorro_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__16:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "941",
+      "horaNum": 16,
+      "horaTxt": "16:05",
+      "valor": "941",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
