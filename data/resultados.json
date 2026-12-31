@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "12:28",
+  "actualizado": "12:36",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1001,6 +1001,28 @@
       "valor": "89",
       "imagen": "img/centena_plus/89.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Erizo_De_Mar_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__12:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "6 Rana",
+      "horaNum": 12,
+      "horaTxt": "12:30",
+      "valor": "6",
+      "imagen": "img/el_guacharito_millonario/6.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Rana_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__12:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "11 Gato",
+      "horaNum": 12,
+      "horaTxt": "12:30",
+      "valor": "11",
+      "imagen": "img/lotto_activo_internacional/11.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gato_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
