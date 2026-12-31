@@ -53,13 +53,13 @@ const ORDEN_ANIMALITOS = [
   "el_guacharito_millonario",
   "lotto_activo_internacional",
   "loto_chaima",
+  "la_ricachona",
   "centena_animalitos",
   "centena_plus",
-  "granja_millionaria",
   "chance_con_animalitos",
-  "la_ricachona",
   "ruleta_activa",
-  "mega_animal_40"
+  "mega_animal_40",
+  "granja_millionaria"
 ];
 
 const ORDEN_TRIPLES = [
