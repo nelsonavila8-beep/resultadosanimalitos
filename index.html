@@ -41,6 +41,56 @@
         padding-bottom: 4px;
       }
     }
+    body.modo-tv[data-vista="animalitos"] #malla,
+    body.modo-tv[data-vista="animalitos"] .malla,
+    body.modo-tv[data-vista="triples"] #malla,
+    body.modo-tv[data-vista="triples"] .malla {
+      max-width: 100vw !important;
+      height: calc(100vh - 54px);
+      display: grid !important;
+      grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+      gap: 6px !important;
+      align-items: start;
+      overflow: visible;
+    }
+    body.modo-tv[data-vista="animalitos"] .tarjeta,
+    body.modo-tv[data-vista="triples"] .tarjeta {
+      grid-column: span 1 !important;
+      order: 0 !important;
+      padding: 6px 8px;
+      height: auto;
+      overflow: visible;
+    }
+    body.modo-tv[data-vista="animalitos"] .tarjeta h2,
+    body.modo-tv[data-vista="triples"] .tarjeta h2 {
+      font-size: 0.72rem;
+      margin: 0 0 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    body.modo-tv[data-vista="animalitos"] .linea,
+    body.modo-tv[data-vista="triples"] .linea {
+      min-height: 18px;
+      padding: 1px 0;
+      font-size: 0.66rem;
+      gap: 4px;
+    }
+    body.modo-tv[data-vista="animalitos"] .derecha,
+    body.modo-tv[data-vista="triples"] .derecha {
+      min-height: 17px;
+      gap: 4px;
+    }
+    body.modo-tv[data-vista="animalitos"] .foto {
+      width: 16px;
+      height: 16px;
+    }
+    body.modo-tv[data-vista="animalitos"] .derecha img + span {
+      width: 78px;
+    }
+    body.modo-tv[data-vista="triples"] .derecha.triple span.signo {
+      width: 58px;
+    }
   </style>
 </head>
 <body>
@@ -59,6 +109,11 @@
   <script>
     let cache = { registros: {} };
         let vista = sessionStorage.getItem("sorteos_vista") || "todos";
+        const esOnnTV =
+      /Android/i.test(navigator.userAgent) &&
+      (/TV|wv|onn|AFT|BRAVIA|SmartTV/i.test(navigator.userAgent) ||
+        window.innerWidth >= 900);
+    if (esOnnTV) document.body.classList.add("modo-tv");
     sessionStorage.removeItem("sorteos_scroll_pendiente");
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     window.addEventListener("beforeunload", () => {
@@ -112,6 +167,7 @@ function posicionTarjeta(tipo, ruleta) {
       const malla = document.getElementById("malla");
       malla.innerHTML = "";
       malla.classList.remove("tiene-triple-corto");
+      document.body.dataset.vista = vista;
       const grupos = new Map();
       for (const item of Object.values(cache.registros || {})) {
         if (vista !== "todos" && item.tipo !== vista) continue;
