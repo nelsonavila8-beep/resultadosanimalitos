@@ -140,7 +140,16 @@ function posicionTarjeta(tipo, ruleta) {
         }
         filas.sort((a, b) => a.horaTxt.localeCompare(b.horaTxt));
         const card = document.createElement("section");
-        const TRIPLE_CORTO = new Set([
+        card.className = "tarjeta";
+        const h2 = document.createElement("h2");
+        h2.textContent = filas[0].ruleta.replace(/_/g, " ").toUpperCase();
+        const card = document.createElement("div");
+          card.className = "tarjeta";
+          const h2 = document.createElement("h2");
+          h2.textContent = filas[0].ruleta.replace(/_/g, " ").toUpperCase();
+          card.appendChild(h2);
+
+          const TRIPLE_CORTO = new Set([
             "TRIO ACTIVO",
             "LA RICACHONA",
             "TRIPLE FACIL",
@@ -155,10 +164,6 @@ function posicionTarjeta(tipo, ruleta) {
             card.classList.add("triple-corto");
             malla.classList.add("tiene-triple-corto");
           }
-
-        card.className = "tarjeta";
-        const h2 = document.createElement("h2");
-        h2.textContent = filas[0].ruleta.replace(/_/g, " ").toUpperCase();
         card.appendChild(h2);
         for (const r of filas) {
           const row = document.createElement("div");
