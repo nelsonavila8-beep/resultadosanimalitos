@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "17:06",
+  "actualizado": "17:13",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1934,6 +1934,50 @@
       "horaNum": 17,
       "horaTxt": "17:00",
       "valor": "253",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__17:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "52 Pulpo",
+      "horaNum": 17,
+      "horaTxt": "17:05",
+      "valor": "52",
+      "imagen": "img/monje_millonario/52.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pulpo_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "33 Pescado",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "33",
+      "imagen": "img/centena_animalitos/33.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pescado_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__17:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "23 Cebra",
+      "horaNum": 17,
+      "horaTxt": "17:00",
+      "valor": "23",
+      "imagen": "img/ruleta_activa/23.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cebra_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__17:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "757",
+      "horaNum": 17,
+      "horaTxt": "17:05",
+      "valor": "757",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
