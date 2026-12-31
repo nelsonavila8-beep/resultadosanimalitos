@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "17:50",
+  "actualizado": "18:06",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2036,6 +2036,94 @@
       "imagen": "img/lotto_activo_internacional/10.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tigre_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "18 Burro",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "18",
+      "imagen": "img/lotto_activo/18.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Burro_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "12 Caballo",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "12",
+      "imagen": "img/la_granjita/12.png",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caballo_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "36 Culebra",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "36",
+      "imagen": "img/guacharo_activo/36.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Culebra_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "18 Burro",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "18",
+      "imagen": "img/mega_animal_40/18.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Burro_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__18:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "0 Delfin",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "0",
+      "imagen": "img/loto_chaima/0.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Delfin_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__18:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "315",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "315",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__18:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "530",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "530",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__18:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "602",
+      "horaNum": 18,
+      "horaTxt": "18:00",
+      "valor": "602",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
