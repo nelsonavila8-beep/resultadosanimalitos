@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "16:13",
+  "actualizado": "16:20",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1805,6 +1805,17 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__16:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "40 Avispa",
+      "horaNum": 16,
+      "horaTxt": "16:15",
+      "valor": "40",
+      "imagen": "img/selva_plus/40.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Avispa_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
