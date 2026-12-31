@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "14:06",
+  "actualizado": "14:13",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1362,6 +1362,61 @@
       "horaNum": 14,
       "horaTxt": "14:00",
       "valor": "834",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__la_granjita__14:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "1 Carnero",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "1",
+      "imagen": "img/la_granjita/1.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Carnero_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__monje_millonario__14:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "3 Ciempies",
+      "horaNum": 14,
+      "horaTxt": "14:05",
+      "valor": "3",
+      "imagen": "img/monje_millonario/3.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__14:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "30 Caiman",
+      "horaNum": 14,
+      "horaTxt": "14:00",
+      "valor": "30",
+      "imagen": "img/ruleta_activa/30.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__14:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "13 Mono",
+      "horaNum": 14,
+      "horaTxt": "14:10",
+      "valor": "13",
+      "imagen": "img/la_ricachona/13.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Mono_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__14:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "660",
+      "horaNum": 14,
+      "horaTxt": "14:05",
+      "valor": "660",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
