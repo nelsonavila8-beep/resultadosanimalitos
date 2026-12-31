@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "15:50",
+  "actualizado": "16:06",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1662,6 +1662,83 @@
       "imagen": "img/lotto_activo_internacional/0.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Delfin_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "36 Culebra",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "36",
+      "imagen": "img/lotto_activo/36.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Culebra_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "23 Cebra",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "23",
+      "imagen": "img/guacharo_activo/23.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cebra_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "0 Delfin",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "0",
+      "imagen": "img/mega_animal_40/0.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Delfin_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__16:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "8 Raton",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "8",
+      "imagen": "img/loto_chaima/8.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Raton_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__16:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "488",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "488",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__16:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "606",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "606",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__16:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "986",
+      "horaNum": 16,
+      "horaTxt": "16:00",
+      "valor": "986",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
