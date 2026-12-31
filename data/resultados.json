@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "09:28",
+  "actualizado": "09:36",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -352,6 +352,28 @@
       "valor": "73",
       "imagen": "img/centena_plus/73.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Hipopotamo_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__09:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "89 Anguila",
+      "horaNum": 9,
+      "horaTxt": "09:30",
+      "valor": "89",
+      "imagen": "img/el_guacharito_millonario/89.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Anguila_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__09:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "25 Gallina",
+      "horaNum": 9,
+      "horaTxt": "09:30",
+      "valor": "25",
+      "imagen": "img/lotto_activo_internacional/25.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallina_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
