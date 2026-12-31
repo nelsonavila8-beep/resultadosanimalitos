@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "18:50",
+  "actualizado": "19:06",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2223,6 +2223,116 @@
       "imagen": "img/lotto_activo_internacional/16.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Oso_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "3 Ciempies",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "3",
+      "imagen": "img/lotto_activo/3.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "32 Ardilla",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "32",
+      "imagen": "img/la_granjita/32.png",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ardilla_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "53 Caracol",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "53",
+      "imagen": "img/guacharo_activo/53.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caracol_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "24 Iguana",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "24",
+      "imagen": "img/mega_animal_40/24.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/files_img/mega.webp",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "29 Elefante",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "29",
+      "imagen": "img/centena_animalitos/29.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Elefante_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "16 Oso",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "16",
+      "imagen": "img/ruleta_activa/16.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Oso_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__19:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "53 Caracol",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "53",
+      "imagen": "img/loto_chaima/53.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caracol_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__19:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "098",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "098",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__19:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "763",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "763",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__19:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "964",
+      "horaNum": 19,
+      "horaTxt": "19:00",
+      "valor": "964",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
