@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "17:20",
+  "actualizado": "17:28",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2002,6 +2002,17 @@
       "valor": "12",
       "imagen": "img/la_ricachona/12.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caballo_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__17:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "7 Perico",
+      "horaNum": 17,
+      "horaTxt": "17:15",
+      "valor": "7",
+      "imagen": "img/centena_plus/7.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perico_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
