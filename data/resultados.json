@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "13:28",
+  "actualizado": "13:36",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1230,6 +1230,39 @@
       "horaNum": 13,
       "horaTxt": "13:15",
       "valor": "905",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__el_guacharito_millonario__13:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "80 Murcielago",
+      "horaNum": 13,
+      "horaTxt": "13:30",
+      "valor": "80",
+      "imagen": "img/el_guacharito_millonario/80.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Murcielago_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__13:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "9 Aguila",
+      "horaNum": 13,
+      "horaTxt": "13:30",
+      "valor": "9",
+      "imagen": "img/lotto_activo_internacional/9.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Aguila_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_caliente__13:00": {
+      "tipo": "triples",
+      "ruleta": "triple_caliente",
+      "titulo": "425 | 876 | 969 · Aries",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "425",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
