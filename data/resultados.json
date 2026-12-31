@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "12:13",
+  "actualizado": "12:20",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -969,6 +969,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__12:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "95 Escarabajo",
+      "horaNum": 12,
+      "horaTxt": "12:15",
+      "valor": "95",
+      "imagen": "img/selva_plus/95.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Escarabajo_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__12:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "32 Ardilla",
+      "horaNum": 12,
+      "horaTxt": "12:10",
+      "valor": "32",
+      "imagen": "img/la_ricachona/32.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ardilla_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
