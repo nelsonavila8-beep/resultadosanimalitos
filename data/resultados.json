@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "12:06",
+  "actualizado": "12:13",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -922,6 +922,50 @@
       "horaNum": 12,
       "horaTxt": "12:00",
       "valor": "788",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__12:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "44 Chiguire",
+      "horaNum": 12,
+      "horaTxt": "12:05",
+      "valor": "44",
+      "imagen": "img/monje_millonario/44.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Chiguire_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__12:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "8 Raton",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "8",
+      "imagen": "img/centena_animalitos/8.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Raton_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__12:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "36 Culebra",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "36",
+      "imagen": "img/ruleta_activa/36.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Culebra_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__12:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "263",
+      "horaNum": 12,
+      "horaTxt": "12:05",
+      "valor": "263",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
