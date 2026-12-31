@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "15:06",
+  "actualizado": "15:13",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1549,6 +1549,61 @@
       "horaNum": 15,
       "horaTxt": "15:00",
       "valor": "192",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__15:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "55 Oso Hormiguero",
+      "horaNum": 15,
+      "horaTxt": "15:05",
+      "valor": "55",
+      "imagen": "img/monje_millonario/55.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Oso_Hormiguero_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__selva_plus__14:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "33 Pescado",
+      "horaNum": 14,
+      "horaTxt": "14:15",
+      "valor": "33",
+      "imagen": "img/selva_plus/33.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pescado_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "11 Gato",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "11",
+      "imagen": "img/centena_animalitos/11.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gato_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "18 Burro",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "18",
+      "imagen": "img/ruleta_activa/18.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Burro_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__15:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "643",
+      "horaNum": 15,
+      "horaTxt": "15:05",
+      "valor": "643",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
