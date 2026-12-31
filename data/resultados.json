@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "15:20",
+  "actualizado": "15:28",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1628,6 +1628,17 @@
       "valor": "26",
       "imagen": "img/la_ricachona/26.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Vaca_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__15:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "67 Avestruz",
+      "horaNum": 15,
+      "horaTxt": "15:15",
+      "valor": "67",
+      "imagen": "img/centena_plus/67.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Avestruz_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
