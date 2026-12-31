@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "17:13",
+  "actualizado": "17:20",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1981,6 +1981,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__17:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "71 Guacamaya",
+      "horaNum": 17,
+      "horaTxt": "17:15",
+      "valor": "71",
+      "imagen": "img/selva_plus/71.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Guacamaya_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__17:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "12 Caballo",
+      "horaNum": 17,
+      "horaTxt": "17:10",
+      "valor": "12",
+      "imagen": "img/la_ricachona/12.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caballo_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
