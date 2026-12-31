@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "13:20",
+  "actualizado": "13:28",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1211,6 +1211,28 @@
       "imagen": "img/selva_plus/70.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Bisonte_16.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__13:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "61 Panda",
+      "horaNum": 13,
+      "horaTxt": "13:15",
+      "valor": "61",
+      "imagen": "img/centena_plus/61.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Panda_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_tachira__13:15": {
+      "tipo": "triples",
+      "ruleta": "triple_tachira",
+      "titulo": "905 | 421 | 946 · Sagitario",
+      "horaNum": 13,
+      "horaTxt": "13:15",
+      "valor": "905",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
