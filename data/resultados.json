@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "15:28",
+  "actualizado": "15:36",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1639,6 +1639,28 @@
       "valor": "67",
       "imagen": "img/centena_plus/67.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Avestruz_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__15:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "54 Grillo",
+      "horaNum": 15,
+      "horaTxt": "15:30",
+      "valor": "54",
+      "imagen": "img/el_guacharito_millonario/54.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Grillo_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__15:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "0 Delfin",
+      "horaNum": 15,
+      "horaTxt": "15:30",
+      "valor": "0",
+      "imagen": "img/lotto_activo_internacional/0.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Delfin_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
