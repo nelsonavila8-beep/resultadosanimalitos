@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "10:06",
+  "actualizado": "10:13",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -460,6 +460,83 @@
       "horaNum": 10,
       "horaTxt": "10:00",
       "valor": "498",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__10:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "35 Jirafa",
+      "horaNum": 10,
+      "horaTxt": "10:05",
+      "valor": "35",
+      "imagen": "img/monje_millonario/35.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jirafa_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "34 Venado",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "34",
+      "imagen": "img/mega_animal_40/34.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Venado_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "18 Burro",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "18",
+      "imagen": "img/centena_animalitos/18.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Burro_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "28 Zamuro",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "28",
+      "imagen": "img/ruleta_activa/28.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zamuro_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_zamorano__10:00": {
+      "tipo": "triples",
+      "ruleta": "triple_zamorano",
+      "titulo": "325 | 593 · Capricornio",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "325",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__10:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "406",
+      "horaNum": 10,
+      "horaTxt": "10:05",
+      "valor": "406",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__10:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "948",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "948",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
