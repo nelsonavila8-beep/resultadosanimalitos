@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "10:13",
+  "actualizado": "10:20",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -540,6 +540,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__10:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "93 Gaviota",
+      "horaNum": 10,
+      "horaTxt": "10:15",
+      "valor": "93",
+      "imagen": "img/selva_plus/93.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gaviota_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__10:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "25 Gallina",
+      "horaNum": 10,
+      "horaTxt": "10:10",
+      "valor": "25",
+      "imagen": "img/la_ricachona/25.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallina_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
