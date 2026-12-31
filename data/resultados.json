@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "22:13",
+  "actualizado": "22:20",
   "registros": {
     "animalitos__guacharo_activo__08:00": {
       "tipo": "animalitos",
@@ -2696,6 +2696,17 @@
       "imagen": "img/centena_plus/62.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cachicamo_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_tachira__22:10": {
+      "tipo": "triples",
+      "ruleta": "triple_tachira",
+      "titulo": "635 | 550 | 874 · Tauro",
+      "horaNum": 22,
+      "horaTxt": "22:10",
+      "valor": "635",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
