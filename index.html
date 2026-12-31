@@ -20,6 +20,9 @@
     .derecha img + span { width: 128px; overflow: hidden; text-overflow: ellipsis; }
     .foto { width: 34px; height: 34px; object-fit: contain; border-radius: 6px; background: #0f172a; flex-shrink: 0; }
     .divisor { grid-column: 1 / -1; margin: 8px 0 2px; padding-bottom: 4px; border-bottom: 1px solid #334155; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; color: #94a3b8; text-transform: uppercase; }
+    .derecha.triple { gap: 8px; }
+    .derecha.triple span.nums { width: auto; text-align: right; font-variant-numeric: tabular-nums; }
+    .derecha.triple span.signo { width: 78px; text-align: left; white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -134,9 +137,24 @@ function posicionTarjeta(tipo, ruleta) {
             };
             der.appendChild(img);
           }
-          const txt = document.createElement("span");
-          txt.textContent = r.titulo || r.valor;
-          der.appendChild(txt);
+          if (r.tipo === "triples") {
+            der.classList.add("triple");
+            const [numsTxt, signoTxt] = String(r.titulo || r.valor || "").split(" · ");
+            const sNums = document.createElement("span");
+            sNums.className = "nums";
+            sNums.textContent = numsTxt || "";
+            der.appendChild(sNums);
+            if (signoTxt) {
+              const sSigno = document.createElement("span");
+              sSigno.className = "signo";
+              sSigno.textContent = `· ${signoTxt}`;
+              der.appendChild(sSigno);
+            }
+          } else {
+            const txt = document.createElement("span");
+            txt.textContent = r.titulo || r.valor;
+            der.appendChild(txt);
+          }
           row.append(hora, der);
           card.appendChild(row);
         }
