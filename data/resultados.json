@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "13:36",
+  "actualizado": "13:50",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -1266,6 +1266,17 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__mega_animal_40__13:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "7 Perico",
+      "horaNum": 13,
+      "horaTxt": "13:00",
+      "valor": "7",
+      "imagen": "img/mega_animal_40/7.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perico_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
