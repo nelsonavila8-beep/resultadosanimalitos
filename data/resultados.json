@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "20:13",
+  "actualizado": "20:20",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2443,6 +2443,17 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__20:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "89 Anguila",
+      "horaNum": 20,
+      "horaTxt": "20:15",
+      "valor": "89",
+      "imagen": "img/selva_plus/89.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Anguila_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
