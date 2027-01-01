@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "19:50",
+  "actualizado": "20:06",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2410,6 +2410,39 @@
       "imagen": "img/lotto_activo_internacional/21.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallo_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__20:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "2 Toro",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "2",
+      "imagen": "img/mega_animal_40/2.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Toro_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__20:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "14 Paloma",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "14",
+      "imagen": "img/centena_animalitos/14.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Paloma_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__centena__20:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "215",
+      "horaNum": 20,
+      "horaTxt": "20:00",
+      "valor": "215",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
