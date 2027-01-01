@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "20:20",
+  "actualizado": "20:28",
   "registros": {
     "animalitos__lotto_activo__08:00": {
       "tipo": "animalitos",
@@ -2453,6 +2453,17 @@
       "valor": "89",
       "imagen": "img/selva_plus/89.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Anguila_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__20:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "31 Lapa",
+      "horaNum": 20,
+      "horaTxt": "20:15",
+      "valor": "31",
+      "imagen": "img/centena_plus/31.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lapa_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
