@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "10:20",
+  "actualizado": "10:28",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -561,6 +561,17 @@
       "valor": "34",
       "imagen": "img/la_ricachona/34.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Venado_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__10:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "59 Pantera",
+      "horaNum": 10,
+      "horaTxt": "10:15",
+      "valor": "59",
+      "imagen": "img/centena_plus/59.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pantera_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
