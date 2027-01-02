@@ -13,7 +13,8 @@
     .btn.on { background: #0284c7; border-color: #0284c7; }
     .malla { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; align-items: stretch; }
     .tarjeta { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; height: 100%; }
-    .tarjeta h2 { margin: 0 0 8px; font-size: 0.98rem; color: #38bdf8; }
+    .tarjeta h2 { margin: 0 0 8px; font-size: 0.98rem; color: #38bdf8; display: flex; align-items: center; gap: 6px; }
+    .logo-ruleta { width: 20px; height: 20px; object-fit: contain; flex-shrink: 0; border-radius: 4px; display: block; }
     .linea { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 44px; padding: 5px 0; border-bottom: 1px solid #334155; font-size: 0.92rem; }
     .linea:last-child { border-bottom: none; }
     .derecha { display: flex; align-items: center; justify-content: flex-end; gap: 10px; min-height: 34px; text-align: left; font-weight: 700; color: #fde047; }
@@ -222,7 +223,16 @@ function posicionTarjeta(tipo, ruleta) {
         const card = document.createElement("div");
           card.className = "tarjeta";
           const h2 = document.createElement("h2");
-          h2.textContent = filas[0].ruleta.replace(/_/g, " ").toUpperCase();
+        const logo = document.createElement("img");
+        logo.className = "logo-ruleta";
+        logo.src = `img/logos/${filas[0].ruleta}.webp`;
+        logo.alt = "";
+        logo.loading = "lazy";
+        logo.decoding = "async";
+        logo.onerror = () => { logo.style.display = "none"; };
+        const titulo = document.createElement("span");
+        titulo.textContent = filas[0].ruleta.replace(/_/g, " ").toUpperCase();
+        h2.append(logo, titulo);
           card.appendChild(h2);
 
           const TRIPLE_CORTO = new Set([
