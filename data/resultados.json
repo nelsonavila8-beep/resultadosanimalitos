@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "13:13",
+  "actualizado": "13:20",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -1211,6 +1211,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__13:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "21 Gallo",
+      "horaNum": 13,
+      "horaTxt": "13:15",
+      "valor": "21",
+      "imagen": "img/selva_plus/21.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallo_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__13:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "31 Lapa",
+      "horaNum": 13,
+      "horaTxt": "13:10",
+      "valor": "31",
+      "imagen": "img/la_ricachona/31.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lapa_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
