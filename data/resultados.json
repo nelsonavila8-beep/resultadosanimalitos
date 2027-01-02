@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "12:13",
+  "actualizado": "12:20",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -969,6 +969,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__12:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "20 Cochino",
+      "horaNum": 12,
+      "horaTxt": "12:15",
+      "valor": "20",
+      "imagen": "img/selva_plus/20.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cochino_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__12:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "31 Lapa",
+      "horaNum": 12,
+      "horaTxt": "12:10",
+      "valor": "31",
+      "imagen": "img/la_ricachona/31.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lapa_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
