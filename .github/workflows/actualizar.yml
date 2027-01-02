@@ -30,7 +30,7 @@ jobs:
           git diff --cached --quiet || git commit -m "Resultados actualizados"
           git push
       - name: Avisar fallo por Telegram
-        if: always()
+        if: failure()
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
