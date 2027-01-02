@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "08:06",
+  "actualizado": "08:13",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -53,6 +53,72 @@
       "horaNum": 8,
       "horaTxt": "08:00",
       "valor": "050",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__lotto_activo__08:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "8 Raton",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "8",
+      "imagen": "img/lotto_activo/8.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Raton_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__monje_millonario__08:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "21 Gallo",
+      "horaNum": 8,
+      "horaTxt": "08:05",
+      "valor": "21",
+      "imagen": "img/monje_millonario/21.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallo_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__08:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "24 Iguana",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "24",
+      "imagen": "img/centena_animalitos/24.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Iguana_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__08:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "3 Ciempies",
+      "horaNum": 8,
+      "horaTxt": "08:10",
+      "valor": "3",
+      "imagen": "img/la_ricachona/3.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ciempies_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__08:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "202",
+      "horaNum": 8,
+      "horaTxt": "08:05",
+      "valor": "202",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__08:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "317",
+      "horaNum": 8,
+      "horaTxt": "08:00",
+      "valor": "317",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
