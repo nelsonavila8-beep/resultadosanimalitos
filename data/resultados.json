@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "11:20",
+  "actualizado": "11:28",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -770,6 +770,17 @@
       "valor": "27",
       "imagen": "img/selva_plus/27.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perro_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__11:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "51 Pelicano",
+      "horaNum": 11,
+      "horaTxt": "11:15",
+      "valor": "51",
+      "imagen": "img/centena_plus/51.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pelicano_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
