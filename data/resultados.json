@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "11:28",
+  "actualizado": "11:36",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -781,6 +781,28 @@
       "valor": "51",
       "imagen": "img/centena_plus/51.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pelicano_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__11:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "7 Perico",
+      "horaNum": 11,
+      "horaTxt": "11:30",
+      "valor": "7",
+      "imagen": "img/el_guacharito_millonario/7.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perico_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__11:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "30 Caiman",
+      "horaNum": 11,
+      "horaTxt": "11:30",
+      "valor": "30",
+      "imagen": "img/lotto_activo_internacional/30.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
