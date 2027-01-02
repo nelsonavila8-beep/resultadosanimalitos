@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "13:20",
+  "actualizado": "13:28",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -1233,6 +1233,28 @@
       "imagen": "img/la_ricachona/31.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lapa_19.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__13:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "57 Pato",
+      "horaNum": 13,
+      "horaTxt": "13:15",
+      "valor": "57",
+      "imagen": "img/centena_plus/57.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pato_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_tachira__13:15": {
+      "tipo": "triples",
+      "ruleta": "triple_tachira",
+      "titulo": "584 | 637 | 076 · Libra",
+      "horaNum": 13,
+      "horaTxt": "13:15",
+      "valor": "584",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
