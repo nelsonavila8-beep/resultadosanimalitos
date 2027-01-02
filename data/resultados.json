@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "11:06",
+  "actualizado": "11:13",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -691,6 +691,72 @@
       "horaNum": 11,
       "horaTxt": "11:00",
       "valor": "753",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__11:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "56 Tiburon",
+      "horaNum": 11,
+      "horaTxt": "11:05",
+      "valor": "56",
+      "imagen": "img/monje_millonario/56.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tiburon_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "32 Ardilla",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "32",
+      "imagen": "img/mega_animal_40/32.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Ardilla_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "15 Zorro",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "15",
+      "imagen": "img/centena_animalitos/15.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zorro_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "12 Caballo",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "12",
+      "imagen": "img/ruleta_activa/12.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caballo_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__11:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "30 Caiman",
+      "horaNum": 11,
+      "horaTxt": "11:10",
+      "valor": "30",
+      "imagen": "img/la_ricachona/30.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__11:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "806",
+      "horaNum": 11,
+      "horaTxt": "11:05",
+      "valor": "806",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
