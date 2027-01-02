@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "09:28",
+  "actualizado": "09:36",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -352,6 +352,28 @@
       "valor": "10",
       "imagen": "img/centena_plus/10.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tigre_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__09:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "92 Cisne",
+      "horaNum": 9,
+      "horaTxt": "09:30",
+      "valor": "92",
+      "imagen": "img/el_guacharito_millonario/92.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cisne_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__09:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "33 Pescado",
+      "horaNum": 9,
+      "horaTxt": "09:30",
+      "valor": "33",
+      "imagen": "img/lotto_activo_internacional/33.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pescado_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
