@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "09:13",
+  "actualizado": "09:20",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -320,6 +320,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__09:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "82 Cucaracha",
+      "horaNum": 9,
+      "horaTxt": "09:15",
+      "valor": "82",
+      "imagen": "img/selva_plus/82.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cucaracha_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__09:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "18 Burro",
+      "horaNum": 9,
+      "horaTxt": "09:10",
+      "valor": "18",
+      "imagen": "img/la_ricachona/18.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Burro_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
