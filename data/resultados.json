@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "12:28",
+  "actualizado": "12:36",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -1001,6 +1001,28 @@
       "valor": "70",
       "imagen": "img/centena_plus/70.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Bisonte_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__12:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "96 Caballito De Mar",
+      "horaNum": 12,
+      "horaTxt": "12:30",
+      "valor": "96",
+      "imagen": "img/el_guacharito_millonario/96.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caballito_De_Mar_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__12:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "7 Perico",
+      "horaNum": 12,
+      "horaTxt": "12:30",
+      "valor": "7",
+      "imagen": "img/lotto_activo_internacional/7.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perico_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
