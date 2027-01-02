@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "10:06",
+  "actualizado": "10:13",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -471,6 +471,72 @@
       "horaNum": 10,
       "horaTxt": "10:00",
       "valor": "470",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__10:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "13 Mono",
+      "horaNum": 10,
+      "horaTxt": "10:05",
+      "valor": "13",
+      "imagen": "img/monje_millonario/13.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Mono_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "1 Carnero",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "1",
+      "imagen": "img/mega_animal_40/1.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Carnero_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "35 Jirafa",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "35",
+      "imagen": "img/centena_animalitos/35.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jirafa_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__10:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "8 Raton",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "8",
+      "imagen": "img/ruleta_activa/8.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Raton_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_zamorano__10:00": {
+      "tipo": "triples",
+      "ruleta": "triple_zamorano",
+      "titulo": "635 | 902 · Capricornio",
+      "horaNum": 10,
+      "horaTxt": "10:00",
+      "valor": "635",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__10:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "454",
+      "horaNum": 10,
+      "horaTxt": "10:05",
+      "valor": "454",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
