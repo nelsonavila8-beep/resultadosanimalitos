@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "09:20",
+  "actualizado": "09:28",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -341,6 +341,17 @@
       "valor": "18",
       "imagen": "img/la_ricachona/18.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Burro_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__09:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "10 Tigre",
+      "horaNum": 9,
+      "horaTxt": "09:15",
+      "valor": "10",
+      "imagen": "img/centena_plus/10.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Tigre_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
