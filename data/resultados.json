@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "15:13",
+  "actualizado": "15:20",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -1651,6 +1651,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__15:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "23 Cebra",
+      "horaNum": 15,
+      "horaTxt": "15:15",
+      "valor": "23",
+      "imagen": "img/selva_plus/23.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cebra_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_ricachona__15:10": {
+      "tipo": "animalitos",
+      "ruleta": "la_ricachona",
+      "titulo": "6 Rana",
+      "horaNum": 15,
+      "horaTxt": "15:10",
+      "valor": "6",
+      "imagen": "img/la_ricachona/6.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Rana_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
