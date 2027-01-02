@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "12:20",
+  "actualizado": "12:28",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -990,6 +990,17 @@
       "valor": "31",
       "imagen": "img/la_ricachona/31.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lapa_19.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__12:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "70 Bisonte",
+      "horaNum": 12,
+      "horaTxt": "12:15",
+      "valor": "70",
+      "imagen": "img/centena_plus/70.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Bisonte_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
