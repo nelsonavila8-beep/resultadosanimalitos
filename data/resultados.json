@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "14:13",
+  "actualizado": "14:20",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -1453,6 +1453,17 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__14:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "65 Arana",
+      "horaNum": 14,
+      "horaTxt": "14:15",
+      "valor": "65",
+      "imagen": "img/selva_plus/65.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Arana_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
