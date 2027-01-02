@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "14:20",
+  "actualizado": "14:28",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -1463,6 +1463,17 @@
       "valor": "65",
       "imagen": "img/selva_plus/65.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Arana_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_plus__14:15": {
+      "tipo": "animalitos",
+      "ruleta": "centena_plus",
+      "titulo": "11 Gato",
+      "horaNum": 14,
+      "horaTxt": "14:15",
+      "valor": "11",
+      "imagen": "img/centena_plus/11.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gato_39.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
