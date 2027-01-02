@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "09:06",
+  "actualizado": "09:13",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -251,6 +251,72 @@
       "horaNum": 9,
       "horaTxt": "09:00",
       "valor": "039",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__09:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "9 Aguila",
+      "horaNum": 9,
+      "horaTxt": "09:05",
+      "valor": "9",
+      "imagen": "img/monje_millonario/9.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Aguila_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__centena_animalitos__09:00": {
+      "tipo": "animalitos",
+      "ruleta": "centena_animalitos",
+      "titulo": "1 Carnero",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "1",
+      "imagen": "img/centena_animalitos/1.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Carnero_38.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__09:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "5 Leon",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "5",
+      "imagen": "img/chance_con_animalitos/5.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Leon_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__09:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "14 Paloma",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "14",
+      "imagen": "img/ruleta_activa/14.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Paloma_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__chance__09:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "623 | 463 | 586 · Leo",
+      "horaNum": 9,
+      "horaTxt": "09:00",
+      "valor": "623",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__09:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "800",
+      "horaNum": 9,
+      "horaTxt": "09:05",
+      "valor": "800",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
