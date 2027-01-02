@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "08:28",
+  "actualizado": "08:36",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -143,6 +143,28 @@
       "valor": "4",
       "imagen": "img/centena_plus/4.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Alacran_39.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__el_guacharito_millonario__08:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "59 Pantera",
+      "horaNum": 8,
+      "horaTxt": "08:30",
+      "valor": "59",
+      "imagen": "img/el_guacharito_millonario/59.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Pantera_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__08:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "23 Cebra",
+      "horaNum": 8,
+      "horaTxt": "08:30",
+      "valor": "23",
+      "imagen": "img/lotto_activo_internacional/23.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Cebra_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
     }
   }
