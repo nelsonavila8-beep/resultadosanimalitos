@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "12:06",
+  "actualizado": "12:13",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -933,6 +933,39 @@
       "horaNum": 12,
       "horaTxt": "12:00",
       "valor": "977",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__monje_millonario__12:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "38 Bufalo",
+      "horaNum": 12,
+      "horaTxt": "12:05",
+      "valor": "38",
+      "imagen": "img/monje_millonario/38.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Bufalo_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__triple_zamorano__12:00": {
+      "tipo": "triples",
+      "ruleta": "triple_zamorano",
+      "titulo": "754 | 616 · Géminis",
+      "horaNum": 12,
+      "horaTxt": "12:00",
+      "valor": "754",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__la_ricachona__12:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "286",
+      "horaNum": 12,
+      "horaTxt": "12:05",
+      "valor": "286",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
