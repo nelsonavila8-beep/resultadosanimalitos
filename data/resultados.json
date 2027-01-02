@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "13:28",
+  "actualizado": "13:36",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -1255,6 +1255,28 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__el_guacharito_millonario__13:30": {
+      "tipo": "animalitos",
+      "ruleta": "el_guacharito_millonario",
+      "titulo": "73 Hipopotamo",
+      "horaNum": 13,
+      "horaTxt": "13:30",
+      "valor": "73",
+      "imagen": "img/el_guacharito_millonario/73.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Hipopotamo_36.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo_internacional__13:30": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo_internacional",
+      "titulo": "15 Zorro",
+      "horaNum": 13,
+      "horaTxt": "13:30",
+      "valor": "15",
+      "imagen": "img/lotto_activo_internacional/15.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Zorro_20.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
