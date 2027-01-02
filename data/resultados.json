@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "11:14",
+  "actualizado": "11:20",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -760,6 +760,17 @@
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
+    },
+    "animalitos__selva_plus__11:15": {
+      "tipo": "animalitos",
+      "ruleta": "selva_plus",
+      "titulo": "27 Perro",
+      "horaNum": 11,
+      "horaTxt": "11:15",
+      "valor": "27",
+      "imagen": "img/selva_plus/27.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Perro_16.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
     }
   }
 }
