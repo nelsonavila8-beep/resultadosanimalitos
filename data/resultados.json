@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "10:50",
+  "actualizado": "11:06",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -595,6 +595,105 @@
       "imagen": "img/lotto_activo_internacional/18.webp",
       "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Burro_20.webp?v=1.0.0",
       "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__lotto_activo__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "lotto_activo",
+      "titulo": "25 Gallina",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "25",
+      "imagen": "img/lotto_activo/25.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gallina_2.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__la_granjita__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "30 Caiman",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "30",
+      "imagen": "img/la_granjita/30.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Caiman_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__guacharo_activo__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "guacharo_activo",
+      "titulo": "66 Lobo",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "66",
+      "imagen": "img/guacharo_activo/66.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Lobo_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__chance_con_animalitos__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "chance_con_animalitos",
+      "titulo": "2 Toro",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "2",
+      "imagen": "img/chance_con_animalitos/2.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Toro_14.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__loto_chaima__11:00": {
+      "tipo": "animalitos",
+      "ruleta": "loto_chaima",
+      "titulo": "22 Camello",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "22",
+      "imagen": "img/loto_chaima/22.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Camello_17.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__chance__11:00": {
+      "tipo": "triples",
+      "ruleta": "chance",
+      "titulo": "281 | 816 | 632 · Acuario",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "281",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__centena__11:00": {
+      "tipo": "triples",
+      "ruleta": "centena",
+      "titulo": "637",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "637",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__triple_facil__11:00": {
+      "tipo": "triples",
+      "ruleta": "triple_facil",
+      "titulo": "088",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "088",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "triples__trio_activo__11:00": {
+      "tipo": "triples",
+      "ruleta": "trio_activo",
+      "titulo": "753",
+      "horaNum": 11,
+      "horaTxt": "11:00",
+      "valor": "753",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
     }
   }
 }
