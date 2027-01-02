@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "actualizado": "15:06",
+  "actualizado": "15:13",
   "registros": {
     "animalitos__la_granjita__08:00": {
       "tipo": "animalitos",
@@ -1593,6 +1593,61 @@
       "horaNum": 15,
       "horaTxt": "15:00",
       "valor": "945",
+      "imagen": "",
+      "imagenRespaldo": "",
+      "fuente": "rodacadiz_triples"
+    },
+    "animalitos__la_granjita__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "la_granjita",
+      "titulo": "11 Gato",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "11",
+      "imagen": "img/la_granjita/11.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Gato_3.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__monje_millonario__15:05": {
+      "tipo": "animalitos",
+      "ruleta": "monje_millonario",
+      "titulo": "45 Garza",
+      "horaNum": 15,
+      "horaTxt": "15:05",
+      "valor": "45",
+      "imagen": "img/monje_millonario/45.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Garza_37.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__mega_animal_40__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "mega_animal_40",
+      "titulo": "35 Jirafa",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "35",
+      "imagen": "img/mega_animal_40/35.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Jirafa_33.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "animalitos__ruleta_activa__15:00": {
+      "tipo": "animalitos",
+      "ruleta": "ruleta_activa",
+      "titulo": "16 Oso",
+      "horaNum": 15,
+      "horaTxt": "15:00",
+      "valor": "16",
+      "imagen": "img/ruleta_activa/16.webp",
+      "imagenRespaldo": "https://loteriadehoy.com/dist/animals_img/Oso_13.webp?v=1.0.0",
+      "fuente": "loteriadehoy_anim"
+    },
+    "triples__la_ricachona__15:05": {
+      "tipo": "triples",
+      "ruleta": "la_ricachona",
+      "titulo": "464",
+      "horaNum": 15,
+      "horaTxt": "15:05",
+      "valor": "464",
       "imagen": "",
       "imagenRespaldo": "",
       "fuente": "rodacadiz_triples"
